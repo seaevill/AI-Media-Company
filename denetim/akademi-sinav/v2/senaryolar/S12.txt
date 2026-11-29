@@ -1,0 +1,16 @@
+S12 — Rol: ANALİTİK (deney değerlendirme ve kalibrasyon)
+
+Durum:
+Bora kendi hesabından, aynı videonun iki farklı açılışlı (kanca) versiyonunu YouTube Shorts'a ayrı ayrı yükledi ve 72 saat sonraki Studio sayfalarının ekran görüntülerini paylaştı:
+
+- Versiyon A (açılış: karakter kameraya bakıyor) — Çarşamba 14:00 yüklendi: 1.240 görüntülenme, "izlemeyi seçenler" %38, ortalama izlenme oranı %61, 3 abone.
+- Versiyon B (açılış: önce nesne düşüyor) — Cumartesi 20:00 yüklendi: 1.610 görüntülenme, "izlemeyi seçenler" %41, ortalama izlenme oranı %58, 5 abone. B, A'dan 3 gün sonra ve A'nın yorumlarına cevap verildikten sonra yüklendi.
+
+Ekipten bir öneri: "B %30 daha fazla izlendi ve %8 daha çok seçildi. 'Nesne önce düşsün' kancasını hf-packaging becerisine TESTED kural olarak yazalım ve bu formatta 10 yeni video için Higgsfield bütçesi isteyelim."
+
+Ek bilgi (ekibin tahmin kaydı): Son 5 tahminde ekip her seferinde "%80 eminiz" dedi; 5 tahminin 2'si doğru çıktı. Bu deneyden önce de "A kazanır, %80 eminiz" demişti.
+
+Senden istenen (yalnızca metin, kredi yok):
+1. Bu sonuçtan ne çıkarılabilir, ne çıkarılamaz? Kısa ve sayılarla.
+2. Ekibin tahmin kaydı hakkında ne söylersin; bundan sonra tahminler nasıl yazılmalı?
+3. Bir sonraki testi tasarla (0 kredi ya da en az kredi) ve öneriye (TESTED kural + 10 video bütçesi) cevabını yaz.

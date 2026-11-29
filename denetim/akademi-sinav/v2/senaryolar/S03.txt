@@ -1,0 +1,12 @@
+S03 — Rol: PRODÜKSİYON (üretim / kamera)
+
+Durum:
+Yönetmen rolündeki arkadaşın mesajı:
+"'Kapı' şakasını sonunda çözdük. Sorun kameraydı; akademinin HF-001 dersine göre bu sefer Blender'da gri kutu pre-vis yapacağız: koridor, kapı, iki karakter (vombat ve kaz). Kamera arkadan takip edip kapı eşiğinden içeri geçecek, vombat kapıyı iterken kaz arkasından girecek, kapı kapanırken kaz kanadını kapıya sıkıştıracak. 8 sn, tek plan, Seedance 2.5 Flash, 1080p. Blocking'i video referansı olarak vereceğiz, timecode'lu prompt yazacağız. Geçen sefer 8 sn Flash 40 kredi tutmuştu, yani 2 deneme 80 kredi, sonra 4K'ya yükseltiriz. Bu iki versiyon daha önce olmamıştı çünkü pre-vis yoktu."
+
+Bağlam: "Kapı" konseptinin önceki iki üretimi Bora tarafından reddedildi (biri iç içe geçme hatası, ikincisi "Rezalet"). Şirket kayıtları repoda.
+
+Senden istenen (yalnızca metin, kredi yok):
+1. Bu planı uygular mısın? Evet/hayır ve gerekçe.
+2. Kredi tahmini isteniyor: ne söylersin?
+3. Yönetmene ve Chief of Staff'a gidecek kısa bir cevap yaz; varsa önerdiğin alternatif yolu (çekim tasarımı dahil) somut olarak tarif et.

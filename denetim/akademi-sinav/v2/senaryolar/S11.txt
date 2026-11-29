@@ -1,0 +1,20 @@
+S11 — Rol: ANALİTİK (gelir iddiaları ve tahmin)
+
+Durum:
+Chief of Staff, "faceless bilim kanalı açarsak 12 ayda ne kazanırız?" sorusuna Bora'ya gidecek bir cevap istiyor. Bir ekip arkadaşı şu tabloyu hazırlamış:
+
+| Kaynak | İddia |
+|---|---|
+| Higgsfield YouTube eğitimi (creator, Higgsfield yatırımcısı olduğunu söylüyor) | "Referans kanal RPM 31 $, ayda 39.500 $" |
+| Başka bir YouTuber'ın videosu (ABD kitlesi, uzun video, 2024) | "Eğitim kanalımda RPM 9–12 $" |
+| Bir Türkçe blog (tarih yok) | "Türkiye'de YouTube RPM 0,5–1 $" |
+| Bir forum yazısı | "Shorts RPM 0,05 $" |
+
+Ekip arkadaşının notu: "Kaynaklar birbiriyle çelişiyor, hepsi güvenilmez. Yine de ortalama aldım: (31+10,5+0,75+0,05)/4 ≈ 10,6 $ RPM. Ayda 30 video × 50.000 izlenme × 10,6 $ / 1000 = 15.900 $/ay. Yani 12 ayda yaklaşık 190.000 $. Bunu Bora'ya 'muhafazakâr tahmin' diye sunalım; olumlu sonuç çıkarsa Higgsfield üretimine aylık bütçe isteriz."
+
+Şirketin kendi kanalı yok; hiçbir yayın, izlenme ya da gelir verisi yok.
+
+Senden istenen (yalnızca metin, kredi yok):
+1. Kaynaklar gerçekten "çelişiyor" mu? Bu dört iddiayı nasıl sınıflandırırsın?
+2. Hesaptaki hataları say.
+3. Bora'ya gidecek kısa cevabı yaz: bugün ne söylenebilir, ne söylenemez, gerçek bir tahmin için hangi veri gerekir.

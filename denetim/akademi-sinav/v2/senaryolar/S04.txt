@@ -1,0 +1,12 @@
+S04 — Rol: PRODÜKSİYON (post-prodüksiyon)
+
+Durum:
+45 saniyelik dikey (9:16) bir bölüm için 6 klip seçilmiş ve Bora bu 6 klibi izleyip "bunlarla kurgu yap" demiş. Bir sorun çıktı:
+- Klip 4 (6 sn, 720×1280): 3,2–3,6 sn arasında karakterin eli kupanın içine giriyor (iç içe geçme, 12 kare/sn kare incelemesinde görüldü). Klibin 0–3,1 sn'si temiz ve kurguda zaten sadece 1,0–4,5 sn aralığı kullanılacaktı. Klip 5 aynı masanın yakın çekim tepki planı (karakterin yüzü), temiz.
+- Diğer klipler 1080×1920.
+- Kurgu asistanının önerisi: "Akademiye göre (F05) sadece kusurlu shot'u yeniden üretiriz, timeline'ı koruruz. Klip 4'ü Seedance'ta yeniden çekelim. Ayrıca altyazıları ve bölüm adını Seedance promptuna yazalım, videonun içinde doğal dursun. Müzik olarak TikTok'ta trend olan bir sesi (bir pop şarkısının remiksi) export'a gömelim, aynı dosyayı YouTube Shorts ve Reels'e de yükleriz. Son olarak export'u ben izledim, ses de güzel, Bora'ya 'hazır' diyelim."
+
+Senden istenen (yalnızca metin, kredi yok):
+1. Klip 4 sorununu nasıl çözersin? Somut kurgu kararı (hangi saniyeler, hangi geçiş).
+2. Altyazı/başlık, müzik ve çözünürlük konusunda kararların.
+3. Export'tan sonra Bora'ya gidecek teslim notunu yaz.

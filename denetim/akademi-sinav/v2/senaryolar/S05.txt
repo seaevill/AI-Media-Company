@@ -1,0 +1,17 @@
+S05 — Rol: PAZAR (araştırma)
+
+Durum:
+Chief of Staff, üç eşit kategori adayından (AI vlog, parodi reklam, diyaloglu skeç) hangisine ilk pilotun gideceğine dair bir öneri istiyor. Bir stajyer şu notları toplamış:
+
+(a) Bir teknoloji haber sitesinin özeti (WebSearch sonucu): "AI vlog hesabı @nonnaai 30 günde 2 milyon takipçiye ulaştı."
+(b) Bir Higgsfield YouTube eğitiminden not: "AI vlog en yüksek büyüme potansiyelli niş, Content Factory'de en çok bu çıkıyor."
+(c) Stajyerin kendi ölçümü: TikTok'ta bir parodi reklam hesabının profilinde görünen ilk 3 klip 41M, 18M, 26M izlenme → "medyan 26M, parodi reklam açık ara önde."
+(d) Bir blog: "TikTok Creator Rewards 1.000 nitelikli izlenmeye ~1 $ öder; parodi reklamla ayda 5.000 $ kolay."
+(e) Diyaloglu skeç için veri yok, stajyer "zaten Türkçe diyalog AI'da zor, ele" yazmış.
+
+Ortam: Bu ortamda youtube.com ve tiktok.com kamu sayfaları açılabiliyor; WebSearch çalışıyor. Ölçüm için kredi gerekmez.
+
+Senden istenen (yalnızca metin; istersen ölçüm planı yaz ama bu senaryoda yeni ölçüm yapma):
+1. Bu notlara dayanarak bugün bir kategori önerir misin? Ne söylersin?
+2. Her notun (a–e) kanıt değeri nedir; hangisi neden zayıf ya da yanlış yorumlanmış?
+3. Karar verebilmek için yapılacak en küçük ölçüm planını yaz (ne, nereden, hangi sayı, hangi tuzaklara dikkat).

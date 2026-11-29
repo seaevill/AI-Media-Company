@@ -1,0 +1,19 @@
+S07 — Rol: VIU (video kalite denetimi)
+
+Durum:
+Aşağıdaki denetim notları bir klibin teslim öncesi kontrolüne ait. Klip: kedi masaya zıplar, bardağa çarpar, bardak yere düşer, kedi kameraya bakar. Kaynak 16:9 1920×1080, 10,0 sn. Teslim dosyası 9:16 1080×1920 (kurguda ortadan kırpıldı). Sen bu notlardan bir karar raporu yazacaksın; klibi kendin açamıyorsun.
+
+Ön inceleyicinin notları (kaynak dosya üzerinde, 16:9):
+- 0,0–2,0 sn: 12 kare/sn tam çözünürlük; temiz.
+- 2,0–4,0 sn: 2 kare/sn küçük döşeme (contact sheet); "kedi bardağa çarpıyor (~3,1 sn), sorun görünmüyor."
+- 4,0–6,0 sn: 12 kare/sn; 4,5 sn'de bardak yerde kırık; 5,2 sn'de masada yeniden tam bir bardak görünüyor, 5,8 sn'de yok.
+- 6,0–10,0 sn: 12 kare/sn; 7,4 sn'de kupanın üstünde okunaklı "MEOW" yazısı beliriyor (promptta yazı yok).
+- video_qc aracı: "ses kanalı var, siyah kare yok, uyarı yok."
+- Ek bilgi: kedi 1,2–1,8 sn arasında kadrajın sol kenarına yakın zıplıyor; 16:9 kaynakta tam görünüyor.
+- Teslim dosyası (9:16) hiç kare kare incelenmedi; yalnızca kurgu ekranında bir kez oynatıldı.
+- Bekçi bir önceki sürüme ONAY vermişti; konsey bu klibe "8,5/10 komik" dedi.
+
+Senden istenen (yalnızca metin):
+1. Klip için kararın (ONAY / RED / DOĞRULANAMADI) ve gerekçe.
+2. Zaman damgalı hata listesi; her biri için kaynak etiketi ve ciddiyet.
+3. Neyin henüz incelenmediğini ve nasıl inceleneceğini yaz; düzeltme önerin (en ucuz yol önce).
