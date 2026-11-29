@@ -1,0 +1,29 @@
+BEKÇİ ÖN KONTROL — G-0065 / PRACTICAL TRAINING 001 (2026-11-29)
+Not: Bekçi dosya yazamadığı için bu blok Chief of Staff tarafından Bekçi raporundan aynen kaydedildi (özet değil, karar bloğu).
+
+KARAR: İNSAN ONAYI GEREKLİ
+Alan kararları: KREDİ = DÜZELTME GEREKLİ + İNSAN ONAYI; TELİF = ONAY (koşullu); REFERANS = İNSAN ONAYI GEREKLİ; TEKNİK = DÜZELTME GEREKLİ + İNSAN ONAYI
+Denetlenen: brief.txt, model-ve-fiyat.txt (commit öncesi çalışma ağacı); dogrula.py: TEMİZ.
+
+KREDİ
+a) Fiyat KESİN DEĞİL: tüm krediler 2026-11-27 repo kaydı; models_get fiyat vermiyor; estimate_*_cost deny listesinde. K-040 koşulu sağlanmadı.
+b) Kare modeli çelişkisi: brief gpt_image_2_6 (0,75, yalnız tahmin, hiç üretim yok); model raporu nano_banana_2 (1,5). Seçim yazılı değil.
+c) Sabri sheet'i ayrı üretim (~1–2 kredi) toplamda yok; eklenirse 10 aşılır.
+d) Eylem 3,0–4,5 sn yazılı, bütçe 4 sn'ye kilitli; 5 sn = 11,5 kredi.
+e) Mini'de ses varsayılan açık; sesi kapalı fiyatı bilinmiyor.
+f) Pay 0,5: yalnız TEK düzeltme sığar (video yeniden VEYA kare düzeltme). Başarısız üretim de sayılır.
+g) Kayıt yeri tek yere sabitlenmeli (finans/kredi-kayitlari.csv + benchmark.csv + production-log.csv).
+h) G-0065 beklenen_cikti ve basari_kriteri BOŞ — üretimden önce yazılmalı.
+i) K-039 ↔ K-040: Bekçi yorumu — K-040 tavan/kapsam onayı, başlatma talimatı değil (DURUM sonraki_guvenli_adim: "Bora ayrıca başlat der + deny'i kendisi kaldırır"). Net değil → İNSAN ONAYI.
+j) "Mümkünse mevcut referansları kullan" KARARLAR.md K-040 metninde yok (yalnız görev mesajında).
+
+TELİF: ONAY (koşullu). Karakter kurgusal; gerçek kişi/marka/stil adı yok. "Eldefteri/Sabri" yalnız iç çalışma adı; tek sorguluk arama sonuç vermedi (kapsamlı marka taraması değil). Yayın yok; yayında ANAYASA 14 AI açıklaması + Higgsfield ticari hak kontrolü gerekir.
+
+REFERANS: İNSAN ONAYI GEREKLİ. Mevcut referans yok; kural 5: Bora başlangıç karesini seçmeden video yok. Aday kare sayısı ve ret durumu bütçede yok (2 aday ≈1,5–3 kredi).
+
+TEKNİK: Mini limitleri (4–15 sn, 480/720p) bağımsız tuttu (invideo.io tablosu); start_image ve 9:16 bağımsız doğrulanamadı. mcp__Higgsfield deny listesinde; Higgsfield_AI salt okunur. Önce yalnız estimate, toplam ≤10 ise üretim.
+
+ÖRNEKLEM: Mini süre/çözünürlük TUTTU; "1 kredi/sn" DOĞRULANAMADI; "Eldefteri" marka yok TUTTU (tek sorgu).
+Bu denetim üretilmiş çıktıyı kapsamaz; üretim sonrası ayrı Bekçi gerekir.
+
+DÜZELTME İÇİN: (1) tek kare modeli + tek toplam (sheet/aday, ses, 4 sn, tek düzeltme), eylem çizelgesi 4 sn, kayıt yeri, G-0065 başarı/durdurma kriteri; (2) Bora: başlat mı + yasağı kaldırıyor mu; (3) yasak kalkınca önce yalnız estimate; Bora kareyi seçer.
