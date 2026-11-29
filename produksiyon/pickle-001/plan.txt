@@ -1,0 +1,11 @@
+G-0068 · "World's Strongest Man vs. A Pickle Jar" · 6–10 sn 9:16 fotogerçekçi · bütçe ≤20 Higgsfield kredisi (Bora, 2026-11-29)
+Hafıza: HF-002 (oyunculuk = amaç + iç çatışma + gözlemlenebilir davranış; önce performans, ses sonra), HF-006-T03/T06 (prop referansı; hassas temas), HF-001-T01 (yapı önce), CLAUDE.md kural 5 + FAILURES O-01/O-02 (iki karakter aynı karede temas/devir YOK → cut on action), O-06 (Mini süre/ses varsayılanlarını açık yaz), O-12 (punchline okunur süre), uretim-hata-onleme (prop tutma/bırakma, el/parmak riskli).
+
+KURGU (3 tek-eylemli çekim, temassız; zamanlama montajda):
+S1 0.0–3.2  Adam (dev, ciddi, kas) mutfak tezgâhında kavanozla zorlanıyor; kapak dönmüyor. Kanca: ilk karede damar, kızaran yüz.
+S2 3.2–5.6  Yaşlı kadın (kavanoz zaten elinde — devir gösterilmez) tek rahat bilek hareketi, "pop", kapak açılır. Sakin.
+S3 5.6–9.0  Adam yakın plan: incinmiş gurur — yavaş göz kırpma, çene seğirmesi, kısa bakış aşağı. El yok.
+
+REFERANS (görsel, 2 kare): A) adam başlangıç karesi (S1 ve S3 aynı karakter), B) yaşlı kadın + kavanoz başlangıç karesi. Aynı mutfak, aynı ışık.
+MALİYET (TAHMİN, 27 Kasım faturası; ÜRETİMDEN ÖNCE estimate_* ile doğrulanacak): 2 kare ×1,5 = 3 · 3 video ×4 sn Seedance 2.0 Mini 720p sesli ×1 kr/sn = 12 → 15; düzeltme payı ≤5 (tek çekim yeniden). Fiyat kesinleşmezse veya toplam >20 ise üretim yok.
+DURUM: üretim ve fiyat araçları .claude/settings.json yasak listesinde ("mcp__Higgsfield") → Bora kaldırmadan 0 kredi.

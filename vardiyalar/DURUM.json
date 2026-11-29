@@ -10,7 +10,7 @@
   },
   "simdi": null,
   "sayac": {
-    "son_gorev_no": 67,
+    "son_gorev_no": 68,
     "son_deney_no": 0
   },
   "gorevler": [
@@ -1845,6 +1845,34 @@
       "bekci_karari": "DÜZELTME GEREKLİ → düzeltildi (salon adı, kayıt tutarlılığı); VIU tur1 YAYIN ENGELİ → düzeltildi; tur2 BELİRSİZ → v4 düzeltildi (bağımsız 3. tur yok)",
       "son_calisma": "2026-11-29T20:00:00Z",
       "sonraki_guvenli_adim": "Bora izler: karakter referansı onayı + video kararı; seslendirme bütçesi isteğe bağlı",
+      "surum": 1
+    },
+    {
+      "id": "G-0068",
+      "baslik": "INTERNATIONAL VIDEO: World's Strongest Man vs. A Pickle Jar (6–10 sn, fotogerçekçi)",
+      "kaynak": "Bora sohbet 2026-11-29",
+      "olusturma": "2026-11-29T20:30:00Z",
+      "oncelik": "P1",
+      "departman": "kreatif+produksiyon",
+      "sorumlu_ajan": "chief-of-staff",
+      "onay_seviyesi": "A2",
+      "onay": "Bora, 2026-11-29, max 20 Higgsfield kredisi",
+      "onay_kaynagi": "K-042",
+      "bagimliliklar": [],
+      "beklenen_cikti": "video + prompt + gerçek kredi + akademi etkisi",
+      "basari_kriteri": "Bora izler; ≤20 kredi; yayın yok",
+      "azami_maliyet": "20 kredi",
+      "gercek_maliyet": "0",
+      "deneme": 1,
+      "durum": "blocked",
+      "en_erken": null,
+      "ilgili_dosyalar": [
+        "produksiyon/pickle-001/"
+      ],
+      "ilgili_pr": null,
+      "bekci_karari": null,
+      "son_calisma": "2026-11-29T20:30:00Z",
+      "sonraki_guvenli_adim": "Bora mcp__Higgsfield yasağını kaldırır → estimate → üretim",
       "surum": 1
     }
   ],
