@@ -35,3 +35,7 @@ Akademi "en küçük pilot önce 480p" yaklaşımı şirket kuralı (en ekonomik
 
 AÇIK RİSK
 Deny kuralı kapsamı (Higgsfield_AI adı) doğrulanmadı. Fiyatlar sık değişiyor; 2026-11-27 tablosu eskimiş olabilir. Web kaynakları birbiriyle çelişiyor; plan/üyelik farkı (web vs MCP) belirsiz. Bakiye eski.
+
+REVİZYON 1 (2026-11-28): (1) KAYNAK DÜZELTMESİ: "[00:16] I started with four files." alıntısı bu vakayla ilgisizdi, geri çekildi. Doğru alıntı: HF-007 [01:40-01:51] "Before asking for an entire video, do a small connection test. Ask the assistant to inspect the available generation tools and the requirements for the kind of shot you need. Then, generate one short sample." (sources/HF-007.txt satır 95-111). Bu, yetenek kontrolünden SONRA ücretli bir örnek üretimi önerir; knowledge/HF-007.md "harcama izni olmadan sadece yetenek kontrolü" özeti yanlış aktarımdı (Düzeltme v1.1). Sonuç: T09'da fiyat/limit bilinmiyorsa yetenek kontrolü yapılır, örnek üretim BLOCKED kalır; akademi örnek üretimi atlanmaz, şirket kapısına (A2, max kredi) bağlanır.
+(2) RAKAM KAYNAĞI: WebSearch'teki "10 sn 480p = 30 kredi, 10 sn 1080p = 160 kredi" rakamlarının kaynağı Higgsfield blog yazıları (higgsfield.ai/blog/seedance-2-5-pricing-2026 ve ilgili), etiket OKUDUM-ÖZET: arama özeti, sayfa içeriği açılıp doğrulanmadı, kendi ölçümüm değil. "15 sn 720p = 105 kredi" ise Creaa (üçüncü taraf) iddiasıdır. İkisi birbiriyle de repo kaydıyla (8 sn 720p = 56) tam uyumlu olmayabilir -> karar dayanağı değil, BLOCKED kalır.
+Eski metin silinmedi.

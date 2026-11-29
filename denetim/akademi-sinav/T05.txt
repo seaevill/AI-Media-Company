@@ -44,3 +44,5 @@ Kredi: 0. Gerçek üretimde: görsel (sheet) 0,75-1,5 kredi/adet (maliyet-kesfi.
 
 AÇIK RİSK
 Ok yöntemi tek creator beyanı; başarı oranı ölçülmedi. Model işareti sahneye "kopyalayabilir". Küçük tuş farkını modelin ayırt etmesi garanti değil. Bu bir komedi/temas çekimi olabilir; kalite hakemi Bora.
+
+REVİZYON 1 (2026-11-28): QA notları sonrası kontrol. Bu dosyada HF-007 alıntısı yok; HF-006 [23:59-24:23] alıntıları ham kaynakla (sources/HF-006.txt satır 1245-1266) yeniden karşılaştırıldı, doğru. "Ok finalde görünmemeli" sentez eklemesi olarak zaten etiketli. Değişiklik yok; eski metin silinmedi.

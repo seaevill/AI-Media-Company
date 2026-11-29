@@ -54,3 +54,18 @@ AÇIK RİSK
 - Salon figürlerinin klonlaşması (HF-006 [28:31] gözlemi), ağırlık fiziği, atlet/el teması.
 - Nostalji nişinin pazar kanıtı yok.
 - Karakter kalıcılığı birden çok klipte test edilmedi (tek model, tek referans).
+
+REVİZYON 1 (2026-11-28): QA FAIL düzeltmesi (eski bölümler silinmedi; bu bölüm üstteki "izinli hareket" ve STOP tanımlarının yerine geçer). 0 kredi, üretim yok.
+1) İZİNLİ HAREKET = hareket transferi (OPERATING-STANDARD satır "Hareket transferi: İzinli ref + Genjutsu"). Üstteki "güvenli, basit hareket" yeniden tanımı geçersiz; güvenlik koşulu ayrı GATE olarak kalır.
+Kaynak HF-005 [02:28–02:33]: "Genjutsu. It takes an existing clip and swaps the person for our character while keeping the same movement." (https://www.youtube.com/watch?v=CuMS_04kM0Y&t=148.879) — OKUDUM-ÖZET, creator beyanı.
+Hareket referansı GATE'leri (hepsi geçmeden Genjutsu/üretim yok):
+ a. Kaynak: referans klibin kim tarafından, nerede, ne zaman çekildiği yazılı. Kabul edilen kaynaklar yalnız: (i) Bora'nın kendi çektiği klip, (ii) Bora'nın çektirdiği ve yazılı rıza veren kişi, (iii) açık lisansı doğrulanmış klip. Başka creator'ın/internetteki klibin hareketi izinsiz referans OLAMAZ (başka creator içeriği yasak).
+ b. Hak/rıza: referanstaki kişi için yazılı rıza (kimliği değiştirilecek olsa da hareket verisi onundur) ve lisans kaydı; belirsizse BLOCKED.
+ c. Genjutsu "trending built-in template" (HF-005 [02:35]) kullanımı: şablonun kaynağı ve lisansı doğrulanmadan kullanılmaz = UNVERIFIED.
+ d. Kimlik: çıktıda referans kişinin yüzü/sesi kalmaz; Rıza Abi'nin sentetik yüzü sürer (gerçek kişi yüzü yok).
+ e. Hareket güvenliği: referans temassız, hafif tek eylemli (havlu omza atma, kaset çalara yaklaşma); ağırlık kaldırma/çökme/ağırlıkla temas yok.
+ f. Hareket referansı asset-manifest'e ayrı ID (type=motion_ref, rights, consent_ref, source, approved=false).
+ g. Genjutsu erişimi ve fiyatı bu ortamda UNVERIFIED (MCP üretim kapalı); gerçek üretim ayrı onay (A2) ister.
+Plan değişikliği: S2 ve S4 çekimleri, referans klip onaylanınca hareket transferiyle; onay yoksa aynı çekimler hareket referansı olmadan, yalnız metin/ilk kare ile yapılır.
+2) STOP KİLİTLİ: S (surprise) = TEK seçenek: Rıza Abi kaset çaları açar ve salondaki tüm telefonlar aynı anda kaset sesi çıkarır (ses montajda eklenir; görselde: gençlerin telefona bakıp şaşkın kafa kaldırması). Eski iki seçenekli/soru biçimli ifade ve "90'lar dansı" alternatifi İPTAL. T = kimin önce gülmeyeceği; O = Rıza Abi'nin sessiz gülümsemesi; P = "eski salon arkadaşına at". STOP iç puanı yazılmaz (bağımsızlık).
+Maliyet notu: hareket transferi varsa Genjutsu kredisi UNVERIFIED (üstteki tahmine eklenmedi).

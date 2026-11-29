@@ -61,3 +61,8 @@ AÇIK RİSK
 - Ahlaki hikâye türünün bu platformlardaki performansı ölçülmedi (TAHMİN).
 - Model prop tutma/bırakma ve para/el temasında hata verebilir.
 - Seyirci tepkisi: yalnızca Bora ve gerçek izleyici ölçer.
+
+REVİZYON 1 (2026-11-28): QA notu çelişki düzeltmesi (eski bölümler silinmedi; bu bölüm üstteki hook satırının ve "yazı yok" notunun yerine geçer). 0 kredi, üretim yok.
+Çelişki: hook'ta çocuk el yazılı OKUNUR not vardı, ama aynı planda "üretimde yazı beklenmez" yazıyordu. Çözüm: not metni modelden BEKLENMEZ. Üretimde not yalnız boş/bulanık kâğıt (üzerinde okunur yazı yok, istenmeyen yazı kuralı); okunur metin montajda DETERMİNİSTİK OVERLAY olarak (altyazı/metin katmanı, sabit font, 2 sn) eklenir: "Babam bunu bulan iyi insandır diye yazdı". Bu yüzden S1'in üretim promptuna "kâğıt üzerinde yazı yok" yazılır ve kalite kontrolünde modelin ürettiği olası harfler/rakamlar hata sayılır (istenmeyen yazı). Overlay Türkçe metni montajda doğrulanır (yazım kontrolü), ürün/marka adı içermez.
+Aynı kural kira ihtarı (S2) ve ilan (S4) için geçerli: üretimde okunur yazı yok, gerekirse montaj overlay'i.
+Hook zamanlaması: 0–3 sn içinde okunur metin overlay'i 1,5–2 sn görünür kalmalı (okuma süresi gerçek süreyle ölçülür).

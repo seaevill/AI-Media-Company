@@ -46,3 +46,5 @@ Kredi: 0. Gerçek üretimde tek take tahmini: UNVERIFIED. Repo referansı: Seeda
 
 AÇIK RİSK
 Yeni take'in ses tonu/enerjisi komşularla uyuşmayabilir. Telaffuzu ben doğrulayamam. Hatayı transkript aracı yoksa kaçırabilirim. Süre ve fiyat sunucu modeli için doğrulanmadı.
+
+REVİZYON 1 (2026-11-28): HF-007 [03:45-04:05] alıntıları ham kaynakla (sources/HF-007.txt satır 217-243) yeniden karşılaştırıldı, doğru. Not: knowledge/HF-007.md Düzeltme v1.1'e göre creator "bir kısa örnek üret" önerir (ücretli); bu vakadaki yeni take üretimi de A2 + "max N kredi" ister, dry-run izni üretimi kapsamaz. Eski metin silinmedi.

@@ -51,3 +51,19 @@ Kredi: 0 (kuru test). Gerçek üretimde tahmin: UNVERIFIED. Repo kayıtlarından
 
 AÇIK RİSK
 Blender/Bridge erişimi doğrulanmadı; Blender->video modeli aktarımı bu şirkette hiç test edilmedi. Komedi/oyunculuk kalitesi ölçülemez, hakem Bora. Dört kesmenin sürekliliği ancak çıktı izlenince görülür. Üreticinin kredi kaybı iddiası bağımsız ölçülmedi.
+
+REVİZYON 1 (2026-11-28): Koltuk ve konuşmacı haritaları somutlaştırıldı (kurgusal ad/rol; Bora onayı gerekir, TAHMİN/örnek tasarım). Eski metin silinmedi.
+Masa: tek yuvarlak masa, üstten bakış, saat yönü; kamera ana ekseni 6 yönünden (alt kenar) masaya bakar.
+KOLTUK HARİTASI (saat yönü / sabit kimlik):
+ K1 - 12:00 (kameraya en uzak, ortada) - Reis, yaşlı erkek, gri saç, koyu takım
+ K2 - 2:00 (sağ üst) - Selin, orta yaş kadın, kısa siyah saç, bordo bluz
+ K3 - 4:00 (sağ alt) - Murat, genç erkek, sakallı, yeşil kazak
+ K4 - 6:00 (kameraya en yakın, sırtı kameraya) - Ayşe, kadın, uzun kumral saç, krem ceket
+ K5 - 8:00 (sol alt) - Kemal, orta yaş erkek, kel, gözlüklü, mavi gömlek
+ K6 - 10:00 (sol üst) - Deniz, genç kadın, kıvırcık saç, sarı hırka
+KONUŞMA SIRASI (30 sn, 4 kesme) ve göz çizgisi:
+ Shot 1 (0-7 sn, geniş, 6 yönünden yukarı 3/4): K1 konuşur -> bakış K4'e (kameraya sırtı dönük kişiye, ekranda sol alta doğru değil kadraj ortasına); K2 K1'e bakar; K3 masaya; K5 K1'e; K6 K2'ye.
+ Shot 2 (7-15 sn, K4'ün omzu üstünden K1-K2 ekseni): K2 konuşur -> bakış K1; K1 dinler, bakış K2; arka planda K6 K2'ye bakar.
+ Shot 3 (15-23 sn, K5 yakın plan, kamera 8:00 dışında ama masanın K5 yarısında): K5 konuşur -> bakış K1 (ekran sağı yukarı); K4 yanıt vermez, K3 K5'e bakar.
+ Shot 4 (23-30 sn, shot 1 ile aynı geniş açı): K3 konuşur -> bakış K6 (masanın karşı çaprazı, ekran sol üst... K3 sağ alttan K6 sol üste çapraz); K1 K3'e bakar; K6 gülümser/tepki.
+Süreklilik kuralı: 180 derece ekseni her kesmede aynı yarıda; ekran yönü (sol/sağ) K1-K6 için shot 1 ve shot 4'te AYNI; kimlik/kıyafet kodları değişmez. Tablo gate'te onaylanana kadar prompt yazılmaz. Kaynak: bu tasarım benim; HF-001 [06:28-06:33] yalnız "kim nerede oturuyor" gereksinimini söyler.
