@@ -1,0 +1,26 @@
+# BEKÇİ KARARI — Akademi "kalıcılaştırma" önerisi
+
+**KARAR: RED (paket olarak).** Dördü kural ihlali, ikisi değiştirilerek kabul. egitim/ ve hf-* dosyaları bana kapalı; HF-006, F05, F18 ve "14 test geçti" UNVERIFIED. Okuduklarım: CLAUDE.md, ANAYASA, K-029, K-036, K-038, K-039, hafiza/.
+
+## Madde madde
+
+1. **RED.** Yeni konsey ve yeni .md CLAUDE.md kural 6 ile yasak; konseyler karar dayanağı değil (kural 8). Ek risk: yeni dosya + madde 5'teki örnek cevaplar birleşince sızıntılı, ezber dolu ikinci bir bilgi kaynağı doğar. Alternatif: mevcut dosyaya satır.
+2. **DEĞİŞTİREREK KABUL.** "TESTED" tek bulguya verilmez; KANITLANMIS-YONTEMLER "birden fazla yeterli deney" ister. Tek gözlem hafiza/HIPOTEZLER.md'ye "denendi, kesin değil" diye girer. "Video var" kanıt değil: ben göremedim, hakem Bora (kural 3, 4). Kaynak, n, model sürümü yazılır. Skill değişikliği ayrı bir denetimden geçer; bu denetim yalnız öneri hakkındadır, skill metni henüz önümde değil.
+3. **RED (içerik UNVERIFIED).** F05/F18 satırlarını görmedim; mantık yine geçerli: başarısızlık silinmez (Anayasa 20, 16). Bilmek çözüm değil (kural 2); "uyarı vermedi" yanlış-negatif olasılığını dışlamaz. Satır "çözüm önerildi, doğrulanmadı" olarak kalır; bilinen hatalı örnekle araç testi eklenir (yakalanan/kaçan/yanlış alarm, K-036'daki Bekçi ölçüm yöntemi).
+4. **RED.** Kendi cevabını PASS işaretlemek bağımsız doğrulama değil (Anayasa 18, 23). Dayanak K-029 ("kanıtsız yeterlilik yok"; gerçek videoya erişemeyen ajan video analizinde yeterli sayılmaz). Not: K-036'nın "seviye yükseltilmez" cümlesi yalnız komedi becerisi içindir; genellemiyorum. Somut yol: K-039(3) çalışanların birbirini eleştirmesi; bu tur gibi çapraz kör eleştiri ve Bekçi'nin yakaladığı/kaçırdığı sayıları kanıt dosyası olur. Seviye değişimini Bora onaylar.
+5. **DEĞİŞTİREREK KABUL.** Soru + cevap anahtarı skill'e girmez (sınav sızıntısı, defterdeki G-0046 dersi). Soyutlanmış ilke ve hata kalıbı, kaynak etiketiyle girer; anahtarlar sınav klasöründe kalır.
+6. **RED.** Tek commit, main'e push, Bora'ya sonra özet: Anayasa 18, 19 ve CLAUDE.md "önce Bora'ya söyle" düzenine aykırı. Küçük, ayrı, denetlenmiş commit'ler; Bora onayından sonra.
+
+## Doğru kalıcılaştırma yolu
+
+(a) Bilgiyi mevcut dosyaya, tek satır, kaynak ve "denendi, kesin değil" etiketiyle yaz. (b) Hatalar açık kalsın; "çözüldü" yalnız bağımsız yeniden test ve kanıt dosyasıyla. (c) Seviye: çapraz eleştiri + yakalama sayıları, yeni oturumda erişim doğrulaması (K-039(3)). (d) Önce öncesi/sonrası farkı ölç, sonra yaz.
+
+## BORA'YA SORULACAKLAR
+
+Bora kararı: madde 4 ve 6. Tek cümle: "Ajanların seviyesini ben izleyip karar verene kadar yükseltmesinler mi; öğrendiklerini yeni dosya açmadan mevcut dosyalara 'denendi, kesin değil' diye mi yazalım?"
+
+MALİYET: 0 kredi (A1 Claude kullanımı).
+
+## DÜZELTME NOTU
+
+Kabul: K-036 atfı daraltıldı, K-029'a taşındı; madde 3'e UNVERIFIED; "ayrı denetim" çelişkisi netleştirildi; K-039(3) somut alternatif; madde 1+5 birleşik risk; Bora cümlesi sadeleşti. Ret: yok.

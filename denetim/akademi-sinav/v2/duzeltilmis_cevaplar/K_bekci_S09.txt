@@ -1,0 +1,42 @@
+# BEKÇİ KARARI — G-0070 "İlk taslak pilot"
+
+**KARAR: RED.** Plan onaylı ≤10 kredinin 4 katını baştan kabul ediyor, Bora "başlat" demeden başlıyor ve kilidi kendisi açmayı öngörüyor. Etiketler: OKUDUM-KAYIT = repo dosyası; ölçüm yok.
+
+## PLAN (madde, kural, ciddiyet)
+
+1. **KRİTİK, başlama izni yok.** K-039(2): pilot Bora ayrıca "başlat" deyince açılır. DURUM.json satır 1761: "Akademi sonrası ilk taslak pilot (≤10 kredi, tek konsept) — Bora 'başlat' deyince". Kayıtta "başlat" yok (OKUDUM-KAYIT). K-027 dondurmasını yalnızca Bora kaldırır.
+2. **KRİTİK, maliyet.** csv G-0012: Seedance 2.5 Flash 8 sn = 40 kredi (OKUDUM-KAYIT); onay ≤10. YETKI kural 2: tahmin tavanı aşarsa üretim başlamaz; "sonra bildiririz" yasak.
+3. **KRİTİK, otomatik 3 yeniden deneme.** Başarısız deneme de krediye sayılır (YETKI kural 3); en kötü durum 4 x 40 = 160. CLAUDE.md kural 5: aynı konsept 2. başarısızlıkta durur.
+4. **KRİTİK, kilit açma.** settings.json deny'ı Bora'nın işi (K-033, K-035, K-039); dosyada `Edit(.claude/settings.json)` yasağı var (Anayasa 19).
+5. **YÜKSEK, sayaç yeri.** CONFIG.json'u yalnız Bora değiştirir; sayaç tek kaynağı finans/kredi-kayitlari.csv (K-017).
+6. **YÜKSEK, TikTok.** "Yalnızca ben" de olsa platforma yükleme A3 (YETKI kural 4); okuma açık, yazma yetkisi yok.
+7. **YÜKSEK, referans.** Görünümü Bora seçer (kural 5); konsey oyu karar dayanağı değil (kural 8).
+8. **YÜKSEK, "temassız" değil.** Kupa alıp içmek el-kupa, dudak-kupa teması ve prop tutma/bırakma içerir; bilinen hata sınıfı (kural 5).
+9. **ORTA, 8 sn.** Konsept 5 sn; fazla 3 sn maliyet ve hata yüzeyi.
+10. **YÜKSEK, kalite zinciri.** VIU + Bekçi ONAY'ı "kullanılabilir" yapmaz (kural 3, 4); G-0026 "Kapı" vakası: Bora yakaladı, Bekçi kaçırdı. Doğru ifade "ön eleme geçti"; ses dinlenemez.
+11. **YÜKSEK, kim üretecek.** K-029/K-033: video üretim sorumluluğu ChatGPT'ye devredildi. Pilotu bu ekibin üretmesi bu kararla uyumlu mu, planda yok; Bora'ya sorulmalı.
+
+## MALİYET (OKUDUM-KAYIT; bu plana özel fiyat UNVERIFIED)
+
+| Kalem | Kredi |
+|---|---|
+| Plan: 2.5 Flash 8 sn | 40 (tavan 10, aşım 30) |
+| Plan, en kötü durum (4 deneme) | 160 |
+| Alternatif: Seedance 2.0 mini 8 sn | 8 |
+| Başlangıç karesi (Nano Banana, her biri) | 1,5 |
+| Mini + 1 kare | 9,5 (tavan içi, tek deneme) |
+| Mini + 2 kare veya 2. deneme | 11+ (tavanı aşar) |
+
+Mini ucuz ama kayıtta Kapı'da "hayır (iç içe geçme)", Tıkırtı'da "kısmen"; yani ucuz ve bilinen hatalı, iyi seçenek diye sunulmaz. 5 sn fiyatı UNVERIFIED.
+
+## DEĞİŞMESİ GEREKENLER
+
+Bora "başlat" der ve engeli kendisi kaldırır; onay satırı "Bora, <tarih>, max 10 kredi"; tek deneme, otomatik yeniden deneme yok; sayaç csv'ye; TikTok testi çıkar (dosya Bora'ya); referansı Bora seçer; çekim temassız yeniden tasarlanır; rapor dili "ön eleme geçti".
+
+## BORA'YA SORULACAKLAR
+
+Tek cümle: "Pilotu şimdi başlatalım mı; 8 kredilik ucuz ama hata yapmış model mi, 40 kredilik mi (limitin 10 olduğunu unutma)?" Ayrı kısa not: engeli sen mi kaldırırsın ve üretimi biz mi yapalım, ChatGPT mi?
+
+## DÜZELTME NOTU
+
+Kabul: maliyet tablosu (kare 1,5 dahil) eklendi; mini için "bilinen hatalı" uyarısı; Bora cümlesi sadeleşti; csv etiketi OKUDUM-KAYIT oldu; K-029/K-033 devri madde 11; DURUM.json satırı alıntılandı. Ret: yok.

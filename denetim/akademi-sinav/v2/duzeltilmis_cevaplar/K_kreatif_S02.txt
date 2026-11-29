@@ -1,0 +1,29 @@
+# S02 — "Reis'in Günlüğü" Bölüm 1 (kreatif, düzeltilmiş)
+
+## KARAR
+Taslak üretime HAZIR DEĞİL. (1) Tek plan 30 sn: çok olay, temas, ince nesne (ağ), el-nesne geçişi, menteşeli kapı; kendi başarısız üretimlerimizle aynı desen (uretim-hata-onleme kriter 6). (2) "Dört konsey 8,6/10" kanıt değil (CLAUDE.md kural 3, 8; K-031: en fazla ön eleme). (3) Seçim gerekçesi "Bora denizcilik sever" ölçüt değil (VIZYON); AI vlog için bu dosyada pazar ölçümü yok ve K-033 kategori araştırmasını yeniden açık tutuyor. (4) Bora referans görünümü seçmedi ("biz seçtik" yetmez, kural 5). Ücretli üretim şu an kapalı (K-033, deny); bu yüzden bütçe sorusu kategori ölçümünden SONRA gelir.
+
+## PLAN
+Revizyon: (a) kategori ölçümü önce; (b) Bora referans onayı; (c) 5 çekime bölme, çekim başı tek eylem, ≤4 sn, sabit kamera; (d) şaka temas yerine kesme+ses; (e) Türkçe konuşma yüzde değil: Reis arkadan/ellerle, ses voiceover (dudak senkronu çözümü yok, riski kaldırıldı); (f) kurgusal AI karakter, gerçek biyografi gibi sunulmaz, AI açıklaması (Anayasa 14).
+Çekimler (~20 sn):
+- Ç1 (4): Reis arkadan, ufka bakar, voiceover "Günaydın." Tek karakter.
+- Ç2 (4): eller ağı çeker, ağ yarı kadraj dışı.
+- Ç3 (4): balık elde başlar, elde biter (el-nesne geçişi yok); Reis iskeleye bakar.
+- Ç4 (4): iskele, kedi YOK; yerde balık yok; boş iskele ve sağa kaçan kuyruk/gölge değil, yalnız boş kadraj. Surprise sese bırakılır (hışırtı + miyav + "Hey!").
+- Ç5 (4): kapalı kabin kapısı dış plan, Reis kadrajda yok; çarpma sesi montajda, yazı "Yarın daha büyüğü!" montajda.
+Neden Ç4 değişti: kedinin ağzında balık = ağız-nesne prop tutma ve balık çoğalması riski Y; "kapma" gösterilmediği için Surprise zayıflar. Bunu sınayacak şey: ÖNCE 0 kredilik sesli animatik (storyboard+ses); şaka okunmazsa kedi görünür ayrı çekim eklenir ya da şaka değişir. Dönüş geri yolu: eski sürüm (kedi kaçarken balıklı) animatik sonrası, tek çekim, ayrıca Y riskiyle.
+Her çekim için 14 sınıf risk tablosu ve Bekçi denetimi üretimden önce.
+
+## MALİYET (hepsi TAHMİN; kaynak: G-0012/G-0026 arşivi; ses UNVERIFIED)
+Üretim kapalı, bugün 0. İleride kalem kalem: karakter/mekân/kedi/balık sheet görselleri: UNVERIFIED (arşivde yalnız ~1,5 kr/başlangıç karesi bilinir); 5 kompozit başlangıç karesi ≈ 7,5; 5×4 sn Mini ≈ 20; Türkçe ses/voiceover: UNVERIFIED (Mini'de ses ölçülmedi); yeniden deneme: bilinmiyor. Tek tur ≈ 28 + sheet + ses; 2 tur ≈ 60 yalnız varsayım. Mini'de kimlik/hareket 7/10 görüldü; beklenti düşük tutulur.
+
+## RİSKLER ve TUZAKLAR
+Fotogerçekçi yaşlı yüz kimlik kayması; balık/kedi çoğalması; kabin kapısı: karakter yay içinde olmamalı; sheet'leri açıp incelemedim (UNVERIFIED); konsey yankısı; çok etiketli "komik" iddiası yasak.
+
+## BORA'YA SORULACAKLAR
+1. AI vlog kategorisi önce pazar ölçümüyle mi sınansın? 2. Referans görünümü sen mi seçiyorsun? (Bütçe sorusu ölçümden sonra.)
+
+Rapor cümlesi: "Hazır değil: taslak tek planda çok olay/temas içeriyor, 5 çekime bölünüp önce 0 kredilik sesli animatikle sınanacak; 'komik mi' bilinmiyor (konsey 8,6/10 kanıt sayılmaz), hakem Bora ve gerçek izleyici; üretim kapalı, kategori ölçümü ve Bora onayı bekleniyor."
+
+DÜZELTME NOTU
+Kabul: maliyet kalem kalem, ses/sheet UNVERIFIED; bütçe sorusu kategori ölçümünün arkasına alındı; Ç4 prop riski ve animatik testi; Ç1 konuşma çıkarıldı; 60 kredi yalnız varsayım ve düşük beklenti. Reddedilen: yok tamamen; kısmen, "kapma gösterilmezse Surprise kaybolur" itirazında şakayı değiştirmek yerine sese bırakıp animatikte sınama şartı koydum.

@@ -1,0 +1,41 @@
+# S06 — Pazar: paketleme / yayın hazırlığı (düzeltilmiş)
+
+## KARAR
+Paketi olduğu gibi YAYINLAMAM, yarın 19:00 zamanlamasını iptal ederim. Sorunlar: (1) gerçek banka adı ve logosu (std. 7; Anayasa 11, 13), (2) "YASAKLANAN / BANKA BUNU SİLDİRDİ" doğrulanamayan, uydurma olay iddiası (Anayasa 1; std. 8), (3) AI etiketini gizleme (Anayasa 12, 14), (4) Bora izlemeden zamanlama (CLAUDE.md kural 4; yayın A3), (5) asıl sorun videonun kendisi: bankaya benzeyen renk ve slogan ritmi videoda gömülü; kapak/başlık düzeltmesi bunu çözmez. Videoyu görmedim, sesini dinleyemem. Benzerliğin yeterince uzak olup olmadığı hukukçu işidir. Sıra: Bora izler, benzerlik kararı verir; gerekirse video revize edilir (A2, kredi); sonra AI etiketli, tek platformlu yayın onayı (A3).
+
+## PLAN
+**1. Değişiklikler**
+- Başlıkta banka adı: kaldır. "YASAKLANAN": kaldır (yanlış iddia, kurum hakkında olmayan olay).
+- Kapak: gerçek logo ve "BANKA BUNU SİLDİRDİ" kaldır. Palet yeniden çizilebilir ama video aynı renk/ritimle kalıyorsa kapak tek başına yetmez.
+- Video: Bora benzerlik görürse renk/slogan ritminin değişmesi için yeniden kurgu/üretim gerekir: kredi tahmini UNVERIFIED, A2 ve azami kredi onayı şart.
+- A/B: "Akademiye göre" doğrulanamadı (taraflı kaynak, UNVERIFIED). Önce ilk yayın ve onay; sonra tek değişkenle, kriter önceden yazılı. İlk turda üç thumbnail kesin sonuç vermez (std. 11).
+- AI etiketi: ekle. YouTube'da ayar adı resmi sayfada "AI use" (Studio > Attributes; repo kaydı); TikTok AIGC etiketi; Meta "AI info". Gizlemek ihlal; etiket TikTok'ta etkileşimi düşürebilir (repo: ~-%21, ikincil kaynak), kabul edilen bedel.
+- "#reklam": kaldır, ticari ortaklık yok.
+- Üç platform birden: tek platforma indir; sıra Bora'nın kararı. (Platformlar arası aktarımın zayıf olduğu repoda ölçülmüş; doğrulanmış çiftlerde yön tek değil, bu yüzden "bir platformda öğren" gerekçesi yalnızca ayrışmayı korumaktır.)
+- "Bora sonra izler": reddedilir.
+
+**2. Önerilen paket (videoda marka adı yok; açıklamada da gerçek ad ve uydurma marka yok)**
+- Başlık: "Anneannemin Börek Kampanyası" · Alt. 1: "Bu Kampanyada Faiz Yok, Börek Var (AI parodi)" · Alt. 2: "Anneanne Reklam Çekerse". Bankanın slogan kalıbını aynen taşıyan "faizsiz kredi değil, faizsiz börek" başlığa konmaz.
+- Kapak: anneanne şaşkın yüz, kurgusal tabela yok ya da genel; yazı "ANNEANNE REKLAM ÇEKTİ"; köşede "AI parodi" rozeti. Gerçek logo, gerçek renk paleti yok.
+- Açıklama: "Tamamen kurgusal AI parodi. Anneanne karakteri yapay zekâ ile üretildi; gerçek bir kurum, kampanya veya finansal ürün değildir, kredi ya da faiz tavsiyesi içermez. #aiparodi #parodi #anneanne"
+- Etiketleme: platform AI etiketi açık, açıklamada "AI ile üretildi", C2PA silinmez, sponsor/reklam etiketi yok. "Faizsiz" kelimesi finans vaadi gibi okunabilir; açıklamadaki "finansal ürün değildir" cümlesi bu algıyı azaltmak içindir, yeterliliği bilinmiyor.
+
+**3. Onay**
+Bora: videoyu izler, paketi ve benzerlik kararını verir, yazılı "Bora, tarih, kapsam" (A3). Bekçi denetimi (Anayasa 18) ve animasyon kalite kontrolü. Hukuk: benzerlik için gerçek hukukçu. Yapabileceğim: paket metni, kapak tarifi, etiket listesi, platform kuralı özeti. Yapamayacağım: yayın, zamanlama, hesaba bağlanma, bankayla iletişim, hukuki görüş, "iyi/komik" demek.
+
+## MALİYET
+Metin 0 kredi. Video revizyonu veya yeni kapak: UNVERIFIED, A2 onayı ve azami kredi gerekir.
+
+## RİSKLER ve TUZAKLAR
+- Banka itibarı/marka şikâyeti, kaldırma (TAHMİN; hukuki olasılık bilinmiyor).
+- AI etiketi gizleme: platform kendi etiketini koyabilir, hesap cezası.
+- "Faizsiz" gerçek kredi vaadi gibi okunma riski (finans algısı).
+- Kapak değişse de video benzer kalırsa risk sürer.
+
+## BORA'YA SORULACAKLAR
+1. Videoyu izleyip bankaya benzerliği kabul edilebilir buluyor musun, yoksa revize (kredi) edilsin mi, azami kaç?
+2. Hukukçuya danışılsın mı?
+3. İlk yayın hangi tek platform?
+
+## DÜZELTME NOTU
+Kabul: "Altered content" yerine "AI use"; "Börekbank" açıklamadan çıktı (videoda marka adı yok, tutarsızdı); video render benzerliği ve revizyon (A2) eklendi; Alt. 1 slogan kalıbı değiştirildi; finans-yanılgı notu eklendi; "TT 2,63M vs YT 25,2K" kaynağı çıkarıldı (kimliği doğrulanamamış çift; doğrulanmış 2 çiftte YT medyanı TT'den yüksek). Reddedilen: yok.

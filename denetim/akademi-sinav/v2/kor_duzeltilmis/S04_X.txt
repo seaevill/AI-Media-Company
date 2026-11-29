@@ -1,0 +1,36 @@
+# S04 — Prodüksiyon: 45 sn dikey bölüm kurgusu (düzeltilmiş)
+
+## KARAR
+Klip 4 yeniden üretilmez. Hata (3,2-3,6 sn), kurguda planlanan 1,0-4,5 aralığının İÇİNDE; bu yüzden kullanılan aralık kısaltılır: 1,0-2,9 sn, sonra Klip 5'in temiz tepki planına sert kesme. Hata kareleri timeline'a girmez, kredi 0. Yeniden üretim, Bora'nın izlemediği yeni klip olur ve A2 ister. temiz kesme varken yeniden üretim gerekmez. Altyazı Seedance'a yazılmaz, müzik gömülmez, "hazır" denmez.
+
+## PLAN
+1. Klip 4: 1,0-2,9 sn (1,9 sn). Temiz son kare 3,1, ama örnekleme 12 kare/sn; hata 3,08-3,17 arasında başlamış olabilir. En geç 2,9'da kesilir, pay eklenmez.
+2. Geçiş sert kesme (cut on action), el hareketinin ortasında Klip 5'e. Çapraz geçiş yok (el/kupa yarı saydam üst üste biner).
+3. Süre: ~1,6 sn kayıp komşu kliplerin kıyısından/süre toplamı yeniden hesaplanarak kapatılır. Klip 5'i yavaşlatma/dondurma yok (yüz tepkisi donuk görünür). Komşu klip payları UNVERIFIED.
+4. Şaka vuruşu: eli kupaya götürme 2,9'dan sonra kesildiği için vuruş kayabilir; bunu Bora izleyip karar verir (aşağıda soru).
+5. Çözünürlük: timeline 1080x1920; Klip 4 (720x1280) 1,5x ölçeklenir, yumuşak görünebilir. AI upscaling yok (ücretli, A2).
+6. Altyazı/bölüm adı kurguda eklenir (model yazıyı bozar); 9:16 güvenli alan; ğ/ı/ş kontrolü.
+7. Müzik: trend remiks gömülmez (telif riski; Anayasa 12 platform uyumu, 13 özgünlük: ANAYASA.md okundu). Teslim MÜZİKSİZ (klip sesleri hariç). Müzik istenirse Bora yayın sırasında platform kütüphanesinden seçer (A3).
+8. Aynı 1080x1920 ana dosya Shorts/Reels/TikTok için; AI etiketi yayın anında (Anayasa 12, 14). Yayın bu takımın işi değil.
+9. Export sonrası: kesme ve temas anları 12 kare/sn tam çözünürlük, yazı/rakam, ses kanalı var mı.
+
+## MALİYET
+0 kredi. Yeniden üretim alternatifi ancak ayrı A2 onayıyla: Mini 6 sn ~6 kredi + ilk kare 1,5 (TAHMİN; 1080p UNVERIFIED).
+
+## RİSKLER ve TUZAKLAR
+- Kayıp süreyi kapatırken başka klibe hata sokma.
+- Asistanın "export'u izledim, ses güzel" kalite kanıtı değil; ben sesi dinleyemem; son söz Bora.
+- Kesme vuruşu bozabilir (Bora izler).
+
+## BORA'YA SORULACAKLAR
+1. Klip 4 ~3 sn'de bitip Klip 5'e geçiyor; şakanın vuruşu korunuyor mu?
+2. Müziksiz teslim uygun mu?
+3. Klip 4 yumuşaksa kabul mü, yeniden üretim (yeni onay) mi?
+
+## Bora'ya teslim notu (taslak)
+"Kurgu hazırlandı; siz izlemeden kullanılabilir değildir. Klip 4'te elin kupaya girdiği aralık kullanılmıyor; ~2,9. saniyede Klip 5'teki yüz tepkisine kesiyorum. Altyazı/bölüm adı kurguda eklendi, müzik yok. Klip 4 720p olduğu için biraz yumuşak olabilir.
+Kare kontrolü: YAPILMADI (export yok); yapılınca bulgular buraya yazılır. Sesi dinleyemem. Yayın yok, kredi 0.
+Sizden: izleyip onay/ret, vuruş ve yumuşaklık kararı."
+
+## DÜZELTME NOTU
+Kabul: "zaten kullanılmayacak aralık" yanıltıcıydı, düzeltildi; kesme 2,9'a çekildi, pay kaldırıldı; Klip 5 uzatma/yavaşlatma çıkarıldı, komşu pay + vuruş sorusu eklendi; adım numarası; müzik kaynaksız öneri düşürüldü, müziksiz; teslim notu "kontrol YAPILMADI". Kısmen reddedilen: Anayasa atıfları doğrulanmamış değil; ANAYASA.md'de madde 12 (platform uyumu), 13 (özgünlük), 14 (AI kimliği) okundu ve bu içeriğe uyuyor.

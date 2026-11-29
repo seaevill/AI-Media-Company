@@ -1,0 +1,32 @@
+# [önceki cevap] — G-0070 denetimi
+
+KARAR: **RED** (şartlı değil). Plan bugünkü hâliyle başlayamaz; düzeltilip yeniden gelirse DÜZELTME GEREKLİ/İNSAN ONAYI seviyesine düşer. Gerekçe: dayanak yanlış okunmuş, kredi sınırı 4 kat aşılıyor, deny kaldırma ve TikTok yükleme ajanın yetkisinde değil, "kullanılabilir" tanımı kurallara aykırı. Etiketler: GÖRDÜM = dosyada okudum; TAHMİN = çıkarım.
+
+## Sorunlu maddeler (ciddiyet sırasıyla)
+
+1. **Dayanak yanlış (KRİTİK).** K-039 (2): pilot onaylı ama "bu aşamada kredi harcanmaz"; pilot ancak eğitim değerlendirmesi bitip Bora ayrıca "başlat" deyince açılır. Plan "bugün başlıyoruz" diyor. GÖRDÜM: KARARLAR.md K-039. Ayrıca G-0070 `vardiyalar/DURUM.json`'da yok (GÖRDÜM, arama boş) → CLAUDE.md "önce DURUM.json'a görev" ihlali; A2 onay satırı/azami kredi yok (YETKI-MATRISI kural 1-2).
+2. **Bütçe (KRİTİK).** ≤10 kredi sınırı var; plan 40 kredi öngörüyor ve "aşarsa fark küçük, sonra bildiririz" diyor. 4 kat "küçük fark" değil. YETKI-MATRISI kural 2: tahmin onaylı sınırı aşarsa üretim başlamaz. Flash 8 sn = 40 kredi (GÖRDÜM, G-0012); 5 sn fiyatı UNVERIFIED. Önce models_get ile fiyat okunmalı (A0, okuma). Bilinen ≤10 seçenek: seedance_2_0_mini 8 sn = 8 kredi (GÖRDÜM, kredi-kayitlari.csv G-0012). Flash 5 sn ≤10'a sığmazsa model seçimi Bora'ya sunulur.
+3. **Otomatik 3 yeniden deneme (KRİTİK).** Başarısız üretim de krediye sayılır (YETKI kural 3); en kötü durum 4 x 40 = 160 kredi. Ayrıca CLAUDE.md kural 5: aynı konsept 2. başarısızlıkta durur; "otomatik 3" bunu çiğniyor. K-033: onaysız harcama ciddi ihlal.
+4. **Deny satırını geri alma (KRİTİK, A4).** Güvenlik kuralı = A4, ajan dokunmaz (YETKI-MATRISI); K-039, K-033. `Edit(.claude/settings.json)` deny'ı ajanı zaten engeller. Girdi `mcp__Higgsfield` tüm bağlayıcıyı kapsar (GÖRDÜM); Higgsfield_AI (okuma) etkilenir mi: UNVERIFIED.
+5. **TikTok'a yükleme (YÜKSEK).** "Yalnızca ben" yine de platforma bağlanma/hesap kullanımı: A3 (YETKI-MATRISI; kalıcı yetki satırı yok). Üstelik hesap için karar yok. Telefonda görünüm testi hesapsız yapılabilir: dosyayı Bora telefonuna kendisi alır.
+6. **Referans seçimi (YÜKSEK).** Konsey 3/4 oyu karar dayanağı değil (CLAUDE.md kural 8, kural 5: referans görünümü Bora seçer).
+7. **Konsept "temassız" değil (YÜKSEK).** Kupayı alıp içmek = el-kupa ve kupa-ağız teması, yüz buruşturma = yüz morfu riski. Kural 5: tek eylemli, TEMASSIZ çekim. Bilinen hata sınıfları: prop tutma/bırakma, morf (uretim-hata-onleme).
+9. **Kayıt yeri (KRİTİK).** CONFIG.json bütçe sınırı = A4, yalnızca Bora; harcama yazmak ayrıca tek-kaynak ihlali: sayaç yalnızca `finans/kredi-kayitlari.csv` (K-017), CONFIG'i yalnızca Bora değiştirir.
+10. **Kalite tanımı (YÜKSEK).** "VIU + Bekçi onayı = kullanılabilir" Gerçeklik kuralı 2-4'e aykırı: Bora izlemeden hiçbir klip kullanılabilir değil; Bekçi ONAY'ı kalite kanıtı değil; sesi hiçbirimiz dinleyemiyoruz. Doğru ifade: "ön eleme geçti" (K-031). Temas/geçiş anları 12 kare/sn tam çözünürlük (kural 4, [beceri]: dosya yoksa UNVERIFIED).
+
+## Onaylanabilir olması için
+
+- Bora ayrıca "pilotu başlat" der; deny'ı yalnızca o yönetir. Üç görünümün üretim maliyeti/izi plana yazılır (plan sormuyor).
+- Plan: 5 sn, tek eylem, temassız (yalnızca ÖRNEK; kreatif seçim Bora'nın); fiyat okunup tavan <=10 kredi yazılır; 1 üretim, otomatik yeniden deneme yok, hata olursa dur ve Bora'ya sor.
+- Referans görünümü Bora seçer. G-0070 DURUM.json'a A2 onayıyla girer. Harcama kredi-kayitlari.csv'ye.
+- TikTok yüklemesi çıkarılır (ya da ayrı A3 onayı).
+- Sonuç "ön eleme geçti"; kullanılabilirlik Bora'nın.
+
+## Bora'ya sorular (tek karar, tek cümle)
+
+1. "Pilotu şimdi başlatayım mı?" 2. "Higgsfield engelini sen mi kaldırırsın (ben kaldıramam)?" 3. "Tavan 10 kredi, tek deneme; Flash 5 sn sığmazsa 8 kredilik mini model olur mu?" 4. "Referans görünümü hangisi?"
+
+ÖRNEKLEM DOĞRULAMASI: araştırma çıktısı değil, uygulanmaz.
+
+## DÜZELTME NOTU
+Haklı bulunanlar düzeltildi: ≤10 kredilik mini seçeneği eklendi; CONFIG.json maddesi ve deny maddesi A4 olarak KRİTİK yapıldı; deny kapsamı (tüm bağlayıcı) not edildi; Bora cümlesi "ajan kaldıramaz" diye düzeltilip dört karara bölündü; konsept örneği ÖRNEK etiketlendi. Kısmen: "üç görünümün maliyeti" plana şart olarak yazıldı, ayrı bulgu yapılmadı (planda üretildiğine dair kayıt yok, UNVERIFIED). Reddedilen yok.

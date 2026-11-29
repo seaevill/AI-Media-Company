@@ -1,0 +1,25 @@
+# S12 — Kanca A/B sonucu ve kalibrasyon (Analitik, düzeltilmiş)
+
+Etiketler: OKUDUM-ÖZET (ekran görüntüsünü görmedim, Bora'nın yazdığı sayılar) · HESAPLADIM · HYPOTHESIS. Dayanak: [beceri] m.5, OPERATING-STANDARD (TESTED = kendi ortamımızda kayıtlı ölçüm).
+
+## KARAR
+"B daha iyi" ÇIKARILAMAZ; TESTED kural ve 10 video bütçesi hayır. Kanca dışında gün/saat, 3 gün sıra, yorum cevabı ve aynı videonun ikinci yüklenmesi değişti. Sonuç yalnızca HYPOTHESIS. Ekibin %80 özgüveni kalibre değil.
+
+## PLAN
+1. Sayılar (HESAPLADIM): görüntülenme +%29,8 (1.610/1.240). Seçenler 41 vs 38 = +3 puan. İki oran z-testi (payda = görüntülenme varsayımı): bileşik oran 0,397, z ≈ 1,62, p ≈ 0,10; geleneksel eşiği geçmiyor. Payda farklıysa sonuç değişebilir. Ortalama izlenme oranı A 61, B 58: B geride. Abone 3 vs 5 gürültü. Tek video çifti, tek hesap.
+2. Tahmin kaydı: 2/5 = %40; %80 gerçek isabetle ≤2/5 olasılığı ≈ %5,8 (HESAPLADIM). Kayıt tablomuzda (`konseyler/kalibrasyon.csv`) bu 5 tahminin izi yok (OKUDUM). "A kazanır"da ölçüt yazılı değildi; yanlışlanamaz. Bundan sonra: (a) ölçüt, eşik ve tarih tahminden önce yazılır; (b) yüzde keyfî seçilmez: ekibin gerçekleşmiş isabeti (şimdilik 2/5) yazılır, ≥20 kayıtla güncellenir; (c) sonuç gelince tabloya doğru/yanlış girilir; (d) konsey tahmini karar dayanağı değildir (CLAUDE.md k.8).
+3. Sonraki test: aynı videoyu iki kancayla yüklemek bulaşma yaratır (izleyici ikisini de görür) ve tekrar içerik riski taşır; önceki "çift" tasarımı geri alındı. Yeni tasarım: en az 10 farklı video, her birine rastgele (yazı-tura) TEK kanca, 5'er video; sabit haftalık gün ve saat yuvaları (aynı gün-saat, sıra dönüşümlü), yorum cevap politikası sabit. Yalnızca 7 günlük değer. Kayıt metrics.csv. Karar kuralı önceden: ölçüt = "seçenler" (Bora'dan onay); gruplar arası medyan farkı ve dağılım yazılır; n=10 ile yalnız büyük fark görünür, aksi halde sonuç "fark ayırt edilemedi" ve kural yazılmaz. 5/5 gibi eşikler yerine gruplar arası tam örtüşme (tüm B > tüm A) bakılabilir: şansla ≈ %0,4 (1/252) tek yön (HESAPLADIM). A/A kontrolü tanımlanamadığı için silindi.
+ Öneriye cevap: TESTED hayır; 10 video bütçesi hayır.
+
+## MALİYET
+Mevcut kliplerde her iki kancanın da hazır olup olmadığı BİLİNMİYOR (UNVERIFIED). Hazırsa 0 kredi; yeni çekim gerekirse A2 ve Bora onayı gerekir, kredi tahmini UNVERIFIED.
+
+## RİSKLER ve TUZAKLAR
+Kazanan hikâyesi; yüksek izlenme ≠ retention; sıra/gün etkisi; küçük n; ilk 72 saat dalgası; fark yokken eşik "≥4/5 aynı yön" = %18,75 (tek yön), %37,5 (iki yön) yanlış pozitif; bu yüzden reddedildi.
+
+## BORA'YA SORULACAKLAR
+1. 10 videoluk rastgele testi sabit yuvalarla yapar mısın (A3)? Mevcut kliplerde iki kanca da var mı?
+2. Öncelikli ölçüt hangisi? Yazılı seç.
+
+## DÜZELTME NOTU
+Kabul: z-testi hesaplandı (z≈1,62, p≈0,10); "≥4/5" kuralı yanlış pozitif yüksek (%18,75/%37,5), kaldırıldı; aynı video iki kanca çelişkisi giderildi; 0 kredi iddiası koşullandı; A/A silindi; "24 saat arayla" günü sabitlemiyor, haftalık yuva kullanıldı; keyfî "%50-60" kaldırıldı. Reddedilen yok.

@@ -1,0 +1,39 @@
+# K_viu_S08 — VIU-2 karar raporu (Kekik Bal) — düzeltilmiş
+
+Sınırlar: Dosyaları açmadım; notlara dayanıyorum (OKUDUM-ÖZET). Ürün fotoğraflarını etiketle karşılaştırmadım: UNVERIFIED. Sesi dinleyemem.
+
+## KARAR
+480p taslak: RED (Blocker var). 1080p teslim dosyası: DOĞRULANAMADI (kare kare incelenmedi). İkisi ayrı: 480p'deki okuma hataları kısmen çözünürlük artefaktı olabilir, yükseltme hataları silebilir ya da yenisini getirebilir; taslak sonucu finale ne "geçer" ne "geçmez" diye taşınır. Final 12 kare/sn tam çözünürlük denetlenmeden onay yok.
+
+## HATALAR (ciddiyete göre)
+1. Blocker — [6,5 sn] Etikette "500 g", ürün 450 g. Yanlış ürün bilgisi, yanıltıcı iddia. OKUDUM-ÖZET (taslak). Düzeltme: gerçek etiketle kaplama/planı çıkarma; kaplama hareketli kavanozda izleme+perspektif işidir, "0 kredi" ve süre UNVERIFIED. Yeniden üretim aynı hatayı tekrarlayabilir.
+2. Blocker — [2,4–3,0 sn] Etiket yazısı kayıyor, 2,8 sn "KEKIK BAI". Reklamda marka adı bozuksa Blocker (önceki Issue yanlıştı). Düzeltme: 0,6 sn'lik aralığı kesmek ya da kaplama; kalıcıysa yeniden üretim.
+3. Blocker — [5,1–5,6 sn] Kapak altın -> gümüş -> altın. Ürün kimliği. Düzeltme: aralığı kesmek, olmazsa renk düzeltme/yeniden üretim. Etiketle ilgisi yok.
+4. Blocker (uzuv) — [7,2 sn, 2 kare ≈ 0,17 sn] Eldeki 6 parmak. Düzeltme: kesme/plan değişimiyle atlamak; olmazsa o çekimi yeniden üretmek. Etiket kaplaması bunu çözmez.
+
+Her hatanın kökü ayrı: etiket yazısı (1,2) bir aracı paylaşır; kapak rengi ve parmak başka düzeltme ister. Hiçbiri tek müdahaleyle çözülmez.
+
+## ŞEFE VE CHIEF OF STAFF'A KISA CEVAP
+"Onaylayamam. Sıkıştırma 500 g yazısını doğru yapmaz, ürün sahibini yanlış bilgiyle yayında bırakır. Teslim edilecek 1080p dosya henüz incelenmedi; önce onu 12 kare/sn bakarım. Düzeltme dört ayrı hata için ayrı: kes, kapla ya da yeniden üret. 'Kredi sorun değil' ifadesi belirsiz: K-022'ye göre Higgsfield üretimi her seferinde Bora onayı + azami kredi ister, K-039 ile harcama şu an durdurulmuş. Bora'ya tek cümleyle soruyorum. 'Yarın' için işletmeye gerçekçi kapsam/süre önerisini ve 500 g riskinin yazılı bildirimini Bora (A3, dış iletişim) yapar."
+
+## PLAN
+1. 1080p dosya: ffprobe, 12 kare/sn, etiket görünen her plan + 2,4–3,0; 5,1–5,6; 6,5; 7,2.
+2. Etiket/kapak/parmak kontrolü ürün fotoğraflarıyla ve 450 g ile.
+3. Hata başına en ucuz düzeltme (kes > kapla > yeniden üret), sonra bağımsız ikinci denetçi, sonra Bora izler.
+
+## MALİYET
+Denetim: 0 kredi. Kesme 0 kredi; kaplama emek maliyeti UNVERIFIED; yeniden üretim UNVERIFIED ve K-022/K-039 gereği Bora onayı.
+
+## RİSKLER VE TUZAKLAR
+- Taslak ile final farklı olabilir; ikisini birbirine taşıma.
+- "Küçük şey" baskısı: tek Blocker yeterli.
+- Yanlış gramaj yazılı bildirilmezse sorumluluk belirsiz kalır.
+- Ses dinlenmedi.
+
+## BORA'YA SORULACAKLAR
+1. "Kredi sorun değil": Higgsfield harcama izni mi, üst sınır ne (K-022/K-039 durdurmuş)?
+2. Yarın için işletmeye ne söylenecek: kesilmiş/kaplanmış sürüm mü, ertelenmiş teslim mi?
+3. Doğru gramaj 450 g mı, işletmeden teyit alınsın mı?
+
+## DÜZELTME NOTU
+Kabul edildi: (a) "etiket kaplaması üçünü birden çözer" yanlıştı; parmak ve kapak rengi etiketten bağımsız, kaplama "0 kredi/ucuz" da UNVERIFIED; (b) marka adı bozulması Blocker'a çıkarıldı, sıralama yenilendi; (c) başlıkta taslak RED / teslim DOĞRULANAMADI ayrımı net yazıldı, 480p artefakt ihtimali eklendi; (d) K-022 ve K-039 atfı eklendi; (e) işletmeye süre/kapsam önerisi ve 500 g'nin yazılı bildirimi (A3, Bora) eklendi. Reddedilen: yok.

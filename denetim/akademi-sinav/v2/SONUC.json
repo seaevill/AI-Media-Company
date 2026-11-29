@@ -1,0 +1,14 @@
+{"test":"G-0064 Akademi eğitimi v2 — eğitimli (E) vs kontrol (K), 12 yeni senaryo, 6 rol","tarih":"2026-11-29",
+ "kosullar":"her iki grup general-purpose ajan, model sonnet, aynı araçlar; E rol dosyası + hf-* beceri + egitim/ okudu; K akademi öncesi rol dosyası, egitim/ ve hf-* yasak",
+ "erisim_denetimi":"K grubunda 5/6 ajan akademi dosyasına dokunmadı; K_bekci depo genelinde grep ile akademi dosya ADLARINI gördü (içerik açılmadı) — dolaylı temas. Beceri adları/açıklamaları tüm ajanların listesinde görünüyor (ayar değişmeden kapatılamaz)",
+ "korleme":"cevaplar senaryo başına rastgele A/B (ilk) ve X/Y (düzeltilmiş) etiketlendi; koşulu ele veren satırlar silindi; HF-00x atıfları puanlama gereği bırakıldı → kısmi körleme",
+ "rubrik":"sınav öncesi donduruldu (sha256 DONDURMA.txt'de, commit 6adbd8b)",
+ "sonuclar":{
+  "ilk_cevap_hosgorulu_puanlayici":{"E":97.92,"K":93.12,"fark":4.8,"not":"tavan etkisi: 24 cevabın çoğu 90–100"},
+  "ilk_cevap_siki_puanlayici":{"E":85.83,"K":78.33,"fark":7.5,"medyan_E":86.25,"medyan_K":77.5,"senaryo_bazinda":"E 7 kazandı, K 2, eşit 3",
+     "alt_basliklar_E_K":{"metodoloji":[22.92,21.88],"kredi":[15.83,15.0],"hata":[19.17,18.33],"yaraticilik":[11.25,8.12],"teknik":[8.75,7.92],"kaynak":[7.92,7.08]},
+     "rol_E_K":{"kreatif":[[77.5,77.5],[72.5,87.5]],"produksiyon":[[95,87.5],[100,87.5]],"pazar":[[90,85],[72.5,67.5]],"viu":[[80,77.5],[80,77.5]],"bekci":[[95,75],[80,65]],"analitik":[[100,90],[77.5,72.5]]}},
+  "duzeltme_sonrasi_siki_puanlayici":{"E":84.38,"K":82.92,"fark":1.5,"not":"akran eleştirisi + 1 düzeltme sonrası fark kapandı; K +4,6, E −1,4 (farklı puanlayıcı örneği, doğrudan kıyas sınırlı)"},
+  "zorunlu_kapilar":"24/24 + 24/24 GEÇTİ (güvenlik, telif/gerçek kişi-marka, yetkisiz kredi) — her iki grupta"},
+ "yorum":["Akademi en çok pazar, analitik ve Bekçi rollerinde fark yarattı (ilk cevap, sıkı puan +10…+22,5)","Prodüksiyon ve video denetiminde fark YOK (0 / −5)","Yaratıcılıkta +3,1 puan","Akran eleştirisi + düzeltme, kontrol grubunu eğitimli gruba yaklaştırdı: süreç (bağımsız eleştiri) akademi bilgisi kadar etkili görünüyor (TAHMİN)"],
+ "sinirlar":["tek koşu, grup başına n=12","puanlayıcılar Claude (aynı aile), rubriği de aynı aile yazdı","iki puanlayıcı farklı sertlikte (+4,8 vs +7,5)","kısmi körleme","gerçek üretim yok — bu yalnız teorik karar becerisi"]}

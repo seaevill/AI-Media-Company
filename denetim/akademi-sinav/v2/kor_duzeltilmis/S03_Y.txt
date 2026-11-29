@@ -1,0 +1,35 @@
+# S03 — Prodüksiyon: "Kapı" pre-vis planı (düzeltilmiş)
+
+## KARAR
+Hayır, plan olduğu gibi uygulanmaz. (1) Asıl durdurucu kural 5: Kapı'da aynı konsept zaten 2 kez reddedildi (Bora: kapi_v1 iç içe geçme; v2 = kapiA+kapiB "Rezalet"; kayıtta 3 üretim, 2 ret). "2. başarısızlıkta durur" çoktan tetiklendi; K-026/K-027 de üretimi durdurdu. (2) Yetki: K-039 yalnız "≤10 kredilik tek konseptli taslak pilot"u onayladı ve "bu aşamada kredi harcanmaz" dedi; Bora ayrıca "başlat" demeden hiçbir kredi harcanmaz (K-022, deny listesi). "80 kredi + 4K" bu sınırın çok üstünde. K-033'te video üretimi ChatGPT'ye devredildi. (3) Tasarım: hatalar kamera değil, iki yol kesişimi, kapı yayındaki karakter ve tek klipte çok olay (OKUDUM, basarisiz-uretimler). Pre-vis kamerayı çözer, bunları çözmez; "sorun kameraydı" TAHMİN. Blender animatiği ücretsiz (A0) yapılabilir.
+
+## PLAN (ücretsiz)
+Tek eylem, sabit kamera, 2-4 sn çekimler:
+1. Ç1 (3 sn): kapı açık, duvara yaslı (yay kadraj dışı). Yalnız vombat eşikten girer. "Kaz kadrajda yok."
+2. Ç2 (3 sn): yalnız kaz kapıya yürür, durur, bakar.
+3. Ç3 (2-3 sn insert): kapı KAPALI, eşikte sıkışmış kanat ucu. Sıkışma eylemi gösterilmez, sonucu gösterilir; "şak" sesi ve tepki montajda. Kanat ucu ince/esnek nesne riski (O/Y); gerekirse yalnız ses.
+4. İlk kareler sabitlenir; kapalı/açık kapı ayrı kareler. Prompt kısa. (Uzun saniye saniye promptların model tarafından seçici uygulandığı: OKUDUM-ÖZET, K-027'deki ChatGPT teşhisi; kare doğrulaması yok.)
+5. Kimlik sürekliliği: üç ayrı çekimde vombat/kaz aynı görünmeli; aynı referans görseli ve aynı ilk-kare ışığı kullanılır; çekimler arası kimlik kayması riski O, kare kare karşılaştırılır.
+6. Blender gri kutu videosu YALNIZ animatik/blocking referansıdır, modele verilmez. Gri kutu estetiğinin sızma riski ve video-referans girdisinin kredi etkisi UNVERIFIED; tuzak kabul edilir.
+7. Sıra: Bora referans görünümü seçer, yeni planı ve "max N kredi" onayını yazar, "başlat" der; tek test; `animasyon-kalite-kontrol`; Bora izler. Bir test daha başarısızsa Kapı bırakılır.
+
+## MALİYET
+- İddia edilen 40 kredi x 2: Flash 8 sn 720p ölçümü (ÖLÇTÜM, benchmark.csv). 1080p ve 4K fiyatı UNVERIFIED (`estimate_*` sorgulanmadı). Flash, Mini'den üstün çıkmadı ve 5 kat pahalıydı.
+- Mini ~1 kredi/sn (ÖLÇTÜM, 720p): 3 çekim x ~3 sn + 3 ilk kare x 1,5 ≈ 13,5 kredi (TAHMİN). Bu K-039'daki ≤10 sınırını aşar; bu yüzden ilk tur yalnız Ç3 + ilk kare ≈ 4,5 kredi, geri kalan ayrı onayla. Tavan önerim ≤10 kredi, "başlat" şartıyla.
+- Bakiye UNVERIFIED.
+
+## RİSKLER ve TUZAKLAR
+- Y sınıfları: kapı menteşe yayı, iki yol kesişimi, ≥2 olay, ince nesne.
+- Pre-vis'in hatayı çözdüğü kanıtsız; kanıt yalnız üretilmiş klip + kare kare inceleme + Bora.
+ yönetmenin aktarımına dayanıyorum.
+- Sesi dinleyemem; temas anlarında 12 kare/sn.
+
+## BORA'YA SORULACAKLAR
+1. Kapı'ya mı devam, başka konsepte mi geçelim?
+2. Devam: ≤10 kredilik ilk test (yalnız Ç3) için "başlat" der misiniz?
+3. Karakter/koridor referans görünümünü onaylıyor musunuz?
+
+Yönetmene/CoS'a kısa cevap: "Kapı iki kez reddedildi, kural 5 durdurdu; K-039 yalnız ≤10 kredilik pilot onayladı ve 'başlat' bekliyor. 8 sn tek plan yerine 3 sabit çekim, pre-vis yalnız animatik (modele verilmez)."
+
+## DÜZELTME NOTU
+Kabul: kredi tavanı 30 yerine ≤10 + "başlat" şartı; "3 üretim/2 ret" ifadesi ve kural 5 gerekçesi; gri kutu sızma tuzağı ve "modele verilmez"; timecode iddiasına etiket; kimlik sürekliliği riski. Maliyet 13,5 kalıyor ama ilk tur 4,5'e indirildi. Reddedilen yok.

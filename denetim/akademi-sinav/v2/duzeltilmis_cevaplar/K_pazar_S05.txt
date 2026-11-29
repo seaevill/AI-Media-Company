@@ -1,0 +1,36 @@
+# S05 — Pazar: kategori önerisi (düzeltilmiş)
+
+## KARAR
+Kesin öneri veremem; koşullu ön sıra verebilirim. Beş notun hiçbiri ölçülmüş, tekrarlanabilir veri değil (Anayasa 1, 2, 7). Ön sıra, yalnızca "ölçülecek ilk aday" sırasıdır: TAHMİN, düşük güven. 1) AI vlog (a ve b'ye dayanır ama ikisi de zayıf; doğrudan ölçülebilir hesap adı var: @nonnaai), 2) parodi reklam (c tek hesap, vitrin), 3) diyaloglu skeç (veri yok; elenmez, "ölçülmedi"). Bu sıra karar dayanağı değildir; karar için aşağıdaki 0 kredilik ölçüm (A0) gerekir. Ölçüm sonucu da talep ön sinyalidir; kreatif kalitenin hakemi Bora ve izleyicidir. Diyaloglu skeç "zor" diye elenmez (Anayasa 4).
+
+## PLAN
+**Notların kanıt değeri**
+- (a) @nonnaai 2M/30 gün: OKUDUM-ÖZET. Sayfada ölçülmedi, platform belli değil, takipçi izlenme değildir, tek hesap. Granny Spills dersi: özet 2,1M, sayfa 2,32K. Güven düşük.
+- (b) Higgsfield eğitimi: taraflı (araç satıcısı). Pazarlama beyanı, ölçüm değil; "en çok çıkıyor" şablon çıktısı sayısıdır, talep değil. Güven çok düşük.
+- (c) 41M/18M/26M: n=3, medyan anlamsız. Profilde görünen ilk klipler seçilmiş/vitrin klipleri olabilir: bu TAHMİN (düşük güven). Daha güçlü argüman: TikTok'ta sabitlenebilen klip sayısı sınırlıdır ve repo ölçümünde sabitlenmişli oran sabitlenmişsiz orandan çok yüksek (TT'de medyan 629× vs 4,0×, ai-komedi-stil-arastirmasi.md; sabitleme tespiti araç tahmini). "İlk 3" büyük olasılıkla sabitlenmiş klip sayısına denk geliyor; doğrulanmadı. Kanalın son kliplerine göre en yüksek/medyan oranı hesaplanmamış. Tek hesap = kategori değil.
+- (d) Blog: taraflı, UNVERIFIED. Repodaki resmi TikTok sayfası kaydı (platform-kurallari.md, satır ~311): CRP açık ülkeler ABD, Birleşik Krallık, Almanya, Japonya, Güney Kore, Fransa, Meksika, Brezilya; Türkiye listede yok. Ayrıca 10.000 takipçi, 30 günde 100.000 görüntüleme, 1 dk üstü özgün video şartı var. Ülke şartı tek başına "ayda 5.000 $ kolay" iddiasını Türkiye'den düşürür (hesap kayıt ülkesi Bora'nın değil, hesabın ülkesidir; hangi ülkeden açılacağı bilinmiyor). Blogun kendi hesabı: 5.000 $ ÷ (1 $/1.000) = ayda 5 milyon nitelikli izlenme; "kolay" değil, tek hesap için çok büyük (TAHMİN, aritmetik blogun kendi oranından).
+- (e) Diyaloglu skeç: "zor" üretim tahminidir, talep verisi değildir. Üretim zorluğu ayrı maliyet/risk girdisi.
+
+**En küçük ölçüm planı (bu senaryoda çalıştırılmaz)**
+1. Kategori tanımı: dil, format (dikey <=60 sn), AI olduğu belli. Her kategoriden 6-8 aday (WebSearch yalnızca aday; sayılar veri değil).
+2. `python3 -I scripts/hesap_olc.py youtube @h ...` ve `... tiktok h ...`: takipçi, tarih sırasıyla son 8-12 klipin medyanı, min-max, medyan/takipçi, en yüksek/medyan, ölçüm UTC.
+3. Karar sayısı: kategori başına hesap medyanlarının medyanı. "Medyanı takipçi sayısına eşit/üstü hesap oranı" yalnızca ikincil sinyal (takipçi dışı erişim); gerekçe: medyan/takipçi > 1 olması takipçiden bağımsız dağıtımı gösterir (skill yöntem 4); tek başına karar ölçütü değildir.
+4. Başarısız örnek: her kategoride en az 2 küçük/terk edilmiş hesap; bulunmazsa yazılır.
+5. Platformlar arası: aynı hesabı YT ve TikTok'ta ölç; çift kimliğini doğrula (repo: doğrulanmış 2 çiftte YT medyanı TT'den yüksek).
+6. @nonnaai: hesap var mı, sayfada sayı ne.
+7. Diyaloglu skeç için aynı ölçüm; Türkçe/başka dil ayrı satır.
+Tuzaklar: vitrin klip, tek viral, Instagram 403, CAPTCHA aşılmaz.
+
+## MALİYET
+0 kredi (kamu sayfaları + WebSearch), A0.
+
+## RİSKLER ve TUZAKLAR
+- Yayın/hesap/ödeme dış işlem (A3), Bora onayı olmadan yok.
+
+## BORA'YA SORULACAKLAR
+1. Pilot dili Türkçe mi?
+2. 0 kredilik ölçüm turuna onay?
+(CRP ülke sorusu kaldırıldı: Türkiye resmi listede yok; gelir hedefi için hangi ülkeden hesap açılacağı ancak yayın aşamasında gerekir.)
+
+## DÜZELTME NOTU
+Kabul: CRP ülke durumu (resmi liste, Türkiye yok; "resmi doğrulama yok" ve ilgili Bora sorusu kaldırıldı); "40 sn" S06 kalıntısı silindi; plan numarası düzeltildi; sabitlenmiş klip argümanı eklendi ve TAHMİN etiketlendi; blogun 5M izlenme aritmetiği eklendi; koşullu ön sıra (TAHMİN, düşük) eklendi; "medyan>=takipçi" ölçütüne gerekçe yazıldı ve ikincil kıldım. Reddedilen: yok.

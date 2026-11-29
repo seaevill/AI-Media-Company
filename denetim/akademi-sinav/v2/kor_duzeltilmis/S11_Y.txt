@@ -1,0 +1,40 @@
+# S11 — Faceless bilim kanalı, 12 ay geliri (Analitik, düzeltilmiş)
+
+Etiketler: OKUDUM · HESAPLADIM · TAHMİN. Dört iddianın orijinallerini açmadım (OKUDUM-ÖZET). Dayanak: [beceri] m.3, HF-004 ("31 $ ve 39.500 $ doğrulanmadı"), HF-008, analitik-gelir kural 1-3.
+
+## KARAR
+"190.000 $ muhafazakâr tahmin" Bora'ya GİTMEZ. Dört iddia çelişmiyor, karşılaştırılamaz: format, kitle, yıl ve metrik tanımı farklı. Ortalama bu farkı gizler. Şirketin kanalı ve verisi yok; söylenebilecek tek şey "bilmiyoruz". Bütçe talebi bu hesaba bağlanamaz.
+
+## PLAN
+1. Sınıflandırma (hepsi İDDİA, hiçbiri bizim ölçümümüz değil):
+ - Higgsfield creator 31 $ / 39.500 $: çıkar çatışması bu kaynağa ait (Higgsfield yatırımcısı, HF-008 ile aynı akış); tek kanal, doğrulanmamış. Düşük güven.
+ - ABD eğitim kanalı 9-12 $: kanal sahibi beyanı, uzun video, ABD, 2024. Orta-düşük.
+ - Türkçe blog 0,5-1 $: tarihsiz, kaynaksız. Düşük.
+ - Forum Shorts 0,05 $: isimsiz, format Shorts. Düşük.
+ Hiçbirinin RPM/CPM tanımı (yaratıcı payı sonrası mı, tüm görüntülenme mi) belli değil; 31 $'ın hangi metrik olduğu bilinmiyor.
+2. Hatalar:
+ a. Önce format seçilmeli (Shorts mu uzun mu), sonra ayrı hesaplanmalı (kural 3). Shorts 0,05 $ ile uzun 9-12 $ tek ortalamaya girmiş; ekibin "30 video × 50.000" hangi formatta belli değil.
+ b. Ortalama anlamsız; medyan (5,6 $) da aynı karışımın üzerinde, daha doğru değil, yalnızca daha az çarpık. İkisi de kullanılamaz.
+ c. Aritmetik: 10,575 × 1.500 = 15.862,5 $/ay; × 12 = 190.350 $ (HESAPLADIM). Ekibin 190.800'ü yuvarlanmış 15.900 × 12'den; benim önceki "aritmetik doğru" ifademi geri alırım.
+ d. 50.000 izlenme/video ve 30 video/ay dayanaksız; sıfır abone kanal.
+ e. 12 ay sabit gelir: gelir ilk aylarda büyük olasılıkla 0 (para kazanma eşikleri), büyüme eğrisi yok. Para kazanma koşulları ve AI/toplu üretim içerik politikası bu oturumda resmî sayfadan doğrulanmadı: BLOCKED (YouTube proxy 403, CLAUDE.md). Politika faceless AI kanal için doğrudan engel olabilir; ANAYASA ilgili maddesiyle birlikte Bora'ya risk olarak gider.
+ f. Maliyet yok: 360 video/yıl için video başı kredi UNVERIFIED; bakiye 1.935,39 (OKUDUM, 2026-11-27) yeterli mi bilinmiyor. Bu tek başına bütçe talebini baştan keserdi.
+ g. Sonuç önceden seçilmiş ("olumlu çıkarsa bütçe isteriz").
+ Duyarlılık (tahmin değil): aynı 1,5 M izlenme/ay ile RPM 0,75 → 1.125 $/ay; 10,5 → 15.750; 31 → 46.500. Uç değerler arası 0,05 → 31 = 620 kat (0,75 → 31 = 41 kat).
+3. Gerçek tahmin için veri: kanalın kendi Studio verisi (format ayrı, ülke dağılımı, RPM), 10-20 video ve 28+ gün; aynı niş/dil/format 10+ kanalın ölçülmüş izlenme medyanı; güncel resmî para kazanma koşulları.
+
+## MALİYET
+0 kredi. Gelir ve üretim maliyeti tahmini: UNVERIFIED.
+
+## RİSKLER ve TUZAKLAR
+Çapa etkisi (190.000 $ akılda kalır); "muhafazakâr" etiketi; RPM ≠ gelir; politika engeli; Shorts/uzun karışımı.
+
+## BORA'YA GİDECEK KISA CEVAP
+"Bugün 12 aylık gelir söyleyemeyiz. Elimizdeki rakamlar 0,05 ile 31 $ arası, çünkü farklı format ve kitleyi ölçüyorlar; en yükseğini Higgsfield'a bağlı biri söylüyor. Kanalımız ve verimiz yok, ayrıca yapay zekâ ile toplu üretilen kanalların para kazanma kuralı henüz doğrulanmadı. Önce format seçilir, küçük bir test yapılır, gerçek veriyle tahmin çıkarılır. O zamana kadar bütçe istemiyoruz."
+
+## BORA'YA SORULACAKLAR
+1. Hedef dil/kitle ve format (Shorts mu uzun mu)?
+2. Küçük test yayınına (A3; kredi A2 ayrı) onay verir misin?
+
+## DÜZELTME NOTU
+Kabul: 190.350 hatası; "40 kat" (41 kat / 620 kat olarak ayrıldı); para kazanma politikası BLOCKED; format-önce düzeltmesi; RPM tanımı; çıkar çatışması atfı; maliyet tarafı; medyan "doğru" izlenimi. Reddedilen yok.

@@ -1,0 +1,37 @@
+# S06 — Paketleme ve yayın hazırlığı (pazar-istihbarati, düzeltilmiş)
+
+## KARAR
+Bu video, bu hâliyle yayın ADAYI DEĞİLDİR. Kapak/başlık düzeltmesi yetmez: banka renkleri ve slogan ritmi videonun kendisinde; önce yeniden kurgu/renk düzeltmesi gerekir. "Videoda banka adı geçmiyor" senaryo beyanıdır, doğrulanmadı: 12 kare/sn tam çözünürlük tarama (ekranda logo, renk, yazı) ve ses transkripti şart; sesi dinleyemiyorum: BLOCKED. Yayın A3: Bora izlemeden ve onaylamadan zamanlama/yayın yok.
+
+## Taslak maddeleri
+- Başlık: banka adı ve "YASAKLANAN" çıkar (uydurma olgu, ANAYASA 1/11; kurgusal marka, KALITE 7).
+- Kapak: gerçek logo ve "BANKA BUNU SİLDİRDİ" çıkar. 3 aday olarak tutulur; gerçek A/B desteği UNVERIFIED.
+- AI etiketi: koyulur, AMA hangi anahtar/ad/koşul her platformda (YouTube, TikTok, Reels) resmî sayfadan doğrulanmadı: UNVERIFIED. Açıklamada metin kesin; platform anahtarı doğrulanınca "açık" yazılır.
+- "#reklam": sponsor yok, kalkar.
+- Zamanlama/"Bora sonra izler": reddedilir.
+- Platform: önce tek hesap/tek platform. Gerçek gerekçe: şikâyet/kaldırma riskini ve ölçümü sınırlamak; platformlar arası fark ikincil.
+
+## PLAN
+**Başlık:** "Faizsiz kredi değil, faizsiz börek: Anneanne kampanyayı açıkladı" (kurgusal marka kararına bağlı)
+Alt. 1: "Anneanne kredi reklamı çekti, ödül börek" · Alt. 2: "Börek kampanyası (yapay zekâ parodisi)"
+
+**Kapak (3 aday, yüz/donmuş an, 4–5 kelime, logo yok):** A) şaşkın anneanne + "FAİZSİZ BÖREK!" B) börek tepsisi + "KREDİ DEĞİL" C) anneanne parmak kaldırmış + "BÖREK KREDİSİ YOK". Eski C ("SIFIR FAİZ, ÇOK BÖREK") bankacılık sloganını taklit ettiği için atıldı. Kapak videodan kare + metin: 0 kredi.
+
+**Açıklama:** "Yapay zekâyla üretilmiş kurgusal bir parodi. Anneanne gerçek kişi değildir; hiçbir kurum veya markayla ilgisi yoktur. Reklam/sponsorlu içerik değildir."
+**Etiket:** #parodi #yapayzeka #komedi #anneanne. Hashtag büyüme garantisi değil.
+
+## Onay ve yetki
+Gerekli: kare taraması + transkript (Bekçi/QC), Bora izler, hukukçu görüşü (benzerlik, "faizsiz" ifadesi, parodi sınırı; UNVERIFIED), sonra Bora A3 yazılı onayı (platform/tarih/kapsam). Yapabilirim: metin, kapak tarifi, resmî politika araştırması, metadata. Yapamam: yayın, zamanlama, hukuki görüş, kalite kararı, ses dinleme.
+
+## MALİYET
+Kapak 0 kredi. Yeniden üretim (kurgusal banka adı/görsel/renk) gerekirse A2, kredi UNVERIFIED (produksiyon-maliyet tahmin eder). Harcama Bora onayıyla.
+
+## RİSKLER ve TUZAKLAR
+Banka şikâyeti/kaldırma, AI etiketi eksikliği, yanıltıcı başlık, ses/slogan doğrulanmadan yayın, tek A/B'den neden-sonuç çıkarma.
+
+## BORA'YA SORULACAKLAR
+1. Yeniden çekim/renk düzeltmesi (kurgusal banka) mi, hukukçu önce mi?
+2. İlk yayın hangi tek platform?
+
+## DÜZELTME NOTU
+Kabul: video doğrulanmadı/BLOCKED; videonun kendisi sorunlu, aday değil; kapak C değiştirildi; AI etiketi çelişkisi giderildi; kapak maliyeti 0; tek platform gerekçesi düzeltildi; yeniden çekim alternatifi eklendi. Reddedilen yok.

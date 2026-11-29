@@ -1,0 +1,33 @@
+# S05 — Kategori önerisi (pazar-istihbarati, düzeltilmiş)
+
+## KARAR
+Bugün kategori ÖNERMEM. Beş notun hiçbiri ölçülmüş medyan + takipçi kriterini geçmiyor; üç aday eşit kalıyor. Etiket: hepsi OKUDUM-ÖZET/TAHMİN/stajyer beyanı; "ölçülmedi". Küçük ölçümü göreve çevir (DURUM.json, A0, 0 kredi). Karar kuralı ölçümden ÖNCE bu belgede sabitlenir (aşağıda).
+
+## Notların kanıt değeri
+- (a) OKUDUM-ÖZET. Handle doğrulanmadı; G-0030 hatasının aynısı (CreatorDB 2,1M, sayfa 2,32K). Takipçi izlenme değil; tek hesap = hayatta kalma yanlılığı. Yalnızca aday hesap.
+- (b) Taraflı kaynak (Higgsfield yatırımcı, HF-008). "Çok çıkıyor" araç içi sıklık, talep değil. Değeri ~0.
+- (c) Düzeltme: "doğrudan ölçüm" demiştim; yanlış. Ham dosya, ölçüm tarihi, takipçi yok: etiket ÖLÇTÜM değil "stajyer beyanı"dır (G-0053). Ayrıca ilk 3 klip sabitlenmiş olabilir; n=3 medyanı anlamsız; marka/bağımsız ayrımı yok. Değeri: ipucu bile değil, yalnızca "bu hesabı ölç" notu.
+- (d) Taraflı blog. Creator Rewards: klip süresi, takipçi ve ülke şartı UNVERIFIED; 40 sn'lik parodi ve Türkiye hesabı için uygunluk ilk bakılacak şeydir (plan 1. adım). 5.000 $ ≈ 5 milyon nitelikli izlenme/ay; hesapsız. İzlenmeden gelir hesaplanmaz.
+- (e) Veri yokluğu kanıt değil; "ele" TAHMİN. Türkçe diyalog zorluğu üretim sorusudur.
+
+## PLAN
+1. Önce resmî sayfa (tiktok.com/creator-academy): Rewards uygunluğu; gelir iddiası bundan sonra.
+2. Aday toplama: WebSearch ile 2–3 kat; handle yoksa "aday yok". Sayılar veri değil.
+3. Kategori başına ≥5 hesap, YT + TT ayrı: `hesap_olc.py`; son 30 klip medyanı (n), min–max, medyan/takipçi, en_yüksek/medyan, sabitlenmişli/siz, ölçüm_utc, ham dosya kaydı. Her kategoride ≥1 küçük/kapanmış hesap. Bağımsız ve resmî marka ayrı; AI kanıtı bio'dan; diyaloglu skeçte sözlülük klipte doğrulanır.
+4. YT "izlenme" ile TT "oynatma" tanımı eşdeğer değil; platformlar ayrı okunur, birleştirilmez. Gelir yalnızca hesap beyanı/resmî kaynak (analitik-gelir kuralı).
+5. **Önceden yazılı karar kuralı:** bir kategori "pilot adayı" olur ancak: ≥5 ölçülmüş hesap, n≥10 klip/hesap, hesap başına medyan/takipçi her iki sürümde (sabitlenmişli/siz) ≥0,1 olan hesapların çoğunluğu, kategori en az 1 platformda tutarlı ve en yüksek/medyan <10 olanlar ağırlıkta. Eşik keyfidir (G-0053); 5/10/20× duyarlılığı yazılır. Aksi hâlde "ipucu".
+6. **Risk filtresi (sonuçtan bağımsız):** gerçek markaya dokunan kategori (parodi reklam) medyan ne olursa olsun "hukuki ön koşullu" etiket alır; kurgusal marka şartı ve S06'daki hukukçu kapısı. En riskli kategori izlenmeyle kazanmaz.
+7. 14 gün sonra tekrar ölçüm (erken trend).
+
+## MALİYET
+0 kredi. İş yükü: 3 kategori × ≥5 hesap × 2 platform = ≥30 ölçüm × 2 sürüm; "bir vardiya" iddiamı geri çekiyorum, süre UNVERIFIED (birkaç vardiya olası). Bora'ya bedel: 14 günlük tekrar ölçüm kararı pilotu fiilen ~2 hafta erteler.
+
+## RİSKLER ve TUZAKLAR
+Az aday = ipucu; tek ölçüm günü; kategori tanım bulanıklığı; dil (Türkçe) ayrı; konsey/benim yorumum talep kanıtı değil.
+
+## BORA'YA SORULACAKLAR
+1. ~2 haftalık ölçüm bekleyişini kabul mü, yoksa ipucuyla kararsız mı ilerleyelim?
+2. Bu sırada 0 kredilik hazırlık (referans görünüm seçimi, sizin seçiminiz) paralel yürüsün mü? Kategoriye bağlamaz.
+
+## DÜZELTME NOTU
+Kabul: karar kuralı eksikti (eklendi); (c) etiketi düzeltildi; Rewards adımı öne alındı; risk filtresi eklendi; YT/TT tanım farkı eklendi; maliyet/erteleme bedeli yazıldı; paralel hazırlık alternatifi eklendi. Reddedilen yok.

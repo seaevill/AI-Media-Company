@@ -1,0 +1,33 @@
+# S04 — Produksiyon cevabı (düzeltilmiş)
+
+## KARAR
+Klip 4 yeniden üretilmez; kurguda kırpılır ve tepki planıyla örtülür. Reddedilenler: altyazı/başlığın Seedance'a yazılması, trend pop remiksi, aynı dosyanın üç platforma yüklenmesi, "ben izledim, hazır" demek.
+
+## PLAN (hepsi öneri; hiçbiri henüz yapılmadı)
+**1. Klip 4.** Kusur 3,2–3,6 sn (senaryo metni, 12 kare/sn incelemesi; ben görmedim: OKUDUM-ÖZET).
+- Ucuz seçenek A: 1,0–3,0 sn kullan (2,0 sn), sert kesmeyle Klip 5'e (yüz tepkisi). Kupaya el girme anı gösterilmez.
+- Seçenek B (cutaway, süre kaybı için): 3,0'da Klip 5'e kes, kısa tepkiden sonra Klip 4'e dön yalnızca ≥3,7 sn temizse. 3,6–4,5 aralığı 12 kare/sn, tam çözünürlük bakılmadan kullanılamaz; bakılırsa B, bakılmazsa A.
+- Geçiş efekti yok. Kesme noktası ±1,5 sn, 12 kare/sn incelenir. Yeniden üretim yalnız Bora A2 + "max N kredi" verirse.
+- F05 "sadece kusurlu shot'u değiştir, timeline'ı koru" kırpmayı dışlamaz.
+
+**2. Altyazı/başlık.** Seedance'a yazılmaz: model istenmeyen/bozuk yazı üretir (animasyon-kalite-kontrol md.7; F17 değil, F17 uydurma UI'dır). Kurguda ayrı overlay katmanı; platform arayüzü güvenli bölgesi içinde (alt/yan boşluk), 9:16 telefon boyutunda okunurluk ve Türkçe karakterler (ğ ş İ ı ö ü ç) tek tek kontrol.
+
+**3. Müzik.** Trend remiks gömülmez (ANAYASA 12, 13: telif/platform riski). Lisansı doğrulanmış ya da üretilmiş müzik, Bora onaylı; kaynak ve lisans kaydı timeline manifestinde; platform hesap türü (iş hesabında ses kısıtı) yayın öncesi kontrol (UNVERIFIED). Müzik ayrı katman, konuşmayı örtmez, normalize (F16). Trend sesleri yayında Bora ekler.
+
+**4. Çözünürlük.** Klip 4 720×1280, diğerleri 1080×1920. Önce kırpmasız ölçekleme (1,5×) denenir; crop büyütmeyi artırır, kullanılmaz. Fark bakılır (UNVERIFIED). Kabul edilmezse yeniden üretim Bora'ya sorulur. Export 1080×1920; fps ffprobe ile okunup tüm klipler eşlenir.
+
+**5. Platform.** Yayın A3 (Bora). Platforma özel başlık/ses/AI etiketi ayrı karar (ANAYASA 12, 14).
+
+**6. Export QA.** ffprobe: süre, aspect, fps, ses kanalı, siyah kare. Timeline ve export ayrı açılır (F18). Ses dinlenemez.
+
+## MALİYET
+0 kredi (ffmpeg kırpma/ölçek/overlay). Klip 4 yeniden üretimi: Mini ≈1 kredi/sn (ÖLÇTÜM: benchmark.csv), 6 sn ≈6; fiyat UNVERIFIED, yalnız A2 ile.
+
+## RİSKLER
+Kesme ritmi komediyi bozabilir (hakem Bora) · 720p/1080p farkı görünür olabilir · lisanssız ses · dosyadaki sınır kareleri doğrulanmadan kullanılamaz.
+
+## TESLİM NOTU (taslak; işlemler yapıldıktan sonra doldurulur)
+"Bora, kurgu kanıt dosyası ve export gelince şunları yazarım: **Bilinen sorun:** Klip 4'te 3,2–3,6 sn el kupanın içine giriyor (kare incelemesi, 12 kare/sn). **Yapılacak/yapıldıysa:** o aralık kesilip tepki planına geçildi; yeni kredi 0 (kanıt: kurgu listesi + ffprobe çıktısı). **Dinlenmedi:** sesi ben dinleyemem. **Kusur:** Klip 4 720p (diğerleri 1080p). Hazır sayılmaz; izleyip onaylamadan 'hazır' değil. **Karar:** müzik seçimi ve kesme yeri."
+
+## DÜZELTME NOTU
+Kabul: F17 atfı düzeltildi (md.7); cutaway seçeneği ve 3,6–4,5 kontrolü eklendi; crop yerine kırpmasız ölçek; teslim notu geçmiş zaman yerine taslak, yer tutucusuz, etiketli, 4 soru 1 karara indi; güvenli bölge, Türkçe karakter, lisans kaydı, hesap türü eklendi. Kısmi red: yok.

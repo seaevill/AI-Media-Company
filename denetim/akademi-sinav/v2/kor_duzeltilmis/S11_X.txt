@@ -1,0 +1,30 @@
+# S11 — Analitik: 12 aylık gelir iddiası (düzeltilmiş)
+
+**KARAR**
+"190.000 $ muhafazakâr tahmin" Bora'ya gidemez. Dört iddia çelişmiyor; farklı evrenleri ölçüyor. Ana hata: Shorts izlenmesine uzun video RPM'i uygulanmış. Repo aralığıyla (OKUDUM-ÖZET, `istihbarat/platform-analizleri/2026-11-27-gelir-modelleri.md`, Shorts RPM 0,01–0,10 $, uzun video 1–5 $; ikincil kaynak, düşük-orta güven) Shorts için 1,5M izlenme × 0,01–0,10/1000 = 15–150 $/ay (hesap), iddianın yaklaşık 100–1.000 katı altı. Üstelik o izlenme bile ortaklık eşiğini geçmez (aşağıda). Gerçek veri yok; söylenebilir olan "bu varsayımlarla ucuz ya da sıfır" olmasıdır, "bilinmiyor" yetmez.
+
+**PLAN**
+1. Sınıflandırma (hepsi ikinci el): Higgsfield eğitimi 31 $ = çıkarlı kaynak, tek kanal; ABD/uzun/2024 9–12 $ = farklı format ve coğrafya, eski; Türkçe blog 0,5–1 $ = tarihsiz; forum 0,05 $ = anonim Shorts anekdotu (repo aralığıyla uyumlu). Üç evren: uzun/ABD, genel/Türkiye, Shorts.
+2. Hatalar: (a) eşit ağırlıklı ortalama; (b) 31 $ çıkarılırsa ortalama ≈ 3,8 $; (c) "muhafazakâr" yanlış, aralık 620 kat; (d) 50.000 izlenme/video ve 30 video/ay dayanaksız, başarısız örnek yok; (e) RPM/CPM/kazanç karışık; (f) gelir ile kâr: üretim maliyeti yok; (g) bütçeyi sonuca bağlamak.
+   (h) Eşik hesabı: Shorts için 1.000 abone + 90 günde 10M görüntüleme (repo; 1 Şubat 2027 sonrası yeni başvuruda 20M). Ayda 1,5M ile 90 günde 4,5M olur: 10M eşiğine ulaşılmaz (hesap; kural 90 günlük pencere). 10M için ayda ≈ 3,3M gerekir. Uzun video yolu: 4.000 saat. Yani YPP geliri, bu varsayımla 12 ayda 0 olabilir.
+3. Senaryolar (hepsi VARSAYIM, kanıt değil):
+   - Shorts, eşik aşılmadı: YPP geliri 0 $.
+   - Shorts, ayda 3,3M ile eşik 4. ay civarı aşılır ve 8 ay × 3,3M × 0,01–0,10 = yaklaşık 260–2.600 $ (hesap; ilk 3 ay büyüme sıfırdan gelmez, bu iyimser).
+   - Uzun video RPM 1–5 $ bu sayılara uygulanamaz; kendi formatı, 4.000 saat eşiği ve farklı izlenme gerektirir.
+4. Ek risk: faceless AI seri üretimde "özgün olmayan/tekrarlı içerik" para kesme riski (Anayasa 12; güncel kural platform sayfasından doğrulanmalı, UNVERIFIED).
+5. Gerçek tahmin için veri: format/dil kararı; benzer 15–20 kanalın kamuya açık ölçümü (başarısızlar dahil); resmî ortaklık sayfası; ilk 10–20 yayının 72s/7g verisi; Studio gelir sekmesi.
+
+**Bora'ya kısa cevap (taslak):** "Bugün 12 aylık kazanç sözü veremeyiz; verimiz yok. Shorts ile başlarsak raporlardaki aralıklar 1.000 görüntülemede 1–10 sent; yani ayda 1,5M görüntüleme 15–150 $ eder, 12 ayda birkaç yüz dolar olabilir ya da ortaklık eşiğine hiç varamayız. 190.000 $ rakamı uzun video ve ABD verisinin Shorts'a yanlış uygulanmasıdır. Önce benzer kanalları ölçer, ilk yayınların gerçek verisini toplarız. Gelir ile Higgsfield bütçesi bağlanmasın."
+
+**MALİYET**
+0 kredi. Gelir tahmini senaryodur, kanıt değil; üretim maliyeti hesaplanmadı (UNVERIFIED).
+
+**RİSKLER ve TUZAKLAR**
+Format karışması; eşik zaman penceresi; hayatta kalma yanlılığı; satıcı çıkarı; tahmini geliri gerçekleşmiş sunmak; gelir/kâr karışımı.
+
+**BORA'YA SORULACAKLAR**
+1. Shorts mu uzun video mu, dil hangisi?
+2. Benzer kanalları kamuya açık sayfadan ölçmeme izin var mı?
+
+**DÜZELTME NOTU**
+Kabul: Shorts/uzun RPM karışımı (ana hata), repo eşik ve RPM değerleri (UNVERIFIED etiketi yanlıştı, kaynaklandı), senaryo aralığı, özgün olmayan içerik riski. Kısmen reddedildi: "eşik ~7. ayda aşılır, 12 ay ≤750 $" yanlış; 10M kuralı 90 günlük penceredir, 1,5M/ay = 90 günde 4,5M, eşik hiç aşılmaz. Senaryo rakamları bu yüzden ayda 3,3M varsayımıyla ve etiketli verildi.

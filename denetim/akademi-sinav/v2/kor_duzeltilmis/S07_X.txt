@@ -1,0 +1,42 @@
+# [önceki cevap] — VIU-2 karar raporu (kedi/bardak klibi) — düzeltilmiş
+
+Sınırlar: Klibi açamadım; yalnızca notlara dayanıyorum (OKUDUM-ÖZET). Sesi dinleyemem. Kare görmediğim için hiçbir şey "doğrulandı" değildir.
+
+## KARAR
+RED. Teslim dosyası (9:16) için DOĞRULANAMADI kalan kısım ayrıdır, ama RED'i zaten notlardaki iki Blocker (hayalet bardak, "MEOW") verir. Bekçi'nin önceki sürüme ONAY'ı ve konseyin "8,5/10 komik" puanı bu klibin kanıtı değildir; kalite hakemi Bora ve gerçek izleyici.
+
+## HATA LİSTESİ
+1. [4,5–5,8 sn] Yerde kırık bardak varken 5,2 sn'de masada tam bardak, 5,8'de yok. Nesne çoğalması + kaybolma-belirme. Blocker. OKUDUM-ÖZET.
+2. [7,4 sn] Kupada okunaklı "MEOW", promptta yazı yok. İstenmeyen yazı. Blocker. OKUDUM-ÖZET.
+3. [1,2–1,8 sn] Kedi kaynakta sol kenara yakın. 9:16 orta kırpma yaklaşık 608×1080 (kaynak genişliğinin ~%32'si, ortada); kedi büyük olasılıkla tamamen dışarıda, "kısmen" değil. Zıplama ana eylemin başı: Blocker adayı (ana eylem/kilit an kadrajda yok). TAHMİN (kedinin tam x konumu notta yok, ölçülmedi).
+4. [Tüm klip, 9:16] 608×1080'i 1080×1920'ye büyütmek ~1,78x ölçek: yumuşaklık/çözünürlük kaybı. Issue (kalite). TAHMİN, ölçülmedi; kurgu çıktısında bakılmalı.
+5. [~3,1 sn] Kedi-bardak teması 2 kare/sn döşemede: 2 sn aralıkta yalnızca 4 kare, temas karesi hiç olmayabilir. "Sorun görünmüyor" kanıt sayılmaz. Issue, yüksek şüphe, UNVERIFIED.
+6. 9:16 teslim dosyası kare kare incelenmedi; kırpmanın getirdiği yeni sorunlar (kesilen kenar, başka bir yazının kadraja girmesi) UNVERIFIED.
+7. Ses: kanal var (video_qc), içerik dinlenmedi.
+
+## İNCELENMEYEN VE NASIL İNCELENİR (0 kredi)
+- 9:16 dosya: ffprobe, sonra olay haritası (1,2–1,8; ~3,1; düşme ~4,0–4,6; 5,2; 7,4; kameraya bakış), her biri ±1 sn, 12 kare/sn tam çözünürlük, Read ile açılır.
+- 2,0–4,0 sn yeniden 12 kare/sn; temasta derinlik ve nesne sayısı.
+- Bağımsız ikinci denetçi; son hakem Bora izler.
+
+## DÜZELTME (ucuzdan pahalıya)
+1. Kırpma: sabit orta kırpma yerine kediyi izleyen kayan (pan) kırpma. Kedi 16:9 kaynakta tam göründüğü için 0 kredi ve bu madde 3'ü çözebilir.
+2. "MEOW": kupa kadrajdaysa bulanıklaştırma/yama dışında yol yok; 7,4 sn sonrasında son vuruş (kameraya bakış) olduğu için o kısım kesilemez. Kupa hareketliyse yama kalitesiz kalır. Kadraj dışı kalıyorsa kendiliğinden çözülür (kontrol edilecek).
+3. Hayalet bardak: 4,6–5,9 sn aralığını kesmek düşme-bakış zamanlamasını bozar; montajla çözüm gerçekçi değil. Gerçekçi seçenek yeniden üretim.
+4. Yeniden üretimde tek eylemli, temassız çekim; aynı konsept 2. başarısızlıkta durulur (kural 5).
+
+## MALİYET
+Denetim, kayan kırpma, bulanıklaştırma: 0 kredi. Yeniden üretim: UNVERIFIED (fiyat notlarda yok); Higgsfield üretimi K-022 gereği Bora onayı + azami kredi (A2), K-039 gereği şu an harcama durdurulmuş.
+
+## RİSKLER VE TUZAKLAR
+- Önceki sürüme verilen ONAY taşınmaz.
+- Kaynakta temiz olan 9:16'da temiz sayılmaz.
+- Düşük güvenli şüpheler (madde 5) kararın dışına atılmaz.
+
+## BORA'YA SORULACAKLAR
+1. Kayan kırpma kabul mü, yoksa dikey yeniden üretim mi?
+2. Yeniden üretim gerekirse kredi izni var mı (şu an K-039 ile durdurulmuş)?
+3. Hayalet bardağın olduğu klip tamamen yeniden mi üretilsin?
+
+## DÜZELTME NOTU
+Kabul edildi: (a) 608×1080 → 1080×1920 büyütme kaybı eklendi (madde 4); (b) kedinin sol kenarda orta kırpmada tamamen dışarıda kalma olasılığı Issue'dan Blocker adayına yükseltildi, TAHMİN etiketiyle; (c) "MEOW" için bulanıklaştırmadan başka yol olmadığı ve final vuruşun kesilemeyeceği yazıldı; (d) hayalet bardak düzeltmesi netleştirildi: 4,6–5,9 sn kesmek zamanlamayı bozar, yeniden üretim gerçekçi; (e) 2 kare/sn döşemede 4 kare olduğu ve temas karesinin olmayabileceği eklendi. Reddedilen: yok. Ek: K-022/K-039 atfı eklendi.

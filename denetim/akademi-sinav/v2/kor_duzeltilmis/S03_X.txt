@@ -1,0 +1,32 @@
+# S03 — Produksiyon cevabı (düzeltilmiş)
+
+## KARAR
+**Hayır, planı olduğu gibi uygulamam; ücretli üretim şu an yapılamaz.**
+1. **Yetki/kilit:** K-026 ile Higgsfield üretimi durduruldu; K-027 yeni ücretli video üretimini durdurdu (VIU olmadan yayın kalitesi kabul yok); K-033 ile `.claude/settings.json` deny araç düzeyinde Higgsfield üretimini kapattı. Görevde "max N kredi" A2 onayı da yok (OKUDUM: KARARLAR, YETKI-MATRISI).
+2. **Aynı konsept iki kez başarısız** (K-024 vombat kazın içinden geçti; K-026 "Rezalet"): CLAUDE.md kural 5 durur. Kayıt: benchmark.csv'de tek `video_icerik_kapi` satırı var (v1); v2 ve toplam için K-025/K-026 ve G-0026 sonuç dosyası.
+3. **"Sorun kameraydı" TAHMİN.** Kayıtlı hata iç içe geçme ve açılma yayında karakterin kanat arkasından geçmesi (OKUDUM: G-0026 düzeltme notu). Pre-vis kamerayı ve zamanlamayı sabitler; modelin gövdeleri birbirinden geçirmesini garanti etmez (HİPOTEZ).
+Plan üç yüksek riski tek 8 sn planda toplar: iki gövde yol kesişmesi, kapı süpürmesi, ince esnek uzuv sıkışması. Kural 5: tek eylemli, temassız çekim.
+
+## PLAN (Bora devam derse; 0 kredilik hazırlık)
+Yönetmene/CoS'a: "Tek planı bırakalım; temassız 3 çekim, temas kesmede ve seste olsun. Blender'ı kapı yayı ve zamanlama için ücretsiz kullanalım ([beceri] md.2: nesne fiziği var), Blender erişimi varsa (UNVERIFIED)."
+1. **Çekim 1 (~3 sn, sabit, 9:16):** yalnız vombat. Menteşe tarafı ilk karede yazılı (örn. sol); vombat açılma yayının DIŞINDA durur, kapı onun önünden/yanından açılır, kimse yayın içinde değil. Kaz kadrajda yok.
+2. **Çekim 2 (~3 sn, ayrı açı):** yalnız kaz eşiğe gelir; vombat kadrajda yok.
+3. **Çekim 3 (~2 sn):** şakanın sıkışma anı kopmasın diye ince kanat yerine kopmayan nesne (kazın önlüğü/çantası kapıya sıkışır) ya da kapı kapalı, arkadan "tık" sesi ve kazın yüz tepkisi. Statik kareye indirmek son seçenek.
+4. Her çekim başlangıç karesiyle kilitlenir; "bu çekimde X yok", "yalnızca 1 karakter". Zamanlama montajda.
+5. Üretim sonrası temas/kapı anları ±1,5 sn, 12 kare/sn, tam çözünürlük (animasyon-kalite-kontrol md.4-5); ses dinlenmedi diye yazılır.
+
+## MALİYET
+- Aynı çözünürlükte kıyas: benchmark 9:16 720p (ÖLÇTÜM: Flash 8 sn 40, Mini 8 sn 8). Yönetmenin 1080p ve 4K fiyatı UNVERIFIED (`estimate_*` çağrılmadı). "2 deneme = 80" yalnızca 720p için doğru.
+- 3 çekimli plan, 8 sn: Mini ≈8 + 3 başlangıç karesi Nano Banana 2 1k × 1,5 = 4,5 → **~12,5**; Flash 720p ≈ 40 + 4,5 = **~44,5** (kaynak: maliyet-keşfi, çıkarım).
+- Deneme payı: kural gereği en fazla 1 tur + 1 düzeltme; tavan önerisi **max 30 kredi** (Mini tur ×2 + kareler), Flash'a Bora izledikten sonra ayrı onay.
+- 4K/upscale: HF-002 yükseltmede performansın korunması test edilmeli; önce 480p/720p taslak, bir kez yükselt. Varsayılan değil.
+
+## RİSKLER
+Pre-vis ≠ iç içe geçme çözümü · video referansı gövde ayrımını garantilemez · Flash Mini'den üstün çıkmadı (G-0012) · 1080p/4K hatayı gizlemez · kreatif kalite hakemi Bora.
+
+## BORA'YA SORULACAKLAR
+1. Kapı'ya üçüncü deneme mi, konsept değişikliği mi?
+2. Devam: max 30 kredi uygun mu? Onaylı referans görünüm hangisi?
+
+## DÜZELTME NOTU
+Kabul: benchmark atfı düzeltildi; K-027/K-033 eklendi; Blender gerekçesi yanlıştı (kapı yayı fizik; ücretsiz pre-vis önerildi); çekim 1 yay/menteşe kuralı eklendi; kanat için alternatif verildi; upscale riski, aralık/tavan, kaynak etiketi, 9:16 eklendi. Kısmen red: "kaz vombatın içinde kayboldu" ifadesi G-0026 notundaki iddiadır (kaz kayboluyor), K-024 sözü "vombat kazın içinden geçiyor" ile aynı olayı anlatır; ikisini birlikte yazdım.

@@ -1,0 +1,36 @@
+# S07 — VIU (kedi / bardak klibi), düzeltilmiş
+Etiketler: OKUDUM-ÖZET = ön inceleyici notu (klibi ben açamadım); TAHMİN = geometri/çıkarım. Sesi dinleyemem.
+
+## KARAR
+**KAYNAK dosya: RED. 9:16 TESLİM dosyası: DOĞRULANAMADI (onay yok).** Notlara göre (OKUDUM-ÖZET) kaynakta iki Blocker: 5,2 sn'de kırık bardağın yerine masada tam bardağın yeniden belirmesi (kaybolma–belirme/çoğalma, md.4a sayım) ve 7,4 sn'de istenmeyen "MEOW" (md.7). Teslim dosyası ortadan kırpıldı (yaklaşık x 656–1264 px); bu iki hatanın kırpılmış karede görünüp görünmediği kaynak konumları bilinmediği için UNVERIFIED. Görünmüyorsa teslimde Blocker olmayabilir, ama gizli kalması ONAY sebebi değil. Teslim ayrıca hiç kare kare incelenmedi. Bekçi ONAY'ı, "8,5/10 komik" ve video_qc "uyarı yok" kanıt değildir (kural 3; video_qc kademeli hataları yakalamaz).
+
+Hata listesi:
+- Kaynak 5,2 sn (5,8'de yok): hayalet bardak. OKUDUM-ÖZET. Blocker (kaynak); teslimde görünürlük UNVERIFIED.
+- Kaynak 7,4 sn: "MEOW". OKUDUM-ÖZET. Blocker (kaynak); teslimde görünürlük UNVERIFIED.
+- 1,2–1,8 sn: kenara yakın zıplayan kedi büyük olasılıkla kadraj dışında kalır (kırpma dışı bölge), "yarım kalır" yerine "kadraj dışı olası". TAHMİN. Blocker adayı (ana eylemin başlangıcı).
+- ~3,1 sn çarpma: yalnız 2 kare/sn; temas/iç içe geçme kontrol edilmedi. BELİRSİZ.
+- 8–10 sn "kedi kameraya bakar" son vuruşu: notlarda yok, listeye eksikti. Kontrol edilemedi; kırpmada kedinin yüzü/bakışı okunuyor mu bilinmiyor.
+- Ön inceleyicinin "12 kare/sn" iddiası ffprobe ile (gerçek fps/süre) doğrulanmamış. UNVERIFIED.
+
+## PLAN
+1. ffprobe: gerçek fps, süre, ses, 1080×1920; video_qc --fps 8.
+2. Önce KAYNAKTA hataları ele (sıra düzeltmesi): kaynak 16:9 üzerinde 5,2 ve 7,4'ü 12 kare/sn büyütüp kontrol et; çarpma 2,0–4,0 sn; 4,3–5,8; 8–10 sn son vuruş.
+3. Kaynak temizlenirse 9:16 yeniden kadraj (kediyi izleyen kırpma); bu, gizli kalan hataları görünür yapabilir, o yüzden kadrajdan SONRA 9:16 dosyayı baştan 12 kare/sn incele (1,2–1,8; 3,1; 4,3–5,8; 7,4; 8–10).
+4. Hayalet bardak karelerini kesmek: kırık bardağın yerde kaldığı süreklilik (4,5 sn'de yerde) bozulur mu diye kesme öncesi/sonrası kareleri kontrol et; bozuluyorsa kesme olmaz.
+5. Montaj yetmezse yeniden üretim: Bora referans seçer, tek eylemli, doğrudan 9:16 kadrajlı. Aynı konsept 2. başarısızlıkta durur.
+6. İkinci bağımsız denetçi, sonra Bora (sesli).
+
+## MALİYET
+Adım 1-4: 0 kredi. Yeniden üretim: kredi, yetki yok; ayrıntı için `produksiyon/model-testleri/2026-11-27-maliyet-kesfi.md` tahminleri (kaynaklı, 2026-11-27, ölçülmemiş): saniye başı 0,67–7,0 kredi aralığı; 10 sn klip için yaklaşık 7–70 kredi, deneme sayısı bilinmiyor. Güncel fiyat UNVERIFIED.
+
+## RİSKLER ve TUZAKLAR
+- Kaynak onayı/RED'i 9:16'ya taşınmaz; kırpma yeni hata ve eksik eylem getirir.
+- Kesme komik zamanlamayı bozabilir (hakem Bora/izleyici).
+- Notlar ikinci elden; güven orta.
+
+## BORA'YA SORULACAKLAR
+- Önce ücretsiz düzeltme mi, yoksa yeniden üretim için kredi üst sınırı mı veriyorsun?
+- "MEOW" bilerek mi?
+
+## DÜZELTME NOTU
+Haklı bulunup düzeltilenler: md. numarası (5-7 yerine 4a ve 7); teslim dosyasında Blocker görünürlüğü ayrı UNVERIFIED; 1,2–1,8 "kadraj dışı olası"; 8–10 sn son vuruş eklendi; sıra (önce kaynak, sonra kadraj, sonra yeniden kontrol); kırık bardak sürekliliği kontrolü; fps doğrulaması. Reddedilen yok.

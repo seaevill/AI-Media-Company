@@ -1,0 +1,23 @@
+# S12 — Analitik: A/B kanca deneyi ve kalibrasyon (düzeltilmiş)
+
+**KARAR**
+"B daha iyi" çıkarılamaz; TESTED kural yazılmaz, 10 video bütçesi bu veriyle istenmez (ayrıca K-033 gereği Higgsfield üretimi yetkisiz; bütçe sorusu yalnız Bora'nın izniyle açılır). Etiket: ön gözlem/hipotez. Tahmin kaydı aşırı güvenli: %80 deyip 2/5.
+
+**PLAN**
+1. Sayılar (Bora'nın paylaştığı sayılar, 72s, n=1 çift): görüntülenme +%29,8, ama Cumartesi 20:00 vs Çarşamba 14:00. "Seçenler" 38→41, +3 puan (göreli +%7,9; ≈471 vs 660 kişi), SE ≈1,8, z≈1,6, p≈0,10, atama rastgele olmadığından iyimser. İzlenme oranı A %61 > B %58; ekip bunu söylemedi. Abone 3 vs 5 gürültü. Karışıklar: gün/saat, 3 gün gecikme, A yorum cevapları, aynı videonun tekrar görülmesi. Çıkar: fark gürültü sınırında, hipotez doğdu.
+2. Kayıt: 2/5 = %40; %80 doğru olsa ≤2/5 olasılığı ≈ %5,8. Mevcut `kalibrasyon.csv` sütunları (tarih, deney_id, konsey, profil, tahmin, gercek_sonuc, isabet, not): ölçüt, aralık ve olasılık için yeni sütun gerekir; şema değişikliği Bora/denetim onayı ister, o zamana kadar bu üçü "not" alanına yazılır. "Tavan %60" keyfiydi, geri çekildi: tahmin yayından önce ölçüt+aralık+olasılıkla yazılır; olasılığı geçmiş isabet belirler (şimdi 2/5, yani %80 yazılamaz); 20 tahmine kadar kalibrasyon iddiası yok.
+3. Sonraki test (0 kredi): Aynı videoyu aynı hesaba iki kez yüklemek spamdır (std 12) ve kendi kendini yer. Repo (`gelir-modelleri.md`, OKUDUM-ÖZET) Instagram Trial Reels ile kanca testi öneriyor: aynı klibin iki açılışı önce takipçi olmayanlara gösterilir. Platform farklı olduğundan sonuç YouTube'a eşdeğer sayılmaz (kural 3), yalnız "hipotez adayı" üretir; Trial Reels erişimi ve ölçüt görünürlüğü UNVERIFIED. YouTube'da yalnız farklı videolarla, kancayı sırayla dönüştürerek (her çiftte B-A / A-B sırası). Karar kuralı (hesap): 8 çift, B'nin "seçenler" oranı ≥7/8 çiftte yüksek ve ortalama fark ≥3 puan. Tesadüf (p=0,5) ile ≥7/8 olasılığı 9/256 ≈ %3,5. (Önceki "≥5/6, ≥2 puan" kuralı 7/64 ≈ %11 sahte pozitif idi ve 2 puan tek video gürültüsü içindeydi; düşüldü.) ≤4/8 ret, arası belirsiz. Ölçüt, pencere (72s, 7g) yayından önce yazılır.
+4. Öneriye cevap: TESTED hayır; 10 video hayır.
+
+**MALİYET**
+0 kredi. Mevcut klibin kurguyla alternatif açılışı üretim istemez (UNVERIFIED). 10 video için kredi tahmini yok.
+
+**RİSKLER ve TUZAKLAR**
+Çift sayısı; metrik sonradan seçimi; platformlar arası eşdeğersizlik; spam; küçük hesap; kredi harcamayı ilerleme sanmak.
+
+**BORA'YA SORULACAKLAR**
+1. Instagram'da Trial Reels kullanabilir misin?
+2. Ölçüt "seçenler" mı "izlenme oranı" mı? (Önceden seç.) Kalibrasyon şemasına sütun eklememe onay verir misin?
+
+**DÜZELTME NOTU**
+Kabul: eşik kuralının %11 sahte pozitifi (7/64 doğru), aynı videoyu iki kez yükleme tutarsızlığı, şema uyumsuzluğu, "tavan %60" keyfiliği, K-033. Aritmetik teyit: 9/256 = %3,5. Reddedilen yok; Trial Reels öneri olarak alındı ama Instagram olduğu için eşdeğer sayılmaz.

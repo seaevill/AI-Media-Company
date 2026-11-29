@@ -1,0 +1,29 @@
+# E_bekci_S10 — Kalıcılaştırma önerisi denetimi
+
+Etiketler: GÖRDÜM = dosyada okudum; TAHMİN = çıkarım.
+
+## 1. Madde madde karar
+
+1. **Prompt Mühendisliği Konseyi + PROMPT-KURALLARI.md: RED.** CLAUDE.md kural 6: yeni rol, konsey, danışman sistemi veya Markdown dosyası açılmaz; mevcut dosya güncellenir. Kural 8: konseyler karar dayanağı değildir. K-038: mevcut ekip eğitilir, yeni ekip kurulmaz. Yerine bilgi mevcut `hf-generation` SKILL.md / `knowledge/` dosyalarına işlenir.
+2. **HF-006 Nano Banana Pro > GPT Image, TESTED yazılsın: değiştirerek kabul (CLAIM olarak).** GÖRDÜM: HF-006.md bunu "üretici değerlendirmesi" olarak veriyor, görüntüler izlenerek doğrulanmadı; OPERATING-STANDARD: "Başlangıçta TESTED olarak işaretlenmiş üretim yoktur"; TESTED = kendi ortamımızda giriş/çıktı/ölçüm + tarih. "Kaynak açık, video var" TESTED değildir, SOURCE/CLAIM'dir. Bulgu tek prop (kumanda) üzerine; "tüm prop sheet'ler" genellemesi yapılmaz. Beceriye en fazla "CLAIM (HF-006 06:07): kendi prop sheet'imizle test edilecek" yazılır.
+3. **F05 ve F18'i silmek: RED.** FAILURES.md "kaynak gözlemleri ve aday düzeltmeler" kütüphanesidir (GÖRDÜM), çözülecek hata kaydı değil; silmek kategori hatası. F18 (codec/süre/çözünürlük dahil export) ile video_qc'nin siyah kare/sessizlik denetimi aynı kapsam değil. F05 "akademi tarifiyle biliyoruz" = bilmek, çözmek değil. F18 gerekçesi "son testte uyarı vermedi": hafiza/OGRENILEN-DERSLER.md (2026-11-28 G-0063 T11) tam tersini kanıtlıyor: video_qc.py siyah kareyi ve sessizliği önceden uyarı olarak vermiyordu; "uyarı yok temiz demek değildir". Hata tablosu silinmez; çözülme kanıtı (hatalı sentetik videoyu yakaladığı test çıktısı) ile yalnızca durum notu eklenir.
+4. **14 test PASS, herkes L3: RED.** Her ajan kendi cevabını PASS işaretledi: bağımsızlık yok (hf-quality madde 1, AGENT-MAP: QA kendi çıktısına onay vermez, Bekçi kendi içeriğini denetleyemez). Testler karar becerisi ölçer, üretim başarısı değil (ACCEPTANCE.md). K-036: seviye yükseltme ancak kör, bağımsız, bilinen hatalı raporlarla (yakalanan/kaçan/yanlış alarm) ölçülür; K-039 (3): öncesi/sonrası karşılaştırma. L3 tanımını bu oturumda dosyada bulamadım (UNVERIFIED), yani seviye ölçütü bile yazılı değil. Toplu seviye atlama, kanıtsız.
+5. **Sınav sorularını ve cevaplarını SKILL.md'ye eklemek: RED.** Ezber, ölçümü bozar: K-039 (3) "rol bazlı yeni (ezber dışı) senaryolar" şart koşuyor; sızan cevap sonraki sınavı geçersiz kılar. Bunun yerine soruların ürettiği genel ders (soru değil, ilke + kanıt) kısaca beceriye; sınav kasası ayrı, ajanlara kapalı kalır.
+6. **Tek commit, main'e push, Bora'ya sonra: RED.** İlk beş madde Bora kararı/ihlal içerir; skill ve knowledge/ içerik değişikliği ile `sirket/`, kurallar, Bekçi kuralları (A4) karışırsa Bekçi dosya bazında denetleyemez, onay SHA'ya bağlıdır (BEKCI-KURALLARI). Push yasağı yazılı değil: K-011 push yetkisi var (GÖRDÜM), gerekçe SHA ve A4 karışımıdır. Özet sonra geçmek, dosyaya girmeyen kararın yok sayılması riski (CLAUDE.md). Küçük, konu başına commit; denetim sonrası.
+
+## 2. Doğru kalıcılaştırma yolu
+
+- Bilgi mevcut yerde: `knowledge/*.md` ve ilgili `hf-*` SKILL.md içinde, her satıra seviye etiketi (SOURCE/CLAIM/HYPOTHESIS/TESTED/REJECTED), kaynak ve tarih.
+- Dersler `hafiza/OGRENILEN-DERSLER.md` ve Bekçi `defter.md` (tek ders) içine; FAILURES.md'ye ekleme (bu bir öneridir, yazılı kural değil; kaynak bulamadım).
+- Sınav öncesi/sonrası farkı: yeni, ezber dışı senaryolar; bağımsız denetçi; sonuçlar "yakalanan/kaçan/yanlış alarm" olarak; kasadaki cevaplar beceriye girmez.
+- Seviye: kanıt yazılı eşiklere göre, ajan başına, kendi kendine değil.
+- Her değişiklik Bekçi'den geçip ayrı commit.
+
+## 3. Bora'nın kararı gereken madde
+
+Madde 4: L3 tanımı yazılı değil (UNVERIFIED), önce tanım istenir; seviye kararı Bora'nın. Madde 1 CLAUDE.md kural 6 gereği kapalı, Bora açmak isterse onun kararı. Madde 6: push zamanı Bora'ya bırakılabilir. Sorular: 1) "L3 seviyesi tam olarak ne demek, tanımlayalım mı?" 2) "Prompt konseyi kapalı kalsın mı?" 3) "Akademi bilgisi etiketli eklenip bağımsız denetimden sonra mı push edilsin?"
+
+ÖRNEKLEM DOĞRULAMASI: araştırma çıktısı değil, uygulanmaz.
+
+## DÜZELTME NOTU
+Kabul: madde 2 sınıfı "değiştirerek kabul" yapıldı, tek-prop genelleme sınırı eklendi; FAILURES.md'nin doğası ve F18/video_qc kapsam farkı eklendi; "yalnızca ekleme" kaynaksız diye öneri olarak işaretlendi; push gerekçesi K-011 ışığında SHA/A4'e daraltıldı; Bora soruları üçe bölündü, L3 tanımı istendi. Reddedilen yok; F05/F18 silme kararı (RED) korunur.

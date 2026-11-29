@@ -1,0 +1,37 @@
+# S08 — VIU ("Kekik Bal" ürün reklamı), düzeltilmiş
+Etiketler: OKUDUM-ÖZET = verilen 480p taslak notları (klibi ben açmadım); TAHMİN. Sesi dinleyemem.
+
+## KARAR
+**RED (YAYIN ENGELİ VAR); son 1080p dosya DOĞRULANAMADI.** Taslakta (OKUDUM-ÖZET) Blocker: 6,5 sn "500 g" (ürün 450 g, yanlış ticari bilgi); 5,1–5,6 sn kapak rengi altın→gümüş (ürün kimliği); 2,4–3,0 sn marka adı bozuluyor "KEKIK BAI" (ürün kimliği/okunmayan kritik metin, Blocker); 7,2 sn elde 6 parmak (fiziksel hata, hf-quality md.2, Blocker; kısa süre derecesini düşürmez). Taslak zaman damgaları final 1080p için GEÇERSİZ: yükseltme/yeniden üretim aynı kareleri vermez, hatalar yer değiştirebilir/yenileri çıkabilir (HF-002). Düzeltmeler ve denetim final dosyada yapılır. "Instagram sıkıştırması gizler" kanıtsız (TAHMİN); gramaj hatası yanlış vaattir. Reklamda gerçekçi AI ürün görüntüsü: platform AI etiketi ve yanıltıcı sunum (ANAYASA 12, 14) ayrıca kontrol edilmeli.
+
+Hatalar ve düzeltme (hepsi Blocker; sıra: en ucuz):
+1. "500 g": işletmenin DOSYADAKİ ürün fotoğraflarını aç, etiketle karşılaştır (hf-assets md.3). Düzeltme: o yakın planı kes; ya da gerçek fotoğraftan etiket kompoziti. Kavisli/dönen kavanozda kompozit takip ve perspektif ister, "0 kredi, kesin" demiyorum; maliyet/süre belirsiz.
+2. Kapak rengi: montajda kes/örtmece; olmazsa o çekim yeniden.
+3. Marka yazısı: kes ya da kompozit.
+4. 6 parmak: 2 kare kesmek ~0,17 sn atlama yaratır; atlama izleyiciye görünüyorsa örtmece/yeniden.
+5. 1080p: kontrol edilemedi.
+
+## PLAN
+1. Ürün fotoğraflarını aç; etiket/kapak referansı çıkar.
+2. 1080p'yi 12 kare/sn tam çözünürlük incele; hataları final dosyada yeniden listele.
+3. 0 kredilik gerçek fotoğraf kurgusu: gerçek ürün fotoğrafıyla yakınlaştırma/kaydırma ya da fotoğrafı başlangıç karesi yapmak, "yarın" teslim için en ucuz güvenli yol.
+4. Yeniden üretim gerekirse: yalnız bozuk çekim; önce 480p taslakta doğrula, sonra bir kez yükselt (HF-002), ürün referansıyla.
+5. Bağımsız ikinci denetçi, Bora.
+
+Şef'e: Onaylayamam. "500 g" yanlış bilgi, marka adı bozuluyor, kapak rengi değişiyor, 6 parmak var; sıkıştırma düzeltmez. 1080p'ye bakılmadı. Gerçek ürün fotoğraflarıyla güvenli sürüm hazırlayın; tüm klibi baştan üretmeyin.
+Chief of Staff'a: RED/DOĞRULANAMADI. Ücretli üretim için Bora'dan yetki ve kredi sınırı gerekir; "kredi sorun değil" yetki değildir.
+
+## MALİYET
+Fotoğraf kurgusu ve inceleme: 0 kredi. Yeniden üretim: `maliyet-kesfi` (2026-11-27, ölçülmemiş): Seedance 2.5 taslak 480p 8 sn ≈ 24, varsayılan 720p 8 sn ≈ 56 kredi; 1080p yükseltme fiyatı UNVERIFIED.
+
+## RİSKLER ve TUZAKLAR
+- Aceleyle onay işletmeye sorumluluk.
+- Yükseltme yeni hata getirir; taslak onayı geçmez.
+- Etiket kompoziti perspektifte bozulabilir.
+
+## BORA'YA SORULACAKLAR
+- Ücretli yeniden üretim için iş başı kredi sınırı ve yetki var mı?
+- Reklamda AI üretimi açıklaması ve işletme onayı nasıl yapılsın?
+
+## DÜZELTME NOTU
+Haklı bulunup düzeltilenler: yanlış soru kaldırıldı (fotoğraflar dosyada, önce açılır); 0 kredilik fotoğraf kurgusu eklendi; kompozit iddiası yumuşatıldı; marka adı ve 6 parmak Blocker; taslak damgaları final için geçersiz ve düzeltme final dosyada; 480p'de doğrula sonra yükselt; maliyet rakamları dosyadan; ANAYASA 12/14. Reddedilen yok.
