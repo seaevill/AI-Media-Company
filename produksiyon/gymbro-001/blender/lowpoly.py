@@ -311,8 +311,8 @@ BUD = {'skin': '#E0AC85', 'skin_leg': '#E0AC85', 'skin_dark': '#C68E68', 'top': 
        'hair': '#D8C08A', 'sock': '#FFFFFF', 'shoe': '#F4F4F4', 'headphones': '#F4F4F4'}
 SCROLL = {'skin': '#8D5A3B', 'skin_leg': '#1F2933', 'skin_dark': '#74482F', 'top': '#6B7280', 'shorts': '#1F2933',
           'hair': '#1A1A1A', 'sock': '#222222', 'shoe': '#E5E7EB', 'hood': True, 'sleeves': True}
-YOU = {'skin': '#D9A07A', 'skin_leg': '#3A3F4B', 'skin_dark': '#BF8762', 'top': '#8D99AE', 'shorts': '#3A3F4B',
-       'hair': '#3B2B20', 'sock': '#3A3F4B', 'shoe': '#3A3F4B', 'sleeves': True}
+YOU = {'skin': '#D9A07A', 'skin_leg': '#5B7DB1', 'skin_dark': '#BF8762', 'top': '#8D99AE', 'shorts': '#3A3F4B',
+       'hair': '#3B2B20', 'sock': '#F5F5F5', 'shoe': '#E5E7EB', 'sleeves': True}
 CROWD = [
     {'skin': c1, 'skin_leg': c1, 'skin_dark': c1, 'top': t, 'shorts': sh, 'hair': h, 'sock': '#EEEEEE', 'shoe': '#DDDDDD',
      'sleeves': sl, 'hood': hd}

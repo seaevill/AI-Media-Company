@@ -346,7 +346,7 @@ def S09B():
 
 def _you_on_couch():
     Y = L.npc('you', L.YOU, build=0.55)
-    Y['root'].location = (0.2, -0.45, 0.02)
+    Y['root'].location = (0.2, -0.12, 0.02)
     Y['root'].rotation_euler = (0, 0, R(180))
     pose_sit(Y)
     pose_phone(Y, 'you')
@@ -364,13 +364,13 @@ def S10():
     living_room()
     _you_on_couch()
     n = nframes('S10')
-    c = cam((0.5, 1.9, 1.5), (0.2, -0.45, 0.95), lens=30)
-    cam_move(c, 1, n, (0.55, 2.0, 1.55), (0.45, 1.3, 1.4), (0.2, -0.45, 0.95), (0.2, -0.45, 1.0))
+    c = cam((0.5, 2.1, 1.5), (0.2, -0.15, 0.85), lens=28)
+    cam_move(c, 1, n, (0.55, 2.2, 1.55), (0.45, 1.5, 1.4), (0.2, -0.15, 0.85), (0.2, -0.15, 0.9))
 
 
 def _slab_behind(appear_frame):
     P = L.slab()
-    P['root'].location = (-0.55, -1.55, 0)
+    P['root'].location = (-0.85, -1.9, 0)
     P['root'].rotation_euler = (0, 0, R(180))
     pose_spotter(P)
     for o in bpy.data.objects:
@@ -389,7 +389,7 @@ def S11():
     _you_on_couch()
     P = _slab_behind(appear_frame=7)
     L.set_face(P, 'N', 1)
-    cam((1.1, -3.9, 2.4), (-0.2, -0.3, 1.25), lens=24)
+    cam((0.5, -4.4, 2.4), (-0.35, -0.6, 1.2), lens=22)
 
 
 def S12():
@@ -399,8 +399,8 @@ def S12():
     P = _slab_behind(appear_frame=1)
     L.set_face(P, 'S', 1)
     n = nframes('S12')
-    c = cam((1.1, -3.9, 2.4), (-0.2, -0.3, 1.25), lens=24)
-    cam_move(c, 1, n, (1.1, -3.9, 2.4), (0.8, -3.3, 2.25), (-0.2, -0.3, 1.25), (-0.35, -0.8, 1.45))
+    c = cam((0.5, -4.4, 2.4), (-0.35, -0.6, 1.2), lens=22)
+    cam_move(c, 1, n, (0.5, -4.4, 2.4), (0.25, -3.9, 2.3), (-0.35, -0.6, 1.2), (-0.5, -1.0, 1.4))
 
 
 def S13():

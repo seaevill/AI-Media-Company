@@ -1,0 +1,21 @@
+BAĞIMSIZ VIDEO DENETİMİ (VIU-2) — G-0067 "Need a Spot?" EP.1. Denetçi Write aracına sahip olmadığı için Chief of Staff aktardı. SES DİNLENMEDİ (yalnız ölçüldü). Komedi puanlanmadı (hakem Bora).
+
+TUR 1 (v2, 31,5 sn) — KARAR: YAYIN ENGELİ
+- S05–S06 (9,1–14,5 sn): Slab'ın eli/bilek bandı 2B'de BUD'un koluna değiyor (3B ölçüm 0,19–0,20 m; perspektif kısaltıyor).
+- ÖNEMLİ: S09B punchline 6 kelime/1,45 sn, tam metin ~0,35 sn görünüyor; S08 Scroll repliği sıkışık.
+- ÖNEMLİ: S01 kanca yazıları (SMARTPHONE 0, LOADING) alt %20 platform arayüz alanında.
+- ÖNEMLİ: BUD'un kıvırması kadraj kenarında; YOU'nun telefonu görünmüyor (final dayanağı).
+- KÜÇÜK: S11→S12 diyalog kutusu 3 kare boşluk; ses −23,1 LUFS düşük; S09A 1,5 sn tam statik; son kart kısa.
+- Temiz: kaybolma/çoğalma yok, siyah kare yok, kırpılma yok, yürüme yönü doğru.
+
+DÜZELTMELER (v3): Slab–BUD 3B mesafe 0,72/0,63 m (blender/temas_kontrol.py, ÖLÇTÜM) + yan kamera; typewriter 40 kr/sn, S08 3,5 sn, S09B 2,4 sn; S01 yazıları %12–78 bandına; S10 ön kamera + telefon elde; S12 replik S12 başında; ses yumuşak limitleyici (−17,8 LUFS, tepe −1,1 dBFS); S09A hafif yakınlaşma; son kart 1,4 sn.
+
+TUR 2 (v3, 33,2 sn) — KARAR: BELİRSİZ
+- Çözüldü: S05–S06 teması (2B'de açık zemin), okuma süreleri (~1,5 sn tam metin), güvenli alan, S11→S12 boşluğu, ses seviyesi (−17,8 LUFS, tepe −1,3 dB).
+- YENİ ÖNEMLİ: S10'da YOU'nun bacaklarından kopuk iki koyu blok ("havada nesne" şüphesi).
+- YENİ ÖNEMLİ: S12 sonu Slab bilek bandı YOU'nun omzuna 2B'de bitişik görünüyor.
+- KÜÇÜK (açık): BUD kıvırması kenarda; YOU telefonu küçük; BUD repliği 4 kelime/1,35 sn sınırda.
+
+DÜZELTMELER (v4, Chief of Staff): Kopuk bloklar gerçekte YOU'nun ayakkabılarıydı — baldırlar kanepe oturağının İÇİNDEYDİ (iç içe geçme, GÖRDÜM) → YOU 0,33 m öne alındı, bacak/ayakkabı renkleri açıldı; Slab–YOU 3B mesafe 0,37 → 1,04 m (ÖLÇTÜM); S11–S12 kamera yeniden kadrajlandı. Chief 12 kare/sn kontrolü (S10 21,7–22,7 sn; S12 29,7–30,7 sn): bacak–ayakkabı bağlı, kanepe ile iç içe geçme görülmedi, el ile YOU arasında net boşluk (GÖRDÜM). v4 bağımsız denetçiye 3. tur gönderilmedi — bu son kontrol üretenin kendi kontrolüdür (bağımsız değil).
+
+DERS (işlendi: FAILURES O-11/O-12): 3B ölçüm + 2B kare incelemesi birlikte; ölçüm tüm karakter çiftlerini kapsamalı. Not: temas_kontrol.py köşe-köşe mesafesi ölçer; büyük düz nesnelerde (kanepe) anlamsızdır — orada kare incelemesi tek yöntem.
