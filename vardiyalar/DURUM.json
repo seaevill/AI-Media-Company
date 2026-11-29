@@ -1864,15 +1864,15 @@
       "azami_maliyet": "20 kredi",
       "gercek_maliyet": "15,75 kredi (bakiye 1655,30→1639,55)",
       "deneme": 1,
-      "durum": "review",
+      "durum": "completed",
       "en_erken": null,
       "ilgili_dosyalar": [
         "produksiyon/pickle-001/"
       ],
       "ilgili_pr": null,
       "bekci_karari": null,
-      "son_calisma": "2026-11-29T20:20:00Z",
-      "sonraki_guvenli_adim": "Bora izler; yayın yok",
+      "son_calisma": "2026-11-29T21:00:00Z",
+      "sonraki_guvenli_adim": "Bora: \"olmuyor\", yeniden üretim istemedi. Kalan bütçe kullanılmaz.",
       "surum": 1
     }
   ],
