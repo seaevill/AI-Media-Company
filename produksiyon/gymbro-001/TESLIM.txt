@@ -24,8 +24,9 @@ Başlık seçenekleri (TAHMİN; test edilmedi):
  a) He loaded his 2004 save file into a 2026 gym 💾🏋️
  b) POV: a 2004 gym bro asks if you need a spot
  c) Need a spot? (EP.1)
-Açıklama: Slab Corrigan just loaded his 2004 save file into a 2026 gym. The code is simple: no one lifts alone. Not even you. EP.1 — Need a Spot? · 3D animation (Blender) · original characters.
-Hashtag: #gymhumor #gymbro #lowpoly #ps2aesthetic #2000s #nostalgia #gymtok #fitnesshumor #animation #shorts
+Açıklama: Slab Corrigan just loaded his 2004 save file into a 2026 gym. The code is simple: no one lifts alone. Not even you. EP.1 — Need a Spot? · 3D animation made in Blender; script and tools AI-assisted · original characters.
+AI etiketi (Bekçi önerisi): zorunlu değil gibi görünüyor (stilize animasyon), ama dürüstlük için açıklama cümlesi + platform sorusunda şüphede 'evet'. Karar Bora'nın.
+Hashtag: #gymhumor #gymbro #lowpoly #retrogaming #2000s #nostalgia #gymtok #fitnesshumor #animation #shorts  (platform adı/markası olan etiket kullanılmadı)
 Sabit yorum önerisi: Tag the friend who needs a spot.
 Not: pazar notuna göre bu kategoride hashtag'ler geniş kategori sinyali; etki ölçülmedi.
 
@@ -35,6 +36,7 @@ Not: pazar notuna göre bu kategoride hashtag'ler geniş kategori sinyali; etki 
 - Animasyon basit: adım adım (15 fps) PS2 hissi bilinçli, ama yüz ifadeleri kutusal, eller yok; "çok ucuz" görünme riski var — hakem Bora.
 - "Spot" kelimesi spor salonu argosu; spor bilmeyen uluslararası izleyici kaçırabilir (kör okuyucu 1 notu).
 - Komik olup olmadığı bilinmiyor: yalnız yapısal ön eleme + 2 kör okuma; Bora ve gerçek izleyici karar verir (kural 3).
+- Salon adı: v1'de 'GRIND HAUS 24/7' yazıyordu; Bekçi benzer adlı gerçek salonlar buldu → 'AREA: GYM · YEAR 2026' (işletme adı yok) ile değiştirildi.
 - Kural 5 sapması: referans görünümü Bora seçmeden üretildi — Bora bu görevde "insan müdahalesini minimumda tut" dedi; karakter sayfası şimdi onayına sunuluyor.
 
 6) TEK BÜTÇE TEKLİFİ (isteğe bağlı EP.1 v2 / seri için — onay olmadan harcanmaz)

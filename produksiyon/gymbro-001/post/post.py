@@ -236,7 +236,7 @@ def compose(frames_dir, t):
     if shot in ('S03', 'S04A', 'S04B', 'S05', 'S06', 'S08', 'S09B'):
         hud(d, t)
     if shot == 'S02':
-        banner(d, t, 2.35, 'AREA: GRIND HAUS 24/7', dur=2.1)
+        banner(d, t, 2.35, 'AREA: GYM  ·  YEAR 2026', dur=2.1)
     if shot == 'S03':
         banner(d, t, 4.55, 'PHONES: 14   BARBELLS: 3', y=80, dur=1.5)
         banner(d, t, 4.85, 'THE CODE: NO ONE LIFTS ALONE', y=108, dur=1.2, color='#FFD23F')

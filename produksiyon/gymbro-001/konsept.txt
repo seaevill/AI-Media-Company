@@ -1,3 +1,5 @@
+SÜRÜM NOTU (2026-11-29, Chief of Staff): Üretilen video v2'dir — 31,5 sn; S07 çıkarıldı, S03 1,5 sn, S04 2,5 sn; 'Bro, it's five kilos.' S05'e taşındı; salon adı 'GRIND HAUS 24/7' yerine 'AREA: GYM · YEAR 2026' (gerçek benzer adlı salonlar var — Bekçi); son kart 'LOADING EP.2...'. Kesin zamanlama: blender/shots.py TIMELINE + post/post.py LINES. Kör okuma YAPILDI (2 bağımsız okuyucu, Chief koşturdu): kor-okuma.txt. Aşağıdaki §4 v1 metnidir, değiştirilmeden korunuyor.
+
 Hafıza: HF-005 + OPERATING-STANDARD "C. Old School Gym Bro" (beklenti zıtlığı, tek komik engel, sabit sheet) + G-0012/G-0026/O-01/O-02 (fiziksel şakalar bizde 2 kez başarısız) -> şaka temasa/fiziğe değil UI, kurgu, kamera ve diyaloğa dayandırıldı, iki karakter hiçbir karede temas etmiyor; K-031 "konsey puanı komedi kanıtı değil" -> final yapısal ölçütle seçildi, "komik" iddiası yok; HF-002 (diyalog önce, ses sonra, her replik tam düşünce) -> replikler tam cümle, ses olmadan da ekran kutusuyla okunuyor; defter.md D bölümü (low-poly hata riskini azaltır, TAHMİN) -> Blender'a kesin geçiş.
 
 G-0067 · "When a 2004 Gym Bro Enters a Gym in 2026"

@@ -89,7 +89,7 @@ def plate_tree(name, loc):
 
 
 def gym():
-    """GRIND HAUS 24/7 — fictional 2026 gym. Back wall mirror at y=+4, door at y=-6."""
+    """Generic 2026 gym (no business name; v1 name dropped after Bekçi found real gyms with similar names). Back wall mirror at y=+4, door at y=-6."""
     L.box('floor', (16, 16, 0.02), (0, 0, -0.01), '#2B2E34')
     for i in range(-7, 8):
         L.box(f'tile{i}', (0.02, 16, 0.021), (i, 0, -0.005), '#24272C')

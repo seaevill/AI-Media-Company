@@ -1,0 +1,22 @@
+G-0067 KÖR MASA OKUMASI — 2 bağımsız okuyucu (2026-11-29)
+Yöntem: Chief of Staff, konsept.txt §4 v1 senaryosundan yazar notlarını ("Amaç", adım etiketleri, süre toplamı) çıkardı; 2 ayrı alt ajan (Sonnet, birbirinden ve yazar notlarından habersiz) yalnız bu dosyayı okudu. Okuyucular sesli/görüntülü versiyonu görmedi. "Komik mi" sorulmadı; tepki istendi (K-031: sonuç "ön eleme", kalite kanıtı değil).
+Sınır: okuyucu 1 dosyayı tek seferde okuduğunu, S09 tahmininin S10–S13'ten etkilenmiş olabileceğini kendisi bildirdi. Okuyucular DK satırlarını sesli diyalog sandı (üretimde hepsi ekranda yazı kutusu).
+
+OKUYUCU 1 (özet, kendi ifadeleri İngilizce)
+- Oyun: 2004 gym bro onur kurallarını harfiyen 2026'ya uyguluyor; işe yaramaz şeyleri kahramanca ödüllendiriyor; oyun UI'si çerçeve.
+- Final tahmini: KISMEN — "NPC izleyiciye dönecek" tahmin edilebilir; YES / YES, SIR kutusu ve "I stay until you put it down" tahmin edilmedi.
+- En zayıf: S07 (5 kg tekrarı, tırmanmıyor).
+- Sessiz izleyici: "spot" argosu spor bilmeyen için risk; S03 çok yoğun; S13 kartı 0,5 sn kısa.
+- Arkadaşa gönderir mi: "muhtemelen evet" — S09'da hafif gülümseme, S10'da "beni yakaladı" anı; ilk yarı tek başına gönderilmez.
+- Öneri: S07'yi çıkar/S05'e kat; S03 ve S10 etiketine süre ver; kilit replikler ekranda okunur olsun.
+
+OKUYUCU 2 (kısa video editörü rolü)
+- Oyun: dürüst RPG kahramanı kuralları harfiyen uygulayıp telefon bağımlılığını erdem sanıyor, sonra izleyiciye dönüyor.
+- Final tahmini: KISMEN — "ekran süresi = dayanıklılık" tahmin edildi; izleyicinin oturma odasına geçiş, seçim kutusu, kilit ve döngü tahmin edilmedi.
+- İlk 2 sn: kaydırma riski orta (bilgi çok, eylem yok).
+- En zayıf: S07; en güçlü: S09 (ve S10 geçişi).
+- Tempo: S01–S03 7,5 sn kurulum uzun; kalıp S09'dan önce 3 kez tekrar.
+- Öneri: S03 ve S07'yi kes, ilk spot ~5. sn'de, S09 ödemesi ~15. sn'de.
+
+UYGULANAN (v2): S07 çıkarıldı ('five kilos' S05'e katıldı), S03 2,5→1,5 sn, kurulum 10→6 sn, S10 etiketi 2 sn ekranda, son kart 1,0 sn. Uygulanmayan: S01'e konuşma/eylem eklenmedi (turntable dönüşü eylem sayıldı) — risk açık.
+Ön eleme sonucu: yapısal ön eleme geçti (n=2 okuyucu; TAHMİN düzeyinde). Hakem Bora ve gerçek izleyici.

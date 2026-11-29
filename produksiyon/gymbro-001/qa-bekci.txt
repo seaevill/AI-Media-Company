@@ -1,0 +1,8 @@
+BEKÇİ DENETİMİ — G-0067 (2026-11-29). Bekçi dosya yazamadığı için Chief of Staff raporun karar ve bulgularını aktardı.
+KARAR: DÜZELTME GEREKLİ (2 küçük madde) → sonrasında İNSAN ONAYI GEREKLİ (Bora izler).
+1) KREDİ/HARCAMA: TUTTU. Kodda Higgsfield/ElevenLabs/Kling/HTTP çağrısı yok; ses tamamen kod içi sentez; maliyet 0 tutarlı. Kurulumlar (bpy pip, apt libegl/mesa) ücretsiz, A0 kapsamında makul (YETKI-MATRISI yazılım kurulumunu açıkça saymıyor — not). Araç çağrı geçmişini göremediği için "hiç ücretli çağrı yok" yalnız dosya izine dayalı.
+2) TELİF/MARKA: PlayStation adı/logo/ses yok; UI jenerik oyun kalıbı; ayakkabı markası yok; gerçek kişi yok; DejaVu fontu serbest. BULGU: "GRIND HAUS 24/7" adı kurgusal değil — benzer adlı gerçek salonlar var (WebSearch). → DÜZELTİLDİ: "AREA: GYM · YEAR 2026". "#ps2" hashtag önerisi → kaldırıldı (#lowpoly #retrogaming).
+3) İDDİALAR: pazar-notu etiketleri iyi; örneklem: PS2 filtresi 18 Mart 2024 TUTTU, gym filming 26K+ oy TUTTU, Elsman 775K abone KISMEN (eski veri 682K, teyit edilemedi). BULGU: konsept.txt üretilen videoyla çelişiyordu (34,5 sn/S07, "kör okuma yapılmadı") → DÜZELTİLDİ: sürüm notu + kor-okuma.txt.
+4) AI ETİKETİ: zorunlu görünmüyor (stilize animasyon) ama öneri: "3D animation made in Blender; script and tools AI-assisted" + platform sorusunda şüphede evet. "AI etiketi gerekmez" kesin dili yanlış → TESLIM'de "öneri" olarak düzeltildi. Karar Bora.
+5) KURAL 5: süreç sapması, yetki ihlali değil (0 kredi, deterministik). Referans görünümü onaylanmış sayılmaz; Bora'ya ilk soru "Slab bu mu?" olmalı; Bora izlemeden klip kullanılabilir değil; ses dinlenmedi.
+Not: S05/S06/S08 Slab–NPC mesafesi kodla garanti değil → VIU 12 kare/sn kontrolüne bırakıldı.
