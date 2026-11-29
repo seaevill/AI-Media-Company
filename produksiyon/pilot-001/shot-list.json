@@ -1,0 +1,97 @@
+{
+  "project_id": "PILOT-001",
+  "version": "v2",
+  "date": "2026-11-29",
+  "label": "TEKNIK PILOT - hikaye degil, yayin yok",
+  "status": "PLANNED - uretim yok, 0 kredi, estimate cagrilmadi",
+  "aspect_ratio": "9:16",
+  "style": "photorealistic live-action, natural film grain",
+  "budget": {
+    "ceiling_credits": 10,
+    "planned_total_credits": 9.5,
+    "reserve_credits": 0.5,
+    "price_basis": "REPO 2026-11-27 gercek fatura; bugun dogrulanmadi, estimate sonrasi guncellenir",
+    "single_correction_rule": "Toplamda yalniz 1 duzeltme (video yeniden render +4, ya da kare duzeltme). Ikinci basarisizlikta DUR.",
+    "gate": "T_a = K + V + V <= 10 olmali. Degilse sirayla: 720p->480p; duzeltme payi dusur; K+V>10 ise uretim yok.",
+    "dropped_options": ["5 sn", "character/giysi/prop sheet", "2. aday kare", "ses acik"]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_s": 0,
+      "duration_s": 4,
+      "purpose": "teknik test: kimlik + prop sabitligi + tek bakis eylemi",
+      "asset_ids": ["A01_start_frame (onaysiz, uretilmedi)"],
+      "camera": {
+        "framing": "medium close-up, head and shoulders, eye level",
+        "path": "static, locked (no zoom/pan); %5 max zoom montajda",
+        "direction": "front"
+      },
+      "action": "Sabri slowly lifts head and gaze from the wallet to the right edge of the frame (about 25 deg yaw), holds. Tek eylem, zaman damgasi yok.",
+      "dialogue": "",
+      "audio": "generate_audio=false. Montajda (opsiyonel) uzak carsi ugultusu + kapi zili; ben dinleyemem.",
+      "continuity_in": "Baslangic karesi: Sabri sol ucte bir, govde hafif saga acik, bas asagi, bakis soldaki cuzdana; sag %40 bos; sag kenarda sabit soguk isik lekesi; cuzdan acik tan, kadraj yuksekliginin %65-75'inde.",
+      "continuity_out": "Bas ~25 derece saga donuk, bakis sag kenarda, govde ayni, cuzdan ayni yerde.",
+      "constraints": [
+        "tek karakter, tek cuzdan",
+        "eller kadraj disinda, cuzdana uzanmaz",
+        "agiz kapali, kas catma/ic cekme yok, nefes yalniz omuz",
+        "kameraya hic bakmaz",
+        "kapi/mentese/yazi/rakam/logo/aski/balya yok",
+        "isik sabit, parlak (>=80/255 HIPOTEZ)",
+        "sure tam sayi 4 (sema varsayilani 5 degil)"
+      ],
+      "qa_criteria": [
+        "A1 sure 3,5-4,5 sn, 9:16, ses kanali raporu (HIPOTEZ)",
+        "A2 cuzdan=1 her 48 karede; merkez kaymasi <=%2 genislik; alan <=%10 (HIPOTEZ)",
+        "A3 yaw 15-40 derece, govde <=10 derece, eylem <=3,0 sn, kameraya bakis yok (HIPOTEZ)",
+        "A4 ayni insan 2 bagimsiz denetci; dugme sayisi sabit",
+        "A5 parlaklik >=80/255, kareler arasi <=8/255 (HIPOTEZ)",
+        "A6 kamera kaymasi <=6 piksel (HIPOTEZ)",
+        "A7 yazi/rakam 0, her 12. kare buyutulup acilir",
+        "A8 agiz kapali, el/ek kisi/kapi/temas yok",
+        "12 kare/sn = 48 kare tam cozunurluk; ses dinlenemez, yalniz kanal raporu",
+        "PASS = yalniz 'on eleme gecti'; hakem Bora, izlemeden kullanilabilir degil"
+      ]
+    }
+  ],
+  "settings": {
+    "frame": {
+      "tool": "generate_image (mcp__Higgsfield, deny listesinde, Bora kaldirir)",
+      "model": "nano_banana_2",
+      "resolution": "1k",
+      "aspect_ratio": "9:16",
+      "medias": [],
+      "count": 1,
+      "seed": "parametre yok (models_get 11-29); donen seed varsa kaydet",
+      "estimated_credits": 1.5,
+      "estimate_status": "REPO gercek fatura; estimate_image_cost bekliyor"
+    },
+    "video": {
+      "tool": "generate_video (mcp__Higgsfield, deny listesinde, Bora kaldirir)",
+      "model": "seedance_2_0_mini",
+      "duration": 4,
+      "resolution": "720p (480p yalniz estimate sonrasi)",
+      "aspect_ratio": "9:16",
+      "generate_audio": false,
+      "bitrate_mode": "standard",
+      "genre": "auto",
+      "medias": [{"role": "start_image", "id": "A01 onayli kare"}],
+      "seed": "parametre yok (models_get 11-29); donen seed varsa kaydet",
+      "estimated_credits": 4,
+      "estimate_status": "REPO (ses ACIK fiyati); ses kapali ve 480p estimate_video_cost bekliyor"
+    }
+  },
+  "prompts_path": "produksiyon/pilot-001/brief-v2.txt (bolum 8a kare, 8b video, 8c negatif)",
+  "execution_order": [
+    "1 Bora baslat + deny kaldirir",
+    "2 yalniz estimate_* + balance; T_a<=10 ?",
+    "3 kare (1 adet)",
+    "4 Bora kareyi onaylar/reddeder",
+    "5 video 4 sn",
+    "6 12 kare/sn QA + VIU",
+    "7 Bekci",
+    "8 Bora izler"
+  ],
+  "log": "produksiyon/pilot-001/production-log.csv (+ finans/kredi-kayitlari.csv, produksiyon/model-testleri/benchmark.csv uretim sonrasi)"
+}

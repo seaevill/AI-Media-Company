@@ -1,0 +1,106 @@
+PILOT-001 SAHNE BRIEFI v2 (K-040, G-0065)  |  2026-11-29  |  0 kredi, üretim YOK, estimate çağrısı YOK
+Orijinal brief.txt değiştirilmedi (kayıt). Bu dosya onun yerine geçen tasarımdır. Etiketler: OKUDUM · ÖLÇTÜM (models_get, bu oturum) · REPO (2026-11-27 gerçek fatura) · TAHMİN · HİPOTEZ.
+
+0) DURUM VE ETİKET (C1, S1)
+- DURUM: TASARIM TAMAM, ÜRETİME HAZIR DEĞİL. Eski "KARAR: HAZIR" ifadesi geçersiz. Engeller: (a) mcp__Higgsfield deny listesinde (K-033), (b) estimate_*_cost çağrılamıyor, bugünkü fiyat doğrulanmadı, (c) Bora "başlat" demedi (K-039).
+- ETİKET: Bu bir TEKNİK PİLOT'tur (tek eylem, tek karakter, temassız, kilitli kamera). Tek başına hikâye DEĞİLDİR (akran S1: setup/payoff yok, kapıda kim olduğu belli değil). Hikâye testi veya yayın malzemesi diye sunulmaz. Yayın yok.
+- Ölçü: ilerleme = tekniğin (kimlik, bakış, prop sabitliği) ön elemeyi geçmesi; kalite hakemi Bora (CLAUDE.md kural 3).
+
+1) FİKİR (tek eylem tarifi, K8)
+Terzi Sabri Usta, masadaki sahipsiz cüzdana bakarken başını ve bakışını yavaşça kadrajın sağ kenarına, kapının olduğu yöne kaldırır. Tek eylem: "aşağıdan sağa yukarı bakmak". Saniye saniye plan YOK; prompta zaman damgası yazılmaz.
+Not: "kaş çatma", "iç çekme", "yüz kası ifadesi" kaldırıldı (K5, K6). Nefes yalnız omuz hafif düşmesi; ağız kapalı.
+
+2) STİL (tek seçim)
+FOTOGERÇEKÇİ, canlı çekim hissi, doğal film greni. Çizgi/3D/illüstrasyon YOK. Hem kare hem video promptunda aynı. Gerekçe: nano_banana_2 etiketi photorealistic [ÖLÇTÜM]; Mini yüz kimliği için gerçekçi kareden başlamak. Not: bu seçimin pazar kanıtı yok, teknik pilot için yeterli, yayın için ayrı karar (HİPOTEZ).
+
+3) KARAKTER VE PROP (yalın, sheet YOK)
+Sabri: ~60 yaş, ince yüzlü, kısa kırçıl saç, kırçıl bıyık, derin ifade çizgileri, gözlüksüz, yuvarlak omuzlar. Kırık beyaz keten gömlek + koyu kahve yelek, düz düğmeler, logo/yazı yok. Kurgusal; gerçek kişi/marka yok.
+Cüzdan: AÇIK TAN / kırmızımsı-tan deri, katlı, kapalı, logosuz, desen yok (K4a: yelek koyu kahve, cüzdan açık: kontrast). Tezgâh: AÇIK meşe (koyu ceviz değil) (K4a).
+Ayrı character/kıyafet/prop sheet ÜRETİLMEZ (C3): başlangıç karesi aynı zamanda referanstır (hf-assets 4: basit tek seferlik sahnede gereksiz asset üretme). Asset-manifest: 1 kayıt, onaylı kare.
+
+4) KADRAJ (K1, K2, K3, K4, K9)
+9:16, orta-yakın plan, baş-omuz (göğüs üstü), kamera göz hizası, kilitli.
+- Sabri kadrajın SOL üçte birinde. Gövde hafif SAĞA (kapıya) açık, başı aşağıda ve hafif sola-öne eğik; bakış aşağıda soldaki cüzdana. Bakış yönü sağ: sağ ~%40 kadraj BOŞ (bakış yönünde boşluk, K1). Baş dönüşü tek yönlü (aşağıdan sağa-yukarı) ve toplam yaw hedefi 15-40 derece; gövde dönmez.
+- Yüz (saç tepesi-çene) kadraj yüksekliğinin ~%35-40'ı (>=1/3); kilit an GÖZ değil BAŞ DÖNÜŞÜ (K2). Baş tepesi üstten >=%12 aşağıda (platform üst arayüzü).
+- Cüzdan sol-önde, kadraj yüksekliğinin ~%65-75 hizasında (alt %20 platform/altyazı alanının ÜSTÜNDE), kadraj genişliğinin ~%15-20'si, net odakta, ikinci plan (K4b). Montaj zoom merkezi: cüzdanı ve yüzü koruyan nokta; zoom en çok %5, cüzdan hiç kırpılmaz (K4b).
+- Kapı görsel ipucu (K3): sağ duvar kenarında SABİT, hafif soğuk/parlak gün ışığı lekesi (klip boyunca aynı, ani değişim yok). Sesten bağımsız okunur. Montajda altyazı seçeneği ("Cüzdan kimin?") ayrı karar, bu pilotta zorunlu değil. Zil sesi yalnız destek (montajda, ben dinleyemem).
+- Arka plan (K9): düz, açık, sıcak sıvalı duvar, yumuşak odak dışı. Askı, kumaş balyası, perde, raf YOK.
+- Eller: kollar gövde yanında aşağıda, eller kadraj DIŞINDA, cüzdana asla uzanmaz (K7).
+- Işık: sol-önden sıcak yumuşak pencere ışığı, parlak orta tonlar (karanlık değil). Işık/renk dili tek: sıcak bej, açık tan.
+
+5) MODEL VE PARAMETRELER (C2, C4, C5, C6) [ÖLÇTÜM models_get, 11-29]
+KARE: nano_banana_2, resolution=1k, aspect_ratio=9:16, referans yok (yalnız metin), tek çağrı, 1 kare. Fiyat 1,5 (gerçek fatura, 7+ üretim, G-0012/G-0026) [REPO]. Neden bu: gpt_image_2_6 ile hiç üretimimiz yok, fiyatı yalnız tahmin (UNVERIFIED); nano_banana_2 gerçek faturalı. Zaafı: kareden kareye ince detay (kulak çentiği, çift çanta) -> kareye kare-kare bak. Etiket "unlim": hesapta ücretsiz olabilir ama 11-27'de unlim.available=false idi; bugün DOĞRULANMADI, sayılmaz.
+Aday kare sayısı: 1. Şema (models_get) batch/num_images parametresi göstermiyor; birden fazla dönerse hepsi ücrete sayılır. Bora'nın kararı "bu kare olur / olmaz" onayıdır (seçim değil, çünkü 2. aday bütçede yok).
+VİDEO: seedance_2_0_mini, image-to-video, start_image=onaylı kare, aspect_ratio=9:16, duration=4 (TAM SAYI VE AÇIKÇA YAZILIR: şema varsayılanı 5! 5 sn bütçeyi aşar), resolution=720p (480p yalnız estimate'e göre, bkz. 7), generate_audio=false (SES KAPALI; şema varsayılanı true), bitrate_mode=standard, genre=auto, end_image yok, video/audio_references yok. Şemada seed/negative parametresi YOK (seed kaydı bkz. 9).
+Neden Mini: 4 sn tek karakter tek eylem bizde çalıştı (kapi_v2_cekimA), 720p 4 sn = 4 kredi (ses açık, gerçek fatura) [REPO]. Ses kapalı fiyatı bilinmiyor; estimate ile görülecek (fark yoksa kazanç yok, düşüyorsa pay artar). Sebep ses kapalı: montajda ses, modelin sesi dinlenmedi/güvenilmez.
+Kamera: kilitli, talimat yok; yaklaşma montajda.
+
+6) BÜTÇE: TEK TOPLAM, PAY, TEK DÜZELTME (C2, C3, C4)
+Fiyatlar [REPO, bugün doğrulanmadı; estimate sonrası güncellenir]: K=kare 1,5 · V=video 4 sn 720p 4 (ses açık fiyatı; ses kapalı estimate'te).
+- TEK TOPLAM (planlanan): K + V + 1 düzeltme = 1,5 + 4 + 4 = 9,5 kredi. Pay = 10 - 9,5 = 0,5. Tavan 10 (K-040), bu çalışma dışında harcama yok.
+- TEK DÜZELTME KURALI: pilot boyunca TOPLAMDA yalnız 1 düzeltme hakkı vardır, hangi aşamada olursa olsun. İki tür: (a) video yeniden render (aynı onaylı kare): +4 -> 9,5 SIĞAR. (b) kare düzeltme + video: K+K+V = 7 sığar ama bundan sonra video hatasını düzeltecek bütçe kalmaz (7+4 = 11 > 10); ya da K+V+K+V = 11 SIĞMAZ. Yani (b) ancak estimate sonucu T_b = K+V+K+V <= 10 çıkarsa serbest; aksi halde kare reddinde (7 toplam) video yeniden render hakkı yoktur.
+- BAŞARISIZ ÜRETİM DE SAYILIR. 2. başarısızlıkta (aynı konsept, kural 5) DUR; otomatik tekrar yok; Bora'ya sorulur.
+- İLK ADIM KAPISI (estimate sonrası, üretimden önce): T_a = K + V + V. T_a <= 10 değilse sırayla şu kalemler düşer: (1) 720p -> 480p (estimate ile fiyatı doğrula), (2) bitrate standard kalır, ses zaten kapalı, (3) düzeltme payı düşer: yalnız K + V, düzeltme yok, 2. deneme için yeni Bora onayı, (4) K + V bile > 10 ise HİÇ ÜRETİM YOK, BLOCKED. Kare ve video kalemi düşmez; süre 4 sn'nin altına inemez (Mini min 4), 5 sn seçeneği silindi.
+- 5 sn silindi (C4): 1,5+5+5 = 11,5 > 10.
+- Paralel üretim yok, 2. kare adayı yok, sheet yok.
+
+7) UYGULAMA SIRASI (kilitli)
+1. Bora "başlat" der ve deny listesinden mcp__Higgsfield'ı KENDİSİ kaldırır (K-033/K-039). Kaldırmadan hiçbir şey çağrılmaz.
+2. YALNIZ estimate: estimate_image_cost (nano_banana_2 1k 9:16), estimate_video_cost (Mini 4 sn 720p ses kapalı; Mini 4 sn 480p ses kapalı). balance oku. T_a hesapla (bkz. 6).
+3. T_a <= 10 ise (gerekirse düşürmeyle) kare üretilir (1 kare). Kare production-log + kredi-kayitlari'na yazılır.
+4. Bora kareyi inceler: onay / ret (ret = tek düzeltme hakkı).
+5. Onaylı kareyle video (4 sn, 720p veya estimate'e göre 480p, ses kapalı).
+6. QA: 12 kare/sn tam çözünürlük (kare kare), video_qc.py + animasyon-kalite-kontrol; sonra VIU (denetim/VIU-PROTOKOLU.md).
+7. Bekçi üretim sonrası ayrı denetim. Sonra Bora izler. Bora izlemeden hiçbir klip "kullanılabilir" değildir.
+8. Kayıtlar: bkz. 10.
+
+8) PROMPT METİNLERİ (gerçek, İngilizce)
+Not: ses kapalı, sahne sessiz. Şemada negatif prompt alanı yok: yasaklar pozitif cümleyle prompta gömülür; ayrıca negatif liste aşağıda ve QA'da kullanılır.
+
+8a) KARE PROMPT (nano_banana_2, 1k, 9:16, referanssız)
+"Photorealistic live-action still, vertical 9:16, natural film grain. Medium close-up, head and shoulders, eye-level camera. A thin-faced tailor about 60 years old with short grey hair, a grey moustache, deep expression lines and no glasses stands in the left third of the frame, torso angled slightly toward the right side of the frame, head tilted slightly down, eyes lowered to a closed plain light tan leather wallet lying flat on a light oak counter in the lower left of the frame. His mouth is closed, lips relaxed. He wears an off-white linen shirt and a dark brown waistcoat with plain buttons. Both arms hang down at his sides, hands out of frame. His face fills about 35 to 40 percent of the frame height and the top of his head sits about 14 percent below the top edge. The wallet is small, rectangular, with no logo and no pattern, about 68 percent down the frame, clearly lit and in sharp focus. The right 40 percent of the frame is empty plain pale warm plaster wall, with one soft, cool, bright daylight patch on the wall at the right edge. Warm soft window light from the front left, bright even mid-tones, no deep shadows. Background plain, softly out of focus, with no objects. Exactly one person and exactly one wallet. No text, no letters, no numbers, no logos, no signs, no clock, no labels."
+
+8b) VİDEO PROMPT (seedance_2_0_mini, start_image=onaylı kare, 4 sn, 9:16, generate_audio=false)
+"Locked-off static camera, no zoom, no pan, no shake. The man in the first frame slowly lifts his head from the wallet and turns his gaze to the right edge of the frame, toward the bright patch of light on the wall, turning his head about 25 degrees to the right, then holds that look. His shoulders drop slightly as he breathes out. His mouth stays closed, lips sealed. His torso stays still and angled exactly as in the first frame. Both arms hang down at his sides, hands stay out of frame and never reach for the wallet. The wallet lies still in the same spot on the counter the whole time. He never looks at the camera. Nobody else enters the frame. The face, moustache, hair, clothes, buttons, lighting and plain wall stay identical throughout. Silent scene."
+(Zaman damgası yok, K8. Eylem başta başlar: ilk saniyede hareket; hook S3. Montajda son ~0,5-1 sn kırpılabilir.)
+
+8c) NEGATİF LİSTE (QA ve gerekirse yeniden render notu; modele şemada ayrı alan olarak gitmez)
+wallet disappearing, duplicating, sliding or floating; wallet touched or picked up; hands visible; fingers; torso turning or body rotating; looking at camera; mouth moving, talking or opening; frowning or heavy expression change; face, age, moustache or hair changing; extra person; door, hinge or doorway visible; any text, letters, numbers or logos; sudden light change or darkening; camera zoom, pan or shake; changing button count; hangers, fabric rolls or other background objects.
+
+9) SEED VE PARAMETRE KAYDI
+models_get [ÖLÇTÜM]: nano_banana_2 ve seedance_2_0_mini şemasında seed parametresi YOK (nano: resolution, is_inpaint; mini: duration, resolution, bitrate_mode, genre, generate_audio). Bu yüzden seed girilemez. Her üretim sonrası production-log'a yazılır: job_id (üretim kimliği), tam prompt (brief-v2 bölüm kodu), tam parametre seti (shot-list.json settings), çıktının döndürdüğü seed/seed benzeri alan VARSA onu da (yoksa "seed=desteklenmiyor"). Tekrarlanabilirlik garanti değil.
+
+10) KABUL / RED ÖLÇÜTLERİ (akran Q0-Q8; eşikler HİPOTEZ, uygulamadan önce Bekçi/Bora ayarlayabilir)
+Ölçek: 4 sn x 12 kare/sn = 48 kare, hepsi tam çözünürlükte (720x1280), tablo halinde. Her satır: ölçüm yöntemi, eşik, sonuç, kanıt dosyası.
+A1 Teknik: süre >= 3,5 sn ve <= 4,5 sn (ffprobe ölçümü), 9:16, ses kanalı bayrağı raporlanır (kapalı istendi; kanal varsa not). [eşik HİPOTEZ]
+A2 Cüzdan: sayı = 1, 48/48 karede; sınır kutusu merkez kayması <= kadraj genişliğinin %2'si; alan değişimi <= %10; hiç kopya/kayıp/belirme yok. [HİPOTEZ]
+A3 Bakış/baş: başlangıç ve bitiş karesinde baş yönü işaretlenir; bitiş karesinde yüz belirgin sağa dönük, baş dönüşü 15-40 derece; gövde/omuz hattı dönüşü <= 10 derece; eylem <= 3,0 sn'de tamamlanır (yoksa ENGEL "niyet yok", hailuo H3 benzeri). Kamera bakışı hiçbir karede yok. [HİPOTEZ]
+A4 Kimlik: ilk, orta, son kare yüz kırpımları yan yana: "aynı insan mı" ikili karar, 2 bağımsız denetçi; bıyık/yaş/saç aynı; yelek düğme sayısı HER karede sayılır ve sabit (başlangıç karesindeki sayı). [HİPOTEZ]
+A5 Işık: ortalama parlaklık >= 80/255 (tıkırtı hatası 40) ve kareler arası fark <= 8/255 (video_qc.py). [HİPOTEZ]
+A6 Kamera sabit: arka plan kenar noktası kayması <= 6 piksel (720 genişlikte), kendiliğinden zoom/pan yok (video_qc.py). [HİPOTEZ]
+A7 Yazı/rakam: 0; 48 karenin her 12.'si büyütülüp açılır (4 kare), ayrıca tümü gözle taranır. Okunur hiçbir şey yok.
+A8 Yasaklar 48/48: ağız kapalı, el yok, başka kişi yok, kapı/menteşe yok, cüzdana temas yok, açık tan cüzdan ile yelek ayırt edilebilir.
+KARAR (hf-quality sözlüğü): PASS = A1-A8 tamam -> yalnız "ön eleme geçti" (kalite kanıtı DEĞİL). REVISE = tek-satır başarısızlık, tek düzeltme hakkıyla düzeltilebilir. BLOCKED = bütçe/erişim/izin. UNVERIFIED = çıktı görülmedi veya ölçülemedi.
+ENGEL (otomatik RED): cüzdan kayıp/çoğalma, el görünmesi, gövde dönmesi, ek kişi, yazı/rakam, kimlik farkı, eylem hiç gerçekleşmedi.
+SES: Sesi dinleyemem. Yalnız "ses kanalı var/yok" ve süre/sessizlik ölçümü raporlanır; ses kalitesi ve zil senkronu Bora'da. Bora izlemeden klip "kullanılabilir" sayılmaz (kural 4). VIU/Bekçi puanı kalite kanıtı değildir (kural 3, K-031).
+Başarısızlıkta: hata nedeni seç (referans / prompt / model / kare), aynı promptu kör tekrar etme, 2. başarısızlıkta DUR.
+
+11) KAYIT YERİ (tek kaynak + iki finans kaydı) (C-g)
+Pilot kaydı TEK yerde: produksiyon/pilot-001/production-log.csv (şablon: egitim/higgsfield-akademi-v1/templates/production-log.csv; ŞU AN yalnız başlık + PLANNED satırlar). Üretim sonrası finans/kredi-kayitlari.csv ve produksiyon/model-testleri/benchmark.csv'ye aynı job_id ile (başarısızlar dahil). Başka yere kayıt açılmaz. DURUM.json'a bu dosya yazmaz (Chief yazar).
+
+12) G-0065 İÇİN ÖNERİLEN METİNLER (DURUM.json'a ben yazmıyorum; Chief taşır)
+beklenen_cikti: "Tek sahne TEKNİK PİLOT: 1 onaylı başlangıç karesi (nano_banana_2 1k 9:16) + 1 adet 4 sn 9:16 sessiz klip (seedance_2_0_mini, start_image, generate_audio=false) + production-log.csv / kredi-kayitlari.csv / benchmark.csv satırları + 48 karelik QA tablosu + VIU ve Bekçi üretim sonrası raporu. Hikâye veya yayın malzemesi DEĞİL."
+basari_kriteri: "Toplam gerçek harcama <= 10 kredi (planlanan 9,5, pay 0,5, tek düzeltme); Bora kareyi onayladı; klip brief-v2 bölüm 10 ölçütlerini (A1-A8, eşikler HİPOTEZ) geçti = YALNIZ 'ön eleme geçti'; Bora klibi izledi ve kararını verdi; tüm üretimler (başarısızlar dahil) kayıtlı. DURDURMA: ikinci başarısızlıkta; estimate toplamı > 10 ise (düşme sırası bölüm 6) ve K+V > 10 ise üretim yok; deny/izin eksikse BLOCKED; otomatik tekrar yok; yayın yok."
+
+13) KAPATILAN / KAPATILMAYAN BULGULAR
+Kapatıldı: C1 (bölüm 0) · C2 (nano_banana_2, bölüm 5-6) · C3 (sheet yok) · C4 (4 sn, 5 sn silindi) · C5 (ses kapalı) · C6 (720p; 480p estimate sonrası) · K1 (sol üçte bir, sağda boşluk, tek yönlü baş dönüşü) · K2 (baş dönüşü, yüz >=1/3) · K3 (sabit ışık lekesi; ses yalnız destek) · K4 (açık tan cüzdan, açık tezgâh, %65-75 hiza, zoom merkezi) · K5 (kaş/ifade çıkarıldı) · K6 (ağız kapalı, omuz) · K7 (eller dışarıda, prompt formülü) · K8 (zaman damgası yok, tek eylem tarifi, kırpma payı) · K9 (düz duvar) · K10 (A6 ölçümü) · Q0-Q8 (bölüm 10) · prompt/stil/seed (8-9) · kayıt (11).
+Kısmen/kapatılmadı:
+- S1 (hikâye okunmaz): KAPATILMADI, bilerek; ek plan bütçeye sığmaz, bu yüzden TEKNİK PİLOT etiketi.
+- S3 (hook zayıf): kısmen; eylem başta başlıyor, ama ilk saniyede modelin gerçekten hareket edip etmeyeceği ancak üretimle görülür.
+- Fiyatlar: bugün DOĞRULANMADI; estimate yolu deny listesinde. Kapanış: bölüm 7 adım 2.
+- Seed: modelde parametre yok, girilemez; yalnız kayıt.
+- Aday kare: 1; Bora'ya gerçek seçim sunulmaz, yalnız onay/ret (bütçe).
+- Kare reddi sonrası video yeniden render hakkı kalmaz (bölüm 6), bu kabul edilen kısıt.
+- Tarafsız doğrulama: Mini start_image ve 9:16 bağımsız doğrulanamadı (Bekçi); modelin gerçek davranışı ancak üretimle.
+
+HF dayanak: hf-generation 1, 4, 5 (fiyat doğrula, en küçük pilot, kredi kaydı) · hf-camera 1 (tek eylem, kilitli kamera) · hf-assets 4 (basit sahnede asset üretme) · hf-postproduction 6 (timeline/export kontrol) · uretim-hata-onleme §5-6 · HF-002 (gözlemlenebilir davranış) · HF-006 (aynı hata tekrar: yöntemi değiştir). Creator iddiaları doğrulanmamış veridir.
