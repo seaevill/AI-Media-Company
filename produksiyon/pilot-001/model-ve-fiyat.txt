@@ -1,0 +1,57 @@
+PRACTICAL TRAINING 001 (G-0065, K-040) - MODEL, FIYAT, LIMIT, ERISIM (SALT OKUNUR)
+Tarih: 2026-11-29 | Yazan: produksiyon-maliyet | Harcanan kredi: 0 | Uretim/estimate cagrisi: YOK
+Etiketler: [OLCTUM] bu oturumda arac ciktisi | [REPO] repo kaydi, 2026-11-27 gercek fatura/tahmin | [UNVERIFIED] dogrulanamadi
+Akademi: hf-generation 1-5 (HF-001/002/003/005/006/007), hf-camera, hf-postproduction; HF-002 (480p draft -> secili 1080p), FAILURES F22 (fiyat+yetki+butce kilidi; unknown = dur)
+
+1) ERISIM  [OLCTUM, 2026-11-29]
+- ToolSearch "Higgsfield": yalniz mcp__Higgsfield_AI__* gorunuyor: balance, list_workspaces, workspace_select, models_list, models_get, show_generations, import-claude-motion-from-url. Baglayici aciklamasi: "cannot generate media, upload arbitrary files, or make purchases".
+- mcp__Higgsfield__* (generate_*, estimate_*_cost, models_explore) bu oturumda YOK; .claude/settings.json deny listesinde "mcp__Higgsfield" (+ klingai_url_https_kling_ai_mcp, mcp__ElevenLabs, Workflow) [OLCTUM, dosya okundu]. Kling eklentisi ayrica proxy 403 ile baglanamadi [OLCTUM].
+- Sonuc: bu oturumdan uretim YAPILAMAZ ve estimate_*_cost ILE FIYAT SORULAMAZ. Sorun iki katli: arac yasagi (Bora kaldirir, K-033/K-039) + fiyat okuma yolu yok.
+- K-039: pilot onayli ama "Bora ayrica baslat der" bekliyor. G-0065 sonraki_guvenli_adim da bunu soyluyor.
+
+2) BAKIYE  [OLCTUM, balance]
+- 1655.3 kredi, plan ultra. 2026-11-27'de 1935.39 idi; kayitli harcama 90.5 (beklenen 1844.89). Fark ~189.6 kredi K-039 ile Bora'nin kendi kullanimi olarak aciklandi (denetim/akademi-sinav/kredi_kaniti.json). Bu gorevin harcamasi 0.
+- Yenilenme tarihi ve unlim (ucretsiz) hak durumu bilinmiyor; 11-27'de models_explore unlim.available=false idi [REPO]. Bugun dogrulanamadi.
+
+3) FIYAT ALANI VAR MI  [OLCTUM]
+- models_list / models_get cikti semasi: id, ad, parametre, medya rolleri, oran, sure/cozunurluk limitleri, etiketler. KREDI/FIYAT ALANI YOK (yalniz "unlim" etiketi ve supports_unlim bayragi: seedance_2_5, seedance_2_0, gpt_image_2_6, nano_banana_2, nano_banana_2_1, nano_banana_pro, soul_2, gpt_image_2). Bu, o modellerin hesapta ucretsiz oldugu anlamina gelmez [UNVERIFIED].
+- Dolayisiyla asagidaki tum krediler BUGUNKU fiyat DEGILDIR; 2026-11-27 repo kaydidir (fiyat degisebilir, hf-generation 1: "web ve MCP farkli olabilir").
+
+4) VIDEO (image-to-video, 9:16, 4-5 sn) ALTERNATIFLERI
+Limitler [OLCTUM, models_get/list]; kredi [REPO]; zaaf [REPO basarisiz-uretimler/benchmark.csv].
+A) seedance_2_0_mini (ONERI)
+ - Limit: sure 4-15 sn, 480p/720p, start_image destekli, 9:16 var, generate_audio true/false (varsayilan acik).
+ - Kredi: 720p ses acik 1 kredi/sn: 8 sn=8, 5 sn=5, 4 sn=4 (gercek fatura, G-0012/G-0026) [REPO]. 480p fiyati kayitli degil [UNVERIFIED].
+ - Ses: var (dinlenmedi, 11-27). Zaaf: iki karakter/iç ice gecme, mentese/kapi fizigi, karanlik-kucuk kilit an, istenmeyen rakam/yazi; tek karakter tek eylem 4 sn calisti (kapi_v2_cekimA, ilk 2.7 sn kullanildi). Cikti 720x1280.
+ - Akademi: HF-001/005 (referans+prompt), hf-camera (tek eylem, temassiz), hf-generation 4 (en kucuk pilot).
+B) grok_video_v15_lite
+ - Limit: sure 1-15 sn, 480/720/1080p (1080 upscale), start_image, 9:16 var; etiket "audio" [OLCTUM].
+ - Kredi: 8 sn 720p tahmini 8 (yalniz estimate, 11-27, ~1 kredi/sn); URETILMEDI, kalite verisi YOK [REPO/UNVERIFIED]. 4 sn ~4 tahmini cikarim, kesin degil.
+ - Zaaf: bizde test yok. Akademi: HF-002 (karsilastirma icin ayni brief, tek sonuc genel kural degil).
+C) minimax_hailuo (2.3-fast)
+ - Limit: sure yalniz 6 veya 10 sn (4-5 sn YOK), 512/768/1080, start_image/end_image; aspect_ratios listesi bos (kareden turuyor; 11-27'de 768x1376 cikti) [OLCTUM/REPO].
+ - Kredi: 6 sn 768 = 4 (gercek) [REPO]. Ses YOK (benchmark). Zaaf: nesne cogalmasi, deformasyon (G-0012). 5 sn istegini karsilamaz.
+D) seedance_2_5_flash (pahali): 4-30 sn, 480/720p, start_image yalniz omni_reference modunda; 8 sn 720p ses = 40 gercek (5 kr/sn) [REPO]; Mini'den ustun cikmadi (G-0012). 4 sn ~20 (cikarim). Butceyi asar.
+E) seedance_2_5 (varsayilan) 56/8 sn 720p ses; 480p taslak 24/8 sn (+sonlandirma ayri ucretli) [REPO, yalniz estimate]. 4 sn taslak ~12 (cikarim) -> 10 krediyi asar. HF-002'nin "480p draft -> yukselt" yolu bu butcede KAPALI.
+F) Kling 2.6 (5/10 sn), Kling 3.0 Turbo (3-15 sn, 720p, start_image, 9:16), Seedance 2.0 std, MAGI-2 (1080p sabit, 11-27 tahmini 20/8 sn): limitler okundu [OLCTUM], fiyat [UNVERIFIED]; MAGI-2 10 krediyi asar. Kling MCP erisimi yok.
+
+5) BASLANGIC KARESI (gorsel) ALTERNATIFLERI
+- nano_banana_2: 1k, 9:16 var, image_references; 1.5 kredi (gercek, 7+ uretim, G-0012/G-0026) [REPO]. Cizgi/karikatur karakter icin katalog onerisi [OLCTUM purpose]. ONERI. Zaaf: kareden kareye ince detay (kulak centigi, cift canta, 11-27) -> 1 duzeltme payi gerekir.
+- gpt_image_2_6: 1k low, 9:16 var, 16 referans; 0.75 tahmini (yalniz estimate) [REPO/UNVERIFIED]; varsayilan gorsel model, metin/duzenleme guclu. Bizde uretim kaydi yok (CSV disi 11-29 uretim var, Bora'nin).
+- seedream_5_5: 1k/1.5k/2k/4k (varsayilan 2k), 9:16 var; yalniz character sheet / "kalan her seyi koruyan" duzenleme icin onerilmis [OLCTUM purpose]; fiyat [UNVERIFIED]; varsayilan 2k gereksiz pahali olabilir.
+- soul_2, soul_cinematic (1.5k/2k, 9:16): fotogercekci insan/sinematik; fiyat [UNVERIFIED]. Eldefteri konsept karakter/cizgi ise gereksiz.
+- Akademi: hf-assets (basit tek seferlik sahnede gereksiz asset uretme; onayli kareyi sakla).
+
+6) 10 KREDI PLANI: 1 BASLANGIC KARESI + 1 VIDEO TASLAK + 1 DUZELTME PAYI
+Hesap (REPO fiyatlariyla, bugun dogrulanamaz):
+ - Karakter/tek eylem, tek model: nano_banana_2 1k kare 1.5 + Mini 4 sn 720p 4 + yeniden render (ayni kare) 4 = 9.5 (pay 0.5). Kare duzeltmesi gerekirse (1.5) + yeniden render (4) ayri: 1.5+4+1.5+4 = 11 -> ASAR.
+ - 5 sn: 1.5 + 5 + 5 = 11.5 -> ASAR. Bu yuzden 4 sn zorunlu, duzeltme tek yonlu (ya video yeniden ya kare duzeltme+yeniden: ikisi ayni anda sigmaz).
+ - gpt_image_2_6 kare (0.75, yalniz tahmin) ile: 0.75 + 4 + 4 = 8.75; kare duzeltmesi (0.75) de eklenirse 9.5 -> sigar, ama kare fiyati UNVERIFIED ve bu modelle hic uretimimiz yok.
+Karar: BLOCKED.
+ Nedenler: (1) uretim araclari deny listesinde; (2) estimate_*_cost cagrilamiyor, models_get fiyat vermiyor -> bugunku fiyat "kesin" degil, yalniz 2 gun onceki fatura; (3) K-039: Bora "baslat" demedi. Fiyat kesinlesmezse uretim yok (K-040).
+ Acik yol (Bora karari): deny listesinden mcp__Higgsfield kaldirilirsa -> once SADECE estimate_video_cost (Mini 4 sn 720p ses; Mini 4 sn 480p) ve estimate_image_cost (nano_banana_2 1k) cagrilir, toplam <= 10 mi bakilir; ancak o zaman uretim. Tahmin 9.5 ise pay 0.5: video kusuru iki kez duzeltilemez; ikinci basarisizlikta DUR (CLAUDE.md kural 5).
+ Maliyeti dusuren secenek: Mini 480p (fiyat bilinmiyor) veya ses kapali (fiyat farki bilinmiyor) - estimate ile test edilmeli.
+
+7) ONERILEN BRIEF KISITLARI (basari olasiligi, hipotez) - hf-camera/hf-generation
+ - Tek karakter, tek eylem, temassiz, kamera sabit; baslangic karesi onayli referans; ses kapali veya sade; 12 kare/sn kontrol (CLAUDE.md kural 4). Yayin yok.
+ - Kayit: finans/kredi-kayitlari.csv + benchmark.csv (basarisizlar dahil) uretimden sonra; sablon egitim/higgsfield-akademi-v1/templates/production-log.csv.

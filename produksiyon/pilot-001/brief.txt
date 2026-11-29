@@ -1,0 +1,77 @@
+PILOT-001 SAHNE BRIEFI (K-040, G-0065)  |  Tarih: 2026-11-29  |  Durum: TASARIM. 0 kredi, üretim YOK, Bora referans onayı YOK.
+Etiketler: OKUDUM (dosya açıldı) · TAHMİN. Üretilmiş çıktı yok; hiçbir madde "çalışır" iddiası değildir.
+
+1) SEÇİLEN SAHNE VE T01'DEKİ YERİ
+T01 (denetim/akademi-sinav/T01.txt) "Kayıp Cüzdan Defteri" shot list S4 ("kapı/ilan bakışı, profil"), beat 9–17 sn çatışma. Biçimi değiştirdim: kapı ve ilan KADRAJA GİRMEZ (kapı/yazı riski), cüzdan masada hareketsiz durur, sahne "Sabri cüzdandan kapıya bakar" olur. S1/S3 (cüzdan alma, para sayma) el-prop temasıdır; S6 makas/düğme ince nesnedir; S5 iki karakter koşusudur: hepsi bilinen zaaf, bu yüzden seçilmedi.
+
+2) TEK CÜMLE FİKİR
+Terzi Sabri Usta tezgâhtaki sahipsiz cüzdana bakar, gözünü yavaşça dükkân kapısının (kadraj dışı) yönüne kaldırır ve içini çekerek karar verir.
+
+3) KARAKTER (kurgusal, gerçek kişi/marka/creator yok)
+Sabri Usta: ~60 yaşında, ince yüzlü, kısa kırçıl saç, kırçıl bıyık, derin ifade çizgileri, gözlüksüz (ince çerçeve riski yok), yuvarlak omuzlar. Giyim: kolları dirseğe kadar sıvalı kırık beyaz/gri-bej gömlek, üstüne koyu kahve yelek, yelekte düz düğmeler, logo/yazı/desen yok. Boyunda metre YOK (ince esnek nesne). Cüzdan: düz koyu kahverengi deri, katlı, kapalı, logosuz. Kimlik adı "Sabri" T01'de kurgusal çalışma adıdır; Türk/etnik damga kesin kabul edilmez (T01 kültür kontrolü, Bora brifi bekleniyor = VARSAYIM).
+
+4) BAŞLANGIÇ KARESİ (image-to-video, 9:16)
+Orta-yakın plan, göğüs üstü, Sabri kadrajın sağ üçte birinde, gövde hafif 3/4 sola dönük, başı hafif öne eğik, bakışı aşağıda cüzdana. Önünde ahşap terzi tezgâhı: ön plan alt kısmında kapalı kahverengi cüzdan, tek başına, tezgâh üzerinde düz duruyor (kadrajın ~1/8'i, net odakta; yeterince büyük). Ellerin hiçbiri kadrajda değil (tezgâhın altında/kadraj altı). Arka plan çok yumuşak odak dışı: kumaş balyaları ve askı, sade, okunur hiçbir şey yok. Soldan pencere ışığı. Karede yazı, etiket, saat, rakam, tabela YOK. Kare geçmeden Bora onayı gerekir (kural 5).
+
+5) 4–5 SN EYLEM (tek eylem: bakışı cüzdandan kapı yönüne kaldırmak)
+0,0–1,5 sn: Sabri cüzdana bakıyor, neredeyse hareketsiz (yalnız göz kırpma, hafif nefes).
+1,5–3,0 sn: Başı birkaç derece ve gözleri YAVAŞÇA yükselip kadraj sağ dışına, kapı yönüne kayar; kaşlar hafifçe çatılır (iç çatışma: gözlemlenebilir davranış, HF-002).
+3,0–4,5 sn: Yavaş nefes verir, omuzlar hafif düşer, bakış kapı yönünde sabit kalır. Dönüş <45° (gövde dönmez), eller görünmez, cüzdana dokunulmaz, kimse girip çıkmaz.
+Hedef süre 4 sn (5 sn'ye uzatma payı); gerçek süre ölçülür, kelimeden/ saniyeden süre varsaymam.
+
+6) KAMERA
+Üretimde KİLİTLİ (sabit tripod, kamera hareketi talimatı yok). Yavaş içeri yaklaşma (≈%5–8) montajda dijital zoom ile verilir. Gerekçe: kamera talimatı model tarafından seçici uygulanıyor (basarisiz-uretimler #1, #6) ve montaj deterministiktir (HF-007).
+
+7) IŞIK
+Sol-yandan sıcak pencere ışığı (geç öğleden sonra), yumuşak dolgu, parlaklık düşük DEĞİL (tikirti 40/255 hatası: karanlık kilit an yok). Yüz ve cüzdan aynı ışıkta, gölge sert değil. Işık/renk dili tek: sıcak bej-kahve.
+
+8) SES NOTU (montajda, modele bırakılmaz)
+Model sesi güvenilmez/dinlenmedi. Montajda: uzak çarşı uğultusu, tek yumuşak kapı zili ucu (kadraj dışı, 3,0 sn civarı, bakışın yükselmesiyle senkron), sessiz nefes. Müzik yok (ticari risk). Zamanlama Bora'da; sesi ben dinleyemem.
+
+9) KORUNACAKLAR
+- Aynı yüz, bıyık, saç, yaş (başlangıç karesi = referans) tüm klip boyunca
+- Gömlek + yelek aynı renk/düğme düzeni; kol sıvalı kalır
+- Cüzdan: aynı şekil, renk, boyut; tek adet; tezgâhta yerinde, hareketsiz
+- Kadraj, kamera konumu, ışık yönü ve rengi
+- Ekran yönü: bakış SAĞA (kadraj dışı kapı)
+- Odak dışı arka plan sade
+
+10) FİNALDE YASAK KUSURLAR
+Cüzdan kaybolması/çoğalması/kayması/süzülmesi · yüz/yaş/bıyık kayması veya morf · başka karakterin kadraja girmesi (tek karakter kilidi) · ellerin görünmesi, parmak anomalisi · cüzdana temas · gövdenin dönmesi/yan-arka dönüş · kapı/menteşe, kapının görünmesi · herhangi bir yazı/rakam/etiket/logo (cüzdanda, kumaşta, duvarda) · ışığın aniden değişmesi/kararması · kamera sallanması veya kendiliğinden zoom/pan · giysi/yelek düğmesi sayısının değişmesi · ağız konuşma hareketi (sahne sessiz).
+
+11) RİSK TABLOSU (uretim-hata-onleme; D=düşük, O=orta, Y=yüksek)
+iç içe geçme = D — tek karakter, tek durağan prop, temas yok
+kaybolma–belirme = O — cüzdan küçük/ön planda; kadraj dışına bakış sırasında yok olabilir → tam çözünürlükte cüzdan karelerine bak
+nesne çoğalması = D — tek prop, sade tezgâh
+morf = O — yüz/bıyık kayması 4–5 sn'de olabilir; başlangıç karesi + referansla sabitle
+yüzen nesne = D — cüzdan tezgâhta düz, desteği açık
+kapı/menteşe = D — kapı kadrajda YOK, yalnız bakış yönü
+ince esnek nesne = D — metre, ip, şerit yok; yelek/gömlek düz
+prop tutma/bırakma = D — hiç tutma/bırakma yok, cüzdan hareketsiz
+yön/yürüyüş = D — yürüme yok; ekran yönü = bakış sağa (prompta kilit)
+dönüşte tutarlılık = O — baş <45° döner; ≥90° dönüş yok (O: model başı fazla çevirebilir)
+karanlık/küçük kilit an = D — kilit an (bakış yükselişi) yüz çekimi, ışık yeterli
+istenmeyen yazı/rakam = D — sahnede okunur nesne yok; kumaş/duvar sade; yine de kare kare kontrol (prompt "no text" yetmez)
+kamera talimatı uygulanmaz = D — kilitli kamera zaten talimat içermiyor; zoom montajda
+karakter sayısı ≥3 = D — 1 karakter
+KARAR: 0 Y → HAZIR (başarı garantisi değil; O satırları: kaybolma, morf, dönüş için tam çözünürlük ek inceleme; kontrol 12 kare/sn).
+
+12) HF KAYNAK NUMARASI VE GEREKÇE
+HF-002 (07:25–09:30): oyunculuk = amaç + iç çatışma + gözlemlenebilir davranış (cüzdan mı kira mı sorusu; bakış yükselişi, kaş, nefes); önce performans, ses sonra; 480p draft önerisi (fiyat/kalite bizde TEST EDİLMEDİ).
+HF-002 (02:07–05:08): kimlik ve kıyafet ayrı, gri fon referans, kazara nesne temizliği → Sabri sheet'ini cüzdansız çiz.
+HF-006 (04:59–06:05, 06:07–07:39): kusurlu referansı reddet; aynı hata tekrar ediyorsa model/yöntemi değiştir (kural 5 ile uyumlu).
+HF-001 (blocking / bakış yönü): sabit sahne yerleşimi ve bakış yönü kilidi; kamera yolu fiziksel doğrulanmadan modele bırakılmıyor.
+HF-007 (kurgu, tek tamamlanmış düşünce, gerçek süre ölçümü): kamera zoom, ses ve overlay montajda.
+Skill dayanağı: hf-story (4: amaç, iç çatışma, gözlemlenebilir bakış/hareket), hf-assets (2: character sheet, kimlik/kıyafet ayrı), uretim-hata-onleme (§5.1–5.3), komedi-yazimi uygulanmadı (ahlaki hikâye, komedi değil). Creator iddiaları doğrulanmamış veridir; sonuçlar bizim kendi testimizle ayrılacak.
+
+13) NEDEN BU SAHNE
+(1) Sınanan yöntemler: karakter tutarlılığı (4 sn boyunca yüz/giysi), referans kullanımı (başlangıç karesi + Sabri sheet), ışık (sıcak yan ışık, karanlık hatası tekrarı yok), kamera (kilitli + montaj zoom), oyunculuk (yalnız göz/nefes, HF-002). (2) 14 sınıftan 0 Y; cüzdan almayı, parayı, kapıyı, yazıyı, metreyi ve ikinci karakteri bilerek çıkardım; hikâyeyi kaybetmeden (T01 düzeltme yolundaki "alma anını kes" ilkesi). (3) Kritik bakış yükselişi yakın plan, aydınlık, tek çekim; bu yüzden düzeltme turu da ucuz.
+
+14) MALİYET (TAHMİN, 2026-11-27 repo kaydı, güncel fiyat DOĞRULANMADI; ödeme/üretim ayrı Bora izni, şimdi 0 kredi)
+Başlangıç karesi GPT Image 2.6 ≈ 0,75 (gerekirse 2. aday +0,75) · taslak Seedance 2.0 Mini 4 sn ≈ 4 · 1 düzeltme 4 sn ≈ 4 → toplam ≈ 8,75–9,5 ≤ 10. 5 sn'de taslak 5 + düzeltme 5 = ~11,5: 10'u aşar; bu yüzden 4 sn tercih. Bütçe 10'a dayanır: 2. başarısızlıkta DUR (kural 5).
+
+15) MEVCUT REFERANS / MEDYA
+YOK. Sabri character sheet, kıyafet sheet'i, mekân referansı, cüzdan prop'u, asset-manifest kaydı hiç üretilmemiş (yalnız boş şablon: egitim/higgsfield-akademi-v1/templates/asset-manifest.json). produksiyon/pilot-001 boştu. Bu yüzden önce sheet + başlangıç karesi (≈1–2 kredi) Bora onayına, sonra video.
+
+16) GATE'LER
+Bora referans görünümü seçmeden üretim yok (kural 5) · "Eldefteri/Sabri" marka olarak kullanılamaz (T01 gate 2) · kurgusal etiket, yapay zekâ açıklaması (ANAYASA 14) · yayın yok · çocuk hedefli değil · kare kare QC: animasyon-kalite-kontrol, video_qc.py; Bekçi bağımsız tasarım denetimi.
