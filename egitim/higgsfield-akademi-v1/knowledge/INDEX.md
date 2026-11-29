@@ -28,6 +28,7 @@ Her görevin başında bu tablodan satır seç; dersi + kendi deneyimimizi birli
 | Ekran içinde video, TV/UI içeriği, sahne geçişi | HF-006-T08, T09 (detaylı), HF-007 | hf-postproduction, hf-generation | (henüz deneme yok) |
 | Başlık, kapak, yayın paketi | HF-003, HF-004 | hf-packaging | (henüz yayın yok) |
 | Dijital sunucu, faceless | HF-003, HF-007 | hf-postproduction, hf-story | (henüz deneme yok) |
+| Stilize 3D kısa (retro/cartoon, AI video olmadan) | — (akademi dışı) | anthropic-skills:cartoon-3d-short (three.js + Remotion; repo mromidev/claude-animated-shorts, MIT) | Bora'nın LIFE.EXE S01E02'si bu yolla yapıldı (`produksiyon/referans/life-exe-s01e02.txt`, kalite çıtası); bizim Blender hattı `produksiyon/gymbro-001/` (G-0067) |
 | Ticari hizmet, reklam, gelir | HF-008, HF-005 | hf-commercial | RPM/gelir rakamları doğrulanmamış iddia (K-039) |
 
 Kanıt dosyalarının tamamı: ham transkript + YouTube bağlantısı (`sources/`, her satır zaman kodlu link), ders analizi (`HF-00X.md`), karar şeması ve tablo (`OPERATING-STANDARD.md` — ChatGPT sohbet çizimlerinin tablo hâli), hata kütüphanesi (`FAILURES.md`), rol eşlemesi (`AGENT-MAP.md`), şablonlar (`../templates/`). Orijinal zip ile sha256 karşılaştırması (2026-11-29, ÖLÇTÜM): 40/40 dosya mevcut, orijinal metinler korunmuş, yalnız sona ekleme var — kanıt `denetim/akademi-sinav/zip_karsilastirma.txt`.
