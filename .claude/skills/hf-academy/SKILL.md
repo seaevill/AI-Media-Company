@@ -12,6 +12,7 @@ Akademi = 8 Higgsfield dersi (ChatGPT sentezi, creator iddiaları doğrulanmamı
 1. `egitim/higgsfield-akademi-v1/knowledge/INDEX.md` → "Görev türü → oku" tablosundan görevin satırını bul.
 2. O satırdaki HF ders notunu (`knowledge/HF-00X.md`) ve gerekiyorsa ham transkripti (`sources/HF-00X.txt`, zaman kodlu) aç. Aynı satırdaki hf-* skill'ini oku.
 3. Geçmişi ara: `grep -i "<anahtar kelime>" hafiza/*.md egitim/higgsfield-akademi-v1/knowledge/FAILURES.md produksiyon/*/README.md` (model adı, hata türü, format, karakter adı).
+3b. Benzer bir birleşik örnek için `knowledge/OPERATING-STANDARD.md` "transfer örnekleri" (A–F) bölümüne bak; en yakın örneği başlangıç noktası al, yöntemleri göreve göre yeniden seç.
 4. Bulduğunu işe uygula ve çıktıda tek satırla belirt: `Hafıza: HF-00X (yöntem) + <ders tarihi/görev> (kendi deneyim)`. İlgili bir şey yoksa "Hafıza: ilgili kayıt yok" yaz.
 5. Kendi deneyimimiz akademi önerisiyle çelişiyorsa kendi TESTED kaydımız kazanır; çelişkiyi yaz.
 
