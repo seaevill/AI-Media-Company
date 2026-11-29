@@ -1862,17 +1862,17 @@
       "beklenen_cikti": "video + prompt + gerçek kredi + akademi etkisi",
       "basari_kriteri": "Bora izler; ≤20 kredi; yayın yok",
       "azami_maliyet": "20 kredi",
-      "gercek_maliyet": "0",
+      "gercek_maliyet": "15,75 kredi (bakiye 1655,30→1639,55)",
       "deneme": 1,
-      "durum": "blocked",
+      "durum": "review",
       "en_erken": null,
       "ilgili_dosyalar": [
         "produksiyon/pickle-001/"
       ],
       "ilgili_pr": null,
       "bekci_karari": null,
-      "son_calisma": "2026-11-29T20:30:00Z",
-      "sonraki_guvenli_adim": "Bora mcp__Higgsfield yasağını kaldırır → estimate → üretim",
+      "son_calisma": "2026-11-29T20:20:00Z",
+      "sonraki_guvenli_adim": "Bora izler; yayın yok",
       "surum": 1
     }
   ],
