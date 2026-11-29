@@ -11,3 +11,22 @@
 
 HF-002 ek kaynak: https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-save-ai-credits-with-higgsfield-claude (kullanıcı sağladı; içindeki dosyalar henüz pakette yok).
 Kaynak dosyaların orijinalleri `sources/` içinde. Orijinal creator skill, Blender/AE/Resolve projeleri ve thumbnail PDF henüz temin edilmedi. Bu paketteki skill'ler ChatGPT sentezidir.
+
+## Görev türü → oku (kurumsal hafıza, K-041, 2026-11-29)
+Her görevin başında bu tablodan satır seç; dersi + kendi deneyimimizi birlikte oku (`.claude/skills/hf-academy/SKILL.md`).
+
+| Görev türü | Akademi dersi | Skill | Kendi deneyimimiz (önce bunu oku) |
+|---|---|---|---|
+| Kısa video üretimi, model seçimi, kredi | HF-002, HF-006, HF-007 | hf-generation, uretim-hata-onleme | `produksiyon/basarisiz-uretimler/README.md`, `produksiyon/pilot-001/`, FAILURES "Kendi gözlemlerimiz" |
+| Kamera, blocking, çok karakter | HF-001, HF-006 | hf-camera | G-0026 Kapı (iç içe geçme), FAILURES O-01/O-02 |
+| Karakter / referans / sheet | HF-002, HF-005, HF-006 | hf-assets | G-0012 kimlik kayması, pilot-001 sheet bütçe dersi |
+| Senaryo, komedi, oyunculuk | HF-002, HF-004 | hf-story, komedi-yazimi | K-016/K-026 Bora tepkileri, `denetim/komedi-beceri/` |
+| Araştırma, niş, trend, rakip | HF-003, HF-004, HF-008 | hf-research, pazar-istihbarati-olcum | `istihbarat/olcumler/`, G-0048 pazar ölçümü |
+| Viral video tersine mühendislik | HF-003 | viral-video-analizi | `denetim/viu/` Gemini yeterlilik (~%59 yakalama, ses hatası) |
+| Kalite kontrol / teslim | HF-006, HF-007 | hf-quality, animasyon-kalite-kontrol | 12 kare/sn kuralı (G-0026), video_qc.py siyah/sessiz uyarısı (G-0063) |
+| Montaj, ses, altyazı, export | HF-007 | hf-postproduction | HF-007 Düzeltme v1.1 |
+| Başlık, kapak, yayın paketi | HF-003, HF-004 | hf-packaging | (henüz yayın yok) |
+| Dijital sunucu, faceless | HF-003, HF-007 | hf-postproduction, hf-story | (henüz deneme yok) |
+| Ticari hizmet, reklam, gelir | HF-008, HF-005 | hf-commercial | RPM/gelir rakamları doğrulanmamış iddia (K-039) |
+
+Kanıt dosyalarının tamamı: ham transkript + YouTube bağlantısı (`sources/`, her satır zaman kodlu link), ders analizi (`HF-00X.md`), karar şeması ve tablo (`OPERATING-STANDARD.md` — ChatGPT sohbet çizimlerinin tablo hâli), hata kütüphanesi (`FAILURES.md`), rol eşlemesi (`AGENT-MAP.md`), şablonlar (`../templates/`). Orijinal zip ile birebir karşılaştırıldı (2026-11-29): eksik dosya yok.

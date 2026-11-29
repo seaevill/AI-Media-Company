@@ -25,3 +25,19 @@
 | F22 | İzinsiz kredi tüketimi | Fiyat + yetki + bütçe kilidi; unknown = dur | Sentez |
 
 Bu tablo kendi testimiz değil. Her yeni gözlem için gerçek medya/kanıt, timecode, hipotez, değişiklik, tekrar sonucu ve harcama gir.
+
+## Kendi gözlemlerimiz (TESTED/REJECTED — akademi sentezi değil, bizim kanıtımız)
+Kaynak sütunu kanıt dosyasına işaret eder. Yeni başarısızlık = bu tabloya bir satır + `hafiza/BASARISIZLIKLAR.md`.
+
+| ID | Kusur / ders | Model | Ne yaptık / çözüm | Kanıt | Durum |
+|---|---|---|---|---|---|
+| O-01 | İki karakterin yolu kesişince iç içe geçme | Seedance 2.0 Mini | Yolları ayır; temas anını 12 kare/sn tam çözünürlükte incele | basarisiz-uretimler #5, G-0026 | TESTED (hata gözlendi) |
+| O-02 | Kaz kapıya çekildi, sahne yönü izlenmedi | Seedance 2.0 Mini | Tek eylem, temassız çekim; zamanlama montajda (CLAUDE.md kural 5) | #6 | TESTED |
+| O-03 | Koli çoğalması, karakter deformasyonu, ses yok | Hailuo 2.3-fast | Bu iş için kullanma | #3 | REJECTED |
+| O-04 | Kilit an karanlık/küçük → okunmuyor (göz/ayak hareketi) | Seedance 2.0 Mini | Kilit anı büyük ve aydınlık planla; yalnız göz hareketine dayanma | #4, pilot-001 akran eleştirisi | TESTED |
+| O-05 | 2.5 Flash, Mini'den üstün değil ama 5 kat pahalı | Seedance 2.5 Flash | Önce Mini ile tek eylem | #2 | TESTED (n=1) |
+| O-06 | Mini varsayılanı 5 sn + ses açık → bütçe sessizce aşılır | Seedance 2.0 Mini | Süre ve generate_audio'yu her çağrıda açıkça yaz | pilot-001 brief-v2 (models_get) | ÖLÇÜLDÜ (parametre), üretimde test edilmedi |
+| O-07 | models_get fiyat vermiyor; fiyat yalnız estimate_* ile | Higgsfield MCP | Fiyat kesin değilse üretim yok (K-040) | pilot-001 model-ve-fiyat.txt | ÖLÇÜLDÜ |
+| O-08 | Karakter sheet'i bütçe toplamına girmedi; iki ekip farklı kare fiyatı kullandı | — | Tek toplam tablosu; sheet/aday kare kalemleri ayrı satır | pilot-001 bekci-on-kontrol.txt | TESTED (planlama hatası) |
+| O-09 | Komedi kalitesini konsey/denetçi ölçemiyor | — | Hakem Bora ve gerçek izleyici | K-016, K-026 | TESTED |
+| O-10 | video_qc "uyarı yok" ≠ temiz (siyah kare, sessiz ses kaçtı) | araç | blackdetect + sessizlik uyarısı eklendi | G-0063 | TESTED |

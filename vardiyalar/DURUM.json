@@ -10,7 +10,7 @@
   },
   "simdi": null,
   "sayac": {
-    "son_gorev_no": 65,
+    "son_gorev_no": 66,
     "son_deney_no": 0
   },
   "gorevler": [
@@ -1786,6 +1786,38 @@
       "sonraki_guvenli_adim": "Bora ayrıca başlat der + deny listesinden Higgsfield'ı kendisi kaldırır",
       "surum": 1,
       "engel": "Üretim/estimate araçları deny listesinde (K-033); Bora 'başlat + yasağı kaldır' demedi (K-039). Hazırlık tamam: brief-v2, akran eleştirisi, Bekçi ön kontrol (İNSAN ONAYI GEREKLİ). Harcanan 0 kredi."
+    },
+    {
+      "id": "G-0066",
+      "baslik": "Akademiyi kurumsal hafızaya dönüştür (K-041)",
+      "kaynak": "K-041",
+      "olusturma": "2026-11-29T19:00:00Z",
+      "oncelik": "P1",
+      "departman": "chief-of-staff",
+      "sorumlu_ajan": "chief-of-staff",
+      "onay_seviyesi": "A0",
+      "onay": "A0",
+      "onay_kaynagi": "K-041",
+      "bagimliliklar": [],
+      "beklenen_cikti": "hf-academy v2 (otomatik çağrılabilir), INDEX görev→oku tablosu, FAILURES kendi gözlemlerimiz, HF-00X bizim deneyimimiz, tüm ajanlarda hf-academy, CLAUDE.md bölümü",
+      "basari_kriteri": "Sonraki gerçek görevlerde raporda Hafıza satırı ve uygulanan ders görülür (Bora gözlemi); yeni dosya yok; 0 kredi",
+      "azami_maliyet": "0 kredi",
+      "gercek_maliyet": "0 kredi",
+      "deneme": 1,
+      "durum": "review",
+      "en_erken": null,
+      "ilgili_dosyalar": [
+        ".claude/skills/hf-academy/SKILL.md",
+        "egitim/higgsfield-akademi-v1/knowledge/INDEX.md",
+        "egitim/higgsfield-akademi-v1/knowledge/FAILURES.md",
+        "CLAUDE.md",
+        ".claude/agents/"
+      ],
+      "ilgili_pr": null,
+      "bekci_karari": null,
+      "son_calisma": "2026-11-29T19:00:00Z",
+      "sonraki_guvenli_adim": "Bekçi review; sonra gerçek görevlerde Hafıza satırı izlenir",
+      "surum": 1
     }
   ],
   "bekleyen_kararlar": [
