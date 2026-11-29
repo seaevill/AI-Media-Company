@@ -1,0 +1,46 @@
+G-0067 · "NEED A SPOT?" EP.1 — TESLİM NOTU (2026-11-29)
+Hafıza: HF-001-T01/T02 (yapı önce, zaman kodlu plan → Blender), HF-002 (oyunculuk = amaç + iç çatışma; ses/performans ayrı), HF-006-T09 (ekran/UI içeriğini modele bırakma → deterministik overlay), HF-007 (export QA), OPERATING-STANDARD transfer örneği C + FAILURES O-01/O-02/O-04/O-09, hafiza K-016/K-026/G-0026 (fiziksel şaka ve AI video hatalarımız).
+
+1) DOSYALAR
+- Video: produksiyon/gymbro-001/cikti/need-a-spot-ep1.mp4 (repoya girmez; 31,5 sn, 1080x1920, 30 fps, H.264 + AAC) — ÖLÇTÜM ffprobe.
+- Karakter referansı: karakter/slab_sheet.png (4 açı, 5 yüz ifadesi, hex palet), karakter/npc_sheet.png (BUD, SCROLL, YOU), karakter/slab.blend. Asıl yeniden kullanılabilir kaynak KOD: blender/lowpoly.py (slab(), npc(), SLAB/BUD/SCROLL/YOU/CROWD paletleri) — png/blend her an `python3 blender/sheet.py karakter` ile yeniden üretilir.
+- Üretim "promptları": bu bölüm AI video değil; sahneler betikle kuruldu. Sahne tanımları blender/shots.py (S01–S13: kamera, poz, hareket, ışık), UI + replik + ses tasarımı post/post.py (LINES, ui_*, audio()). Senaryo ve karakter bible: konsept.txt. Komut: `python3 blender/shots.py <kare_klasörü>` → `python3 post/post.py <kare_klasörü> <çıktı>`.
+- Pazar notu: pazar-notu.txt (+ istihbarat/olcumler/2026-11-29-gymbro-g0067.json).
+
+2) GERÇEKLEŞEN MALİYET
+- Higgsfield 0 kredi, ElevenLabs 0, Kling 0 (araçlar yasak listesinde, çağrılmadı). Para 0.
+- Kurulan ücretsiz yazılım: Blender Python modülü (bpy 5.3, PyPI), yazılımsal OpenGL kütüphaneleri (apt). Render süresi: 3D ~3 dk + kurgu/ses ~1 dk (ÖLÇTÜM, bu konteyner CPU'su).
+- Claude kullanımı (alt ajanlar dahil) ölçülmedi; görev sayısı: kreatif 1, pazar 1, kör okuma 2, VIU 1, Bekçi 1.
+
+3) HAFIZA HANGİ KARARLARI DEĞİŞTİRDİ
+- AI video yerine Blender: bizim 7 AI video denemesinin hataları (iç içe geçme, yön, morf, karanlık kilit an — O-01/O-02/O-04) ve PS2 estetiğinin doğal olarak low-poly 3D olması. Sonuç: karakter her karede birebir aynı, 0 kredi.
+- Komedi fiziksel temasa değil UI/kurgu/diyaloğa dayandırıldı (K-016, K-026, G-0026: fiziksel şakalarımız iki kez başarısız). Hiçbir karede temas yok.
+- Yazı modele bırakılmadı (HF-006-T09, F17): tüm metin deterministik overlay.
+- Konsey puanı yerine 2 bağımsız kör okuma (O-09, K-031): ikisi de aynı zayıf sahneyi (5 kg tekrar, eski S07) gösterdi → çıkarıldı; kurulum 10 sn → 6 sn; toplam 34,5 → 31,5 sn. Final ikisinde de "kısmen" tahmin edildi; YES/YES, SIR seçim kutusu ve "Then I stay until you put it down" tahmin edilmedi (ÖLÇTÜM: 2 okuma, n küçük).
+- 12 kare/sn kontrol ve video_qc (kural 4, O-10) — bağımsız VIU raporu ayrı.
+
+4) YAYIN PAKETİ (İngilizce taslak — YAYIN YOK, Bora onayı gerekir)
+Başlık seçenekleri (TAHMİN; test edilmedi):
+ a) He loaded his 2004 save file into a 2026 gym 💾🏋️
+ b) POV: a 2004 gym bro asks if you need a spot
+ c) Need a spot? (EP.1)
+Açıklama: Slab Corrigan just loaded his 2004 save file into a 2026 gym. The code is simple: no one lifts alone. Not even you. EP.1 — Need a Spot? · 3D animation (Blender) · original characters.
+Hashtag: #gymhumor #gymbro #lowpoly #ps2aesthetic #2000s #nostalgia #gymtok #fitnesshumor #animation #shorts
+Sabit yorum önerisi: Tag the friend who needs a spot.
+Not: pazar notuna göre bu kategoride hashtag'ler geniş kategori sinyali; etki ölçülmedi.
+
+5) BİLİNEN SINIRLAR (önce hatalar)
+- Sesi dinleyemem: ses tamamen kodla sentezlendi (bip, ding, bas döngüsü); seviye ölçüldü (ortalama −21,5 dB, tepe −1,1 dB, sessiz bölüm yok — ÖLÇTÜM), kalitesi Bora'nın kulağında.
+- Seslendirme YOK: diyalog PS2 RPG kutusu + "blip" ile. Gerçek İngilizce seslendirme ElevenLabs gerektirir (yasak listesinde).
+- Animasyon basit: adım adım (15 fps) PS2 hissi bilinçli, ama yüz ifadeleri kutusal, eller yok; "çok ucuz" görünme riski var — hakem Bora.
+- "Spot" kelimesi spor salonu argosu; spor bilmeyen uluslararası izleyici kaçırabilir (kör okuyucu 1 notu).
+- Komik olup olmadığı bilinmiyor: yalnız yapısal ön eleme + 2 kör okuma; Bora ve gerçek izleyici karar verir (kural 3).
+- Kural 5 sapması: referans görünümü Bora seçmeden üretildi — Bora bu görevde "insan müdahalesini minimumda tut" dedi; karakter sayfası şimdi onayına sunuluyor.
+
+6) TEK BÜTÇE TEKLİFİ (isteğe bağlı EP.1 v2 / seri için — onay olmadan harcanmaz)
+- Seslendirme (ElevenLabs): 9 replik, 4 ses (Slab, Bud, Scroll + anlatıcı yok). Fiyat: Bora'nın ElevenLabs planı ve kalan karakter kotası bilinmiyor → BELİRSİZ, önce plan bilgisi gerekir (K-035 yasağı Bora kaldırır).
+- Higgsfield: bu estetik için önerilmez (low-poly'yi AI video bozar; O-01/O-02). Yalnız isteğe bağlı kapak görseli: nano_banana_2 1k ×2 ≈ 3 kredi (27 Kasım faturası, TAHMİN; estimate ile doğrulanmadan yok).
+- Öneri: önce Bora izlesin; seslendirme gerçekten fark yaratır mı kararı ondan sonra.
+
+7) BAĞIMSIZ KALİTE KONTROL
+- VIU (12 kare/sn) ve Bekçi raporları: qa-viu.txt, qa-bekci.txt (ayrı dosyalar).

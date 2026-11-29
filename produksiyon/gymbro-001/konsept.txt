@@ -1,0 +1,240 @@
+Hafıza: HF-005 + OPERATING-STANDARD "C. Old School Gym Bro" (beklenti zıtlığı, tek komik engel, sabit sheet) + G-0012/G-0026/O-01/O-02 (fiziksel şakalar bizde 2 kez başarısız) -> şaka temasa/fiziğe değil UI, kurgu, kamera ve diyaloğa dayandırıldı, iki karakter hiçbir karede temas etmiyor; K-031 "konsey puanı komedi kanıtı değil" -> final yapısal ölçütle seçildi, "komik" iddiası yok; HF-002 (diyalog önce, ses sonra, her replik tam düşünce) -> replikler tam cümle, ses olmadan da ekran kutusuyla okunuyor; defter.md D bölümü (low-poly hata riskini azaltır, TAHMİN) -> Blender'a kesin geçiş.
+
+G-0067 · "When a 2004 Gym Bro Enters a Gym in 2026"
+Format: 9:16, hedef 34,5 sn, dil İngilizce (ekran diyalog kutusu + blip; ileride ücretli ses aynı replikler), PS2 dönemi low-poly estetiği (PlayStation adı/logosu/başlangıç sesi YOK; estetik serbest).
+Durum etiketleri: GÖRDÜM / ÖLÇTÜM / OKUDUM-ÖZET / TAHMİN. Bu dosya yalnız yazılı taslaktır; hiçbir kare üretilmedi, hiçbir şey izlenmedi, ses dinlenmedi.
+
+======================================================================
+0. PAZAR NEDENİ (VIZYON: talep, gösterim değil)
+======================================================================
+- OKUDUM-ÖZET (takimlar/kreatif/defter.md satır 287, 2026-11-27 ölçümü; bu görevde yeniden ölçmedim): low-poly, Blender ile insan yapımı komik kısa filmler pazarda var; örnek hesap 19K abone YouTube'da Shorts medyanı 22K, tepe 739K; TikTok'ta 112K takipçi (ÖLÇTÜM kaydı oradan). Yani "low-poly + komedi" talebi tek hesapta görülmüş; tek hesap kalıcı talep kanıtı değil (Anayasa 7). O hesabın karakterleri/fikirleri kopyalanmıyor; yalnız "stil pazarda var" bilgisi kullanıldı.
+- OKUDUM-ÖZET (OPERATING-STANDARD C): "ciddi eski usul sporcu x yeni teknoloji" bizim kendi transfer örneğimiz; Bora brief'i ile örtüşüyor.
+- Spor salonu + telefon/selfie/ekran süresi: dilden bağımsız, her ülkede tanınan durum (TAHMİN; ölçülmedi).
+- Bora'nın sporu seçim ölçütü değil (VIZYON); gerekçe yukarıdaki üç madde: stil talebi görülmüş, tekrar kullanılabilir karakter, 0 kredi.
+- Mahkeme gündemi: fikirleri ben puanlamadım (bağımsızlık); seçimi Chief mahkemeye verebilir.
+
+======================================================================
+1. ÜÇ KONSEPT
+======================================================================
+Ortak karakter (üçünde de aynı): SLAB CORRIGAN. Konseptler "oyun"u ve komedi motorunu değiştirir; karakter aynı kalır (seri = tek karakter, çok oyun).
+
+----------------------------------------------------------------------
+KONSEPT A — "THE CODE" (Need a Spot?)
+----------------------------------------------------------------------
+Oyun (tek cümle): Slab, "kimse tek başına kaldırmaz" kuralını 2026'da harfi harfine uygular ve "spot" etmenin hedefi her adımda ağırlıktan uzaklaşır.
+Karakter: Slab Corrigan, sert ama kibar, ciddi, sözünü esirgemeyen değil ama asla alaycı değil; amacı: kimse bir seti yalnız bitirmesin; çatışması: kuralı korunacak bir dünya yok, herkes kulaklıklı.
+İhlal / zararsızlık: ihlal = yabancıyı izinsiz "spot"lamak; zararsız çünkü kimse zarar görmüyor, niyeti iyi, temas yok, hedef kurgusal NPC'ler.
+Hook (0-2 sn): oyun yükleme/özellik ekranı: STRENGTH 99, DISCIPLINE 99, SMARTPHONE 0 (kırmızı yanıp söner) + "LOADING 2026..." çubuğu; arkada dönen low-poly Slab.
+Tırmanma (3 adım): (1) yerde unutulmuş plakayı rafa koyar (+10 HONOR); (2) kulaklıklı adamın 5 kg'lık kıvırmasını spot eder (+50); (3) hiç ağırlığı olmayan, sadece telefona bakan adamı spot eder ve ekran süresini "dayanıklılık" diye takdir eder (+200).
+Final twist: spot hedefi dördüncü adımda izleyicinin kendisi olur: kamera telefon ekranına girer, kaydırınca "senin odan" (NPC: YOU); Slab kanepenin arkasında "Need a spot?" diye sorar, seçenekler [YES] [YES, SIR]; "Then I stay until you put it down." Video başa sarar (döngü) = izleyici bırakamıyor.
+Seri başlıkları (5): 1 Need a Spot? · 2 Cold Plunge Is Just Water (soğuk banyo "zorluk ayarı") · 3 Leg Day Is Not a Suggestion (herkes atlar, kamera "LEG DAY" patron girişi) · 4 The Smart Machine (akıllı makine "form skoru" ile diyalog) · 5 Player 2 (1974'ten daha ciddi bir usta Slab'ın plakasını düzeltir).
+
+----------------------------------------------------------------------
+KONSEPT B — "NPC LOOP"
+----------------------------------------------------------------------
+Oyun: Slab, her konuşmaya tek bir cümleyi tekrarlayan NPC'lerle dolu bir salonda nazik, uzun cümlelerle bilgi almaya çalışır.
+Karakter: aynı Slab; burada amacı bir bench'e sıra almak; çatışma: kuralı "sıra sorarak" uygulamak, ama kimse cevap vermiyor.
+İhlal / zararsızlık: ihlal = herkes robot gibi tek replik; zararsız, karakterler kurgusal.
+Hook: diyalog kutusu: Slab "May I work in, sir?" NPC kutusu: "Did you hit your protein today?" (aynı satır ikinci kez, aynı blip).
+Tırmanma: (1) NPC1 aynı satırı 2. kez söyler; (2) NPC2 aynı satırın başka kelimesiyle aynı cümleyi; (3) salon dolusu NPC aynı cümleyi aynı anda söyler (ses katmanı).
+Final twist: yeni gelen üye Slab'a bir şey sorar; Slab'ın kutusu da sürekli "Re-rack your weights." döner: Slab da NPC'dir.
+Seri başlıkları: 1 Did You Hit Your Protein? · 2 Smoothie Bar Class Select · 3 Mirror Selfie Boss · 4 Locker Room Save Point · 5 Player 2.
+Not (kendi eleştirim): "sen de NPC'sin" 3. adımda tahmin edilebilir; NPC şakası yaygın. Yedek.
+
+----------------------------------------------------------------------
+KONSEPT C — "INVISIBLE WALL"
+----------------------------------------------------------------------
+Oyun: Slab hiç geri dönmeyen biri olarak 2026 salonunda ilerlemeye çalışır ve PS2 dönemi oyun kusurlarına (görünmez duvar, yansıması olmayan ayna, sadece doku olan kapı) çarpar.
+Karakter: aynı Slab; amacı kapıdan çıkıp salona girmek; çatışma: "Geri adım yok" kuralı.
+İhlal / zararsızlık: ihlal = gerçek dünya oyun kusuru gibi davranıyor; zararsız, soyut.
+Hook: Slab görünmez duvara yürümeye devam eden yürüyüş döngüsü (yerinde koşma) ve HUD "PRESS ← TO TURN AROUND".
+Tırmanma: (1) görünmez duvar; (2) aynada yansıması yok (herkes selfie çekerken); (3) kapı bir doku, içinden geçmeye çalışırken salon arka planda akıyor.
+Final twist: kapı yan tarafta ve açık; başka biri kolayca girer; Slab "geri adım yok" der ve duvara yürümeye devam eder.
+Seri başlıkları: 1 No Reverse · 2 The Mirror · 3 Texture Door · 4 Loading Hallway · 5 Clipping.
+Not (kendi eleştirim): fazla oyun-içi mizah, oyun bilmeyen izleyiciye kapalı (uluslararası geniş kitle için dar); yürüyüş döngüsü kurulumu uzun.
+
+----------------------------------------------------------------------
+SEÇİM: KONSEPT A (gerekçe, yapısal; komedi kanıtı DEĞİL)
+----------------------------------------------------------------------
+1. Tırmanma mantığı kendi içinde ölçülebilir: spot hedefi ağırlık > 5 kg > 0 kg > izleyici. Her adım öncekinden farklı ve büyük (skill 5/3 ölçütü).
+2. Final önceden planlı ama tahmin edilmesi zor: 4. duvar kırılması ve döngü; B ve C'de final 3. adımda tahmin edilir (TAHMİN).
+3. Komedi UI/kurgu/diyalogda: temas yok, iki karakter yolu kesişmiyor; O-01/O-02 türü hata yapısal olarak yok.
+4. Evrensel: "Need a spot?" ve telefon ekran süresi dilden bağımsız; oyun bilgisi isteyen tek şey "yes/yes sir" seçim kutusu, bu da bilinmeden okunur.
+5. Seri: tek cümleyle yeni bölüm başlığı üretiliyor (kural "Need a spot?" her bölümde yeni bir hedef).
+6. Yorum/paylaşım tetiği: izleyici seçim kutusunda "YES" yazar (tahmin; ölçülmedi).
+
+======================================================================
+2. KARAKTER BIBLE — SLAB CORRIGAN (Wade "Slab" Corrigan)
+======================================================================
+Kimlik: yaşsız "2004 kayıt dosyası"; 2004'ten çıkıp 2026'ya yüklenmiş (kaydı kurgusal). Gerçek kişi, marka, başka creator karakteri yok.
+Kişilik (stereotip değil): sakin, resmi, kibar ("sir", "brother"), asla alaycı değil, kuralı yaşam ahlakı sayar, her şeyi harfi harfine alır. İstediği: kimse bir seti yalnız bitirmesin. Eksikliği: bağlamı anlamaz; telefon onun için küçük bir plakadır. Güçlü yanı: samimiyetinden asla vazgeçmez; gülünç olan o değil, dünyanın cevabı. Yüzü neredeyse hiç değişmez (kural: gülümseme yalnız seri altını olarak çok nadir).
+Anahtar davranış: önce ölçer sonra konuşur (kamera 1 sn onu bekletir), cümleleri kısa ve tam.
+
+Görünüş (low-poly kutusal, tahmini 700-900 üçgen, 128x128 doku, nearest-neighbor):
+- Oran: V şeklinde kutu gövde (geniş omuz), küçük kutu kafa (~1/6 boy), kalın boyun, uzatılmış kutu kollar, kısa bacaklar.
+- Deri #C98A5E.
+- Bandana: kraliyet mavisi #1F3FA8, beyaz noktalı desen #F2F2EC (alın bandı, düğüm arkada).
+- Saç: kısa kutusal dikenler #2A1B12, uçları açık renk (2004 "frosted tips") #E6D7A3, bandananın üstünden 6 diken.
+- Soul patch (alt dudak altı): #2A1B12 küçük kutu.
+- Atlet: solmuş sarı #E8C547, yan kesikler, iki siyah dikey şerit #111111 (yazı/logo yok).
+- Şort: diz boyu siyah file şort #1B1B1F, yanda beyaz şerit #F2F2EC.
+- Ankle socks: beyaz #F5F5F5, üst kenarda iki mavi şerit #1F3FA8.
+- Ayakkabı: kalın taban antrenman ayakkabısı gri-beyaz #D9D9D9, lacivert düz çizgi #14213D (swoosh/üç çizgi benzeri marka işareti yok).
+- Kemer: kalın deri #6B3F1F, pirinç toka #C9A227.
+- Bilek sargısı: kırmızı #C1121F; parmaksız eldiven: #111111.
+Yüz dokuları (doku değişimi, morf yok): N neutral (iki nokta göz, ağır kaş, düz ağız) · S stern (kaşlar iner) · A awe (gözler büyür, ağız küçük "o") · ! shock · SMILE (çok nadir, 0,5 sn) · TEAR (nadir).
+Dosyalar (üretimde): slab.blend (rig'siz, parent hiyerarşisi: gövde-kafa-kol-bacak kutuları), slab-sheet (4 açı: ön, 3/4, yan, arka; renk paleti + yüz dokuları).
+
+İmza hareketler (hepsi tek eksenli keyframe, ≤4 anahtar):
+1. Spotter Stance: ayaklar açık, ön kollar öne uzatılmış avuç yukarı, havada asılı (temas yok).
+2. The Nod: tek yavaş baş eğme (saygı).
+3. Heavy Strut: iki karelik ağır yürüyüş, omuz sallanır.
+4. Chest Breath: nefes alırken gövde kutusu %3 ölçek.
+5. Bandana Salute: iki parmak alna.
+Catchphrase: "Need a spot?" (seri imzası) · "I have you." · "The iron remembers." · "Re-rack it, brother." · "Form is respect."
+Ses (ileride): derin, sakin, yavaş, kibar bariton; belirli kişi veya aktör referansı yok. Şimdilik: blip ses tonu düşük kare dalga, kutu önceki metinle aynı anda.
+Yardımcı NPC'ler (palet değişimli aynı mesh): BUD (kulaklıklı, neon yeşil şort #2BD96B, kırpık kapüşonlu yelek #2B2D42); SCROLL (gri kapüşon #6B7280, telefon parlaması #BFE3FF); YOU (izleyici avatarı, eğik duruş, nötr gri tişört #8D99AE, telefon).
+
+======================================================================
+3. SANAT YÖNETİMİ (AI hissini azaltma — bilinçli, deterministik)
+======================================================================
+- Render: Blender 4:3 değil 9:16; iç çözünürlük 360x640, nearest-neighbor ile 1080x1920 (x3); anti-aliasing kapalı; doku filtresi Closest.
+- Işık: vertex renkleri + düz gölge; bir tane sabit güneş + ortam; yumuşak gölge yok. Uzakta sis #1A1A24 (çizim mesafesi hissi).
+- Animasyon: 15 fps adım (hareket 2 karede bir), kamera kesmeleri sert; geçiş yok, yalnız "loading", "swipe", "flash".
+- PS2 dönemi detayları: doku titremesi için vertex jitter (hafif); affine doku kayması TAHMİN: Blender'da tam taklit zor, yapılmazsa söylenir.
+- UI: piksel fontu (özgün çizim), diyalog kutusu mavi-lacivert gradyan #1B2A6B->#0E1640 beyaz kenarlık; ad etiketi sarı #FFD23F; "▼" ilerle oku yanıp söner; HUD köşede HONOR çubuğu (altın #F2B134), PHONES sayacı, REST TIMER; "NEW RECORD" kırmızı-sarı yanıp söner.
+- Yazılar deterministik overlay (Blender metin veya ffmpeg/PIL); modele yazı bırakılmaz.
+- Ek doku: hafif CRT tarama çizgisi (%8) yalnız UI ekranlarında; gerçek film greni yok.
+- Ses: tümü özgün sentezlenmiş (kare dalga blip, ding, "!" sting); PS2 açılış melodisi veya herhangi bir oyunun ses/müzik örneği yok.
+
+======================================================================
+4. TAM SENARYO — "NEED A SPOT?" (34,5 sn, 9:16)
+======================================================================
+Konvansiyon: UI = ekranda yazı; DK = diyalog kutusu (ad etiketi, blip); BLIP: Slab düşük "bup", BUD orta "bip", SCROLL yüksek "bap". Alt %28 = diyalog kutusu bölgesi; üst %12 = HUD (Reels arayüzü güvenli alanı için kenarlardan 6% boşluk).
+Kameralar: hepsi sabit ya da tek eksenli (dolly-in, pan); aynı karede iki karakter sınırlı, hiçbir karede temas yok.
+
+S01 · 0.0-2.0 · HOOK (kurulum 0)
+Kamera: sabit, ön; arka planda Slab turntable (2 sn'de 360°, spotter stance'ta).
+UI: üst: "SAVE FILE: 2004". Orta: "SLAB CORRIGAN LV 99". Sağda bar listesi: STRENGTH 99 · DISCIPLINE 99 · HAIR GEL 87 · SMARTPHONE 0 (kırmızı yanıp söner). Alt: "LOADING 2026..." çubuğu 0->100% 1,4 sn'de; 100%'de sert kesme.
+SFX: düşük sentezli dalga yükselir, çubuk tıkları, "kachunk" kesmesi.
+Amaç: ilk 2 sn'de premise: eski dosya + telefon 0 + yükleme.
+
+S02 · 2.0-5.0
+Kamera: zemin seviyesi alttan geniş açı (kahraman açısı), yavaş dolly-in; Slab salon kapısında siluet.
+UI: banner kayar: "AREA: GRIND HAUS 24/7" (kurgusal salon).
+DK (SLAB): "I have returned to the iron."
+SFX: kapı havalandırma uğultusu, uzak bas; replikte bas kısılır.
+
+S03 · 5.0-7.5
+Kamera: geniş, yavaş yatay pan: salonda 14 kutusal kişi telefona bakıyor, üç halter.
+UI: "PHONES: 14 · BARBELLS: 3" ve altta kural kartı: "THE CODE: 1. RE-RACK THE IRON  2. NEVER LIFT ALONE"; HONOR çubuğu 0.
+SFX: kulak çınlaması gibi 2026 bas döngüsü (özgün), kural kartında "tink".
+
+S04 · 7.5-10.0 · ADIM 1 (kurulum biter: 10 sn / 34,5 = %29)
+Kamera A (7.5-8.5): zemin hizası yakın plan, yerde tek plaka; Slab'ın ayakkabısı kareye girer ve durur. UI: "SIDE QUEST: RE-RACK THE IRON".
+Kamera B (8.5-10.0): AYNI sabit çekim, plaka artık rafta (cut on action: plakanın yer değiştirmesi gösterilmez; kesme sırasında hareket varmış gibi), Slab'ın sırtı uzaklaşır.
+UI: "+10 HONOR" (altın) HONOR çubuğu 10.
+DK (SLAB): "The iron goes home."
+SFX: "ding", metal "klink" (kesme anında).
+
+S05 · 10.0-13.0 · ADIM 2
+Kamera: arka-yan 3/4 geniş (Slab ve BUD aynı karede ama arası ≥0,3 m).
+Aksiyon: BUD aynada 5 kg'lık tek dambılla kıvırma (tek eylem); Slab arkasına girer, spotter stance (ellerde temas yok).
+UI: BUD nameplate "NPC: BUD · LOAD: 5 KG".
+DK (SLAB): "Need a spot?"  DK (BUD): "♪ ♪ ♪" (kulaklığı var, notalar)
+SFX: Slab blip; BUD blip müzik notaları gibi.
+
+S06 · 13.0-16.0
+Kamera: BUD'un arkasından omuz hizası, sabit; sayaç ekranın üstünde "REP 1...9" hızla sayar.
+DK (SLAB): "Breathe, brother. I have you."
+UI: "+50 HONOR" (altın), çubuk 60.
+SFX: tık tık sayaç, ding.
+
+S07 · 16.0-19.0
+Kamera: BUD yakın plan, sabit; BUD döner, yüzünde "!" (doku "!").
+DK (BUD): "Bro, it's five kilos."  DK (SLAB): "Every kilo counts."
+UI: HONOR çubuğu değişmez (yalnız bir "lighter" sayaç yok).
+SFX: "!" sting, ardından sessizlik (bas düşer).
+
+S08 · 19.0-22.0 · ADIM 3
+Kamera: SCROLL'un önünden orta plan, sabit; Slab omuzları arkadan.
+Aksiyon: SCROLL bankta oturuyor, telefonuna bakıyor, ağırlık yok.
+UI: "NPC: SCROLL · WEIGHT: 0 KG · REST TIMER 11:42".
+DK (SLAB): "Need a spot?"  DK (SCROLL): "I'm literally just sitting here, man."
+SFX: bas geri gelir, blip'ler.
+
+S09 · 22.0-25.0
+Kamera: telefon ekranı insert (büyük, aydınlık), ardından Slab yüzü (doku A = awe).
+UI (telefon): "SCREEN TIME TODAY: 4H 12M". UI: "+200 HONOR", çubuk 100 dolu, yanıp söner.
+DK (SLAB): "Four hours. That is real endurance."
+SFX: kısa fanfar, ding x3.
+
+S10 · 25.0-27.5 · GEÇİŞ
+Kamera: telefon ekranına dolly-in; ekranda dikey bir "feed"; parmak kaydırması (swipe up) ile bir sonraki "video" = low-poly oturma odası, kanepenin arkasından görünüm, TV kapalı; "NPC: YOU · REST TIMER 3:12:40" etiketi.
+UI: üst: telefon feed çerçevesi küçülür ve odayı doldurur.
+SFX: swipe "fiyuv", ardından odada derin sessizlik.
+
+S11 · 27.5-30.5
+Kamera: kanepenin arkasından ve hafif yukarıdan, YOU'nun eğik omuzları ve telefon ışığı kadrajın altında; Slab beliriverir (kesme: önceki karede yoktu; "ding" ile var) arkada spotter stance.
+DK (SLAB): "You there. Need a spot?"
+UI: seçim kutusu: ▸ YES   ▸ YES, SIR (imleç yanıp söner; ikisi de seçilebilir).
+SFX: imleç "tik", düşük bas.
+
+S12 · 30.5-33.0
+Kamera: aynı, hafif dolly-in.
+UI: imleç "YES" üzerine kilitlenir "ding"; seçim kutusu kapanır; "SPOTTING: 00:00:01" sayaç başlar; "OBJECTIVE: PUT THE PHONE DOWN" kırmızı.
+DK (SLAB): "Then I stay until you put it down."
+SFX: ding, sayaç tikleri.
+
+S13 · 33.0-34.5 · FİNAL KARE + DÖNGÜ
+Kamera: Slab yakın plan, sabit; gözü kameraya bakıyor.
+Yüz: doku SMILE (0,5 sn), geri N.
+UI: son kart "EP.1 · NEED A SPOT?" (0,5 sn), sonra SERT KESME aynı kare 1'e: "LOADING 2026..." (döngü).
+SFX: tek "ding", sessizlik, ardından S01'in kachunk'ı.
+
+Süre toplamı: 2,0+3,0+2,5+2,5+3,0+3,0+3,0+3,0+3,0+2,5+3,0+2,5+1,5 = 34,5 sn (aralık 30-36 içinde).
+Kurulum payı: S01-S04 = 10 sn = %29 (kriter <= %33).
+Platform notu: Reels/Shorts/TikTok için üst %10 ve alt %20 arayüz alanında kritik yazı bırakılmadı; UI üst HUD (%12) bölgesi sınırda, Bora izlerken test edilmeli (TAHMİN).
+
+Kural kontrolü: gerçek marka adı yok (GRIND HAUS 24/7 kurgusal; swoosh/üç çizgi yok; PlayStation yok); gerçek kişi yok; çocuk hedefi yok (yetişkin salon mizahı); haber gibi sunum yok; AI üretimi yok (Blender), bu yüzden AI etiketi gerekmez ama "3D animasyon" olarak yayın metninde belirtilebilir (Anayasa 14 kararı Bora/Chief).
+Fiziksel temas: 0. Spot pozları havada asılı kollar (Blender'da çakışma yok, mesafe ≥0,3 m kontrol listesi).
+
+======================================================================
+5. FİNAL İÇİN 6 ALTERNATİF VE SEÇİM (komedi-yazimi adım 4)
+======================================================================
+Aynı kurulum (Slab spot hedefini ağırlıktan telefon ekran süresine taşıdı, HONOR 100).
+F1. UNLOCKED: CARDIO. HONOR 100 ödül olarak "cardio" açar; Slab "No." der. Tahmin edilebilirlik: orta; ödülün ceza olması iyi ama sabit mizah yapısı, kurguya bağlı değil.
+F2. 1974'ten bir usta (daha ciddi) girer ve Slab'ın unuttuğu plakayı gösterir: HONOR -100. Kurulumu kayıt gerektirir (kurallı yargılanan Slab'ın ilk adımına bağlı); iyi bir "Player 2" bölümü; seri 5. bölüm için sakladım.
+F3. Ön büro Slab'a personel kıyafeti verir, "You're hired." Tahmin edilebilir (kural koruyucu = çalışan).
+F4. BUD'un canlı yayını (telefon) Slab'ı arka planda yakalar; "NEW RECORD: VIEWERS 4.2M"; Slab habersiz "Good set." der. Tahmin edilebilirlik: orta-yüksek ("ironik viral"); ayrıca bize ait olmayan bir meta şaka.
+F5. 4. duvar: spot hedefi izleyicinin kendisi; seçim kutusu YES / YES, SIR; "I stay until you put it down"; döngü. Tahmin edilebilirlik: düşük (TAHMİN; 3. adımda hedef ağırlıktan telefona geçince bile "izleyici" tahmini zor). Kurulumla adil: 3. adımda "ekran süresi = dayanıklılık" önceden planlandı.
+F6. "SAVE GAME? MEMORY CARD FULL." Slab 22 yıllık defteri kaydedemez: "Then I will remember." Tahmin edilebilirlik: düşük ama final kapanışı yumuşak (kahkaha vuruşu değil, sıcaklık).
+SEÇİM: F5.
+Ölçütler (yapısal, komedi kanıtı değil): (a) tahmin edilebilirlik: F5 düşük; (b) kurulum adil (3. adımda ekran süresi önceden gösterildi); (c) temas yok ve UI/kurgu/diyalogla çalışır; (d) döngü ve "tag someone who needs a spot" yorumu tetikler (tahmin); (e) seri sinyali: Slab hâlâ "spotluyor" (EP2 devam edebilir).
+Yedek: F4 (viral ironisi) ve F2 (bölüm 5'te kullanılır).
+
+Kör masa okuması: YAPILMADI (bu oturumda bağımsız alt ajan çağırma aracım yok). Chief 3 bağımsız kör okuyucu (yazar notlarını görmeden) çalıştırabilir: oyun cümlesi aynı mı, final tahmin edildi mi, "kırık yer" nerede. Sonuç "ön eleme geçti/kaldı" diye yazılır, "komik" denmez.
+
+Doğrulama kutuları (komedi-yazimi 9):
+[ ] 3 kör okuyucudan >=2 oyunu aynı yazıyor: YAPILMADI.
+[x] Sapma ilk üçte birde (SMARTPHONE 0 saniye 0-2; kurulum %29): TAHMİN (yapısal).
+[x] Vuruşlar sıralı ve büyüyor (plaka > 5 kg > 0 kg > izleyici): yapısal.
+[x] Açıklanan vuruş yok: "Four hours. That is real endurance." replik açıklama değil, vuruşun kendisi; ancak S11'den sonra ek açıklama yazılmadı.
+[x] İhlal + zararsızlık satırları dolu.
+[x] İlk 2 sn merak kancası (sessiz okuma): UI-yazılı; Bora izleyince doğrulanır.
+[x] Son-ilk bağ: son kart sert kesmeyle "LOADING 2026..." (döngü).
+Ses dinlenmedi; zamanlama Bora'da (vuruş öncesi boşluk S10 swipe sonrası 0,5 sn önerildi).
+Ön eleme sonucu: yapısal ön eleme geçti (kör okuma yapılmadı, bu yüzden TAHMİN).
+
+======================================================================
+6. ÜRETİM NOTLARI (Blender, 0 kredi)
+======================================================================
+- Pipeline: bpy betiği, headless; sahneler ayrı .blend; çıktı PNG dizisi -> ffmpeg ile birleşim; UI Blender'da metin/Grease Pencil ya da ffmpeg drawtext/PIL ile (deterministik).
+- ÖLÇTÜM: bu ortamda `which blender` boş döndü (Blender kurulu görünmüyor). Kurulum/test render'ı bu görevin dışı; Chief karar verir.
+- Shot/take kaydı: egitim/higgsfield-akademi-v1/templates/production-log.csv biçimi (render sürümleri, süre).
+- Bora referans görünüm onayı: kural 5 -> önce slab-sheet (4 açı) Bora'ya, sonra S01 ve S04 test render'ı.
+- Ses: blip + SFX özgün; ücretli ses (b yolu) şimdilik YASAK; aynı replikler hazır.
+- İzleme: Bora izlemeden hiçbir klip "kullanılabilir" değildir (kural 4).
+- Yayın metni (EN, taslak, YAYIN YOK): "He spots you. Need a spot? #gym #gaming #nostalgia #lowpoly #gymhumor" (Bora izni gerekir).
+
+SKILL: komedi-yazimi v1 (adım 1-8; kör okuma atlandı) · uretim-hata-onleme (Blender'a geçiş: AI hata sınıfı yok, çakışma kontrolü var)
