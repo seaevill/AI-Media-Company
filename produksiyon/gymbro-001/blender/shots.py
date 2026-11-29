@@ -19,10 +19,10 @@ R = math.radians
 # shot: (start, duration)
 TIMELINE = {
     'S01': (0.0, 2.0), 'S02': (2.0, 2.5), 'S03': (4.5, 1.5), 'S04A': (6.0, 1.0), 'S04B': (7.0, 1.5),
-    'S05': (8.5, 3.0), 'S06': (11.5, 3.0), 'S08': (14.5, 3.0), 'S09B': (19.0, 1.5),
-    'S10': (20.5, 3.0), 'S11': (23.5, 3.0), 'S12': (26.5, 3.0), 'S13': (29.5, 2.0),
+    'S05': (8.5, 3.0), 'S06': (11.5, 3.0), 'S08': (14.5, 3.5), 'S09B': (19.3, 2.4),
+    'S10': (21.7, 3.0), 'S11': (24.7, 3.0), 'S12': (27.7, 3.0), 'S13': (30.7, 2.5),
 }
-# S09A (17.5-19.0) is a pure UI phone insert, made in post.
+# S09A (18.0-19.3) is a pure UI phone insert, made in post.
 
 
 def nframes(shot):
@@ -285,13 +285,13 @@ def S05():
     _bud_curl(B, n)
     P = L.slab()
     P['root'].rotation_euler = (0, 0, R(180))
-    walk(P, 1, 12, root_from=(-1.8, 0.4, 0), root_to=(-0.2, 1.95, 0))
-    L.key(P['root'], 13, location=(-0.2, 1.95, 0))
+    walk(P, 1, 12, root_from=(-2.2, 0.3, 0), root_to=(-0.7, 1.7, 0))
+    L.key(P['root'], 13, location=(-0.7, 1.7, 0))
     pose_spotter(P)
     for sd in ('sh_L', 'sh_R', 'el_L', 'el_R'):
         P[sd].keyframe_insert('rotation_euler', frame=14)
     L.set_face(P, 'N', 1)
-    cam((3.2, 1.2, 1.5), (0.3, 2.3, 1.15), lens=26)
+    cam((2.9, 0.4, 1.45), (0.2, 2.25, 1.2), lens=24)
 
 
 def S06():
@@ -305,11 +305,11 @@ def S06():
     n = nframes('S06')
     _bud_curl(B, n, period=6)
     P = L.slab()
-    P['root'].location = (-1.0, 1.95, 0)
+    P['root'].location = (-1.45, 1.85, 0)
     P['root'].rotation_euler = (0, 0, R(190))
     pose_spotter(P)
     L.set_face(P, 'S', 1)
-    cam((1.7, 0.9, 1.7), (-0.4, 2.5, 1.3), lens=28)
+    cam((1.6, 0.5, 1.7), (-0.55, 2.4, 1.3), lens=24)
 
 
 def S08():
@@ -350,7 +350,11 @@ def _you_on_couch():
     Y['root'].rotation_euler = (0, 0, R(180))
     pose_sit(Y)
     pose_phone(Y, 'you')
-    Y['chest'].rotation_euler = (R(18), 0, 0)
+    Y['chest'].rotation_euler = (R(8), 0, 0)
+    Y['head'].rotation_euler = (R(32), 0, 0)
+    ph = bpy.data.objects['you_phone']
+    ph.rotation_euler = (R(-30), 0, R(90))
+    ph.location = (0.0, -0.09, -0.36)
     L.set_face(Y, 'N', 1)
     return Y
 
@@ -360,8 +364,8 @@ def S10():
     living_room()
     _you_on_couch()
     n = nframes('S10')
-    c = cam((0.25, -2.6, 2.0), (0.1, 0.8, 0.8), lens=26)
-    cam_move(c, 1, n, (0.25, -3.0, 2.1), (0.2, -2.2, 1.85), (0.1, 0.6, 0.8), (0.15, 0.2, 0.75))
+    c = cam((0.5, 1.9, 1.5), (0.2, -0.45, 0.95), lens=30)
+    cam_move(c, 1, n, (0.55, 2.0, 1.55), (0.45, 1.3, 1.4), (0.2, -0.45, 0.95), (0.2, -0.45, 1.0))
 
 
 def _slab_behind(appear_frame):

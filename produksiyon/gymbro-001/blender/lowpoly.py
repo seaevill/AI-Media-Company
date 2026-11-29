@@ -292,10 +292,11 @@ def npc(name, c, build=0.8):
     return P
 
 
-def phone(name, parent, loc=(0, -0.08, -0.36), glow='#BFE3FF'):
+def phone(name, parent, loc=(0, -0.08, -0.36), glow='#D6EEFF'):
     g = empty(name, loc, parent)
-    box(name + '_body', (0.075, 0.012, 0.14), (0, 0, 0), '#1A1A1A', g)
-    box(name + '_screen', (0.065, 0.004, 0.125), (0, -0.007, 0), glow, g)
+    box(name + '_body', (0.09, 0.015, 0.17), (0, 0, 0), '#1A1A1A', g)
+    box(name + '_screen', (0.08, 0.004, 0.155), (0, -0.009, 0), glow, g)
+    box(name + '_screen_b', (0.08, 0.004, 0.155), (0, 0.009, 0), glow, g)
     return g
 
 

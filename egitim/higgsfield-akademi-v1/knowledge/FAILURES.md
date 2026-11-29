@@ -41,3 +41,5 @@ Kaynak sütunu kanıt dosyasına işaret eder. Yeni başarısızlık = bu tabloy
 | O-08 | Karakter sheet'i bütçe toplamına girmedi; iki ekip farklı kare fiyatı kullandı | — | Tek toplam tablosu; sheet/aday kare kalemleri ayrı satır | pilot-001 bekci-on-kontrol.txt, akran-elestirisi.txt | GÖZLEM (plan eleştirisi, üretim yok) |
 | O-09 | Komedi kalitesini konsey/denetçi ölçemiyor | — | Hakem Bora ve gerçek izleyici | K-016 (konsey puanı yüksek, Bora: komik değil) | TESTED (n=1 insan) |
 | O-10 | video_qc "uyarı yok" ≠ temiz (siyah kare, sessiz ses kaçtı) | araç | blackdetect + sessizlik uyarısı eklendi | G-0063 | TESTED |
+| O-11 | 3B'de temas yok (0,19 m) ama kamera perspektifinde el NPC'ye değiyor gibi | Blender (G-0067) | Mesafeyi render öncesi ölç (`produksiyon/gymbro-001/blender/temas_kontrol.py`) ve ≥0,5 m + kamera açısıyla 2B'de boşluk göster; 12 kare/sn kare incelemesi | qa-viu.txt (VIU-2), G-0067 | TESTED (hata gözlendi, düzeltildi: 0,72/0,63 m) |
+| O-12 | Ana espri repliği okunamadan kesildi (6 kelime/1,45 sn) | UI/kurgu (G-0067) | Kelime/sn ≤ ~3; punchline'a +0,8 sn; typewriter 40 kr/sn | qa-viu.txt | TESTED (düzeltildi) |

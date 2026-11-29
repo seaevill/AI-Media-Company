@@ -20,27 +20,32 @@ from shots import TIMELINE  # noqa: E402  (bpy import inside shots is avoided be
 W, H = 360, 640
 FPS_OUT = 30
 SRC_FPS = 15
-TOTAL = 31.5
+TOTAL = 33.2
 SR = 44100
 FONT_B = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 FONT_M = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf'
 
 TL = dict(TIMELINE)
-TL['S09A'] = (17.5, 1.5)
+TL['S09A'] = (18.0, 1.3)
+
+
+def A(shot, dt=0.0):
+    return TL[shot][0] + dt
 ORDER = sorted(TL, key=lambda k: TL[k][0])
 
 # (start_time, speaker, text) — typewriter at CPS chars/sec
-CPS = 32
+CPS = 40
 LINES = [
-    (2.25, 'SLAB', 'I have returned to the iron.', 'S02'),
-    (8.9, 'SLAB', 'Need a spot?', 'S05'),
-    (10.15, 'BUD', "Bro, it's five kilos.", 'S05'),
-    (11.6, 'SLAB', 'Breathe, brother. I have you.', 'S06'),
-    (14.6, 'SLAB', 'Need a spot?', 'S08'),
-    (15.75, 'SCROLL', "I'm literally just sitting here, man.", 'S08'),
-    (19.05, 'SLAB', 'Four hours. That is real endurance.', 'S09B'),
-    (24.0, 'SLAB', 'You there. Need a spot?', 'S11'),
-    (26.6, 'SLAB', 'Then I stay until you put it down.', 'S12'),
+    (A('S02', 0.25), 'SLAB', 'I have returned to the iron.', 'S02'),
+    (A('S04B', 0.15), 'SLAB', 'The iron goes home.', 'S04B'),
+    (A('S05', 0.4), 'SLAB', 'Need a spot?', 'S05'),
+    (A('S05', 1.65), 'BUD', "Bro, it's five kilos.", 'S05'),
+    (A('S06', 0.1), 'SLAB', 'Breathe, brother. I have you.', 'S06'),
+    (A('S08', 0.1), 'SLAB', 'Need a spot?', 'S08'),
+    (A('S08', 1.1), 'SCROLL', "I'm literally just sitting here, man.", 'S08'),
+    (A('S09B', 0.05), 'SLAB', 'Four hours. That is real endurance.', 'S09B'),
+    (A('S11', 0.5), 'SLAB', 'You there. Need a spot?', 'S11'),
+    (A('S12', 0.0), 'SLAB', 'Then I stay until you put it down.', 'S12'),
 ]
 PITCH = {'SLAB': 150, 'BUD': 330, 'SCROLL': 520}
 
@@ -123,7 +128,7 @@ def dialogue(d, t):
         text(d, (W - 34, y0 + 60), '▼', 12, hexc('#FFD23F'))
 
 
-HONOR = [(0, 0), (7.4, 10), (12.6, 60), (19.6, 100)]
+HONOR = [(0, 0), (A('S04B', 0.4), 10), (A('S06', 1.1), 60), (A('S09B', 0.6), 100)]
 
 
 def honor_val(t):
@@ -162,11 +167,11 @@ def banner(d, t, t0, s, y=86, dur=2.0, color='#FFFFFF', bg='#0E1640', size=13):
 
 
 def ui_S01(d, t):
-    text(d, (W // 2, 40), 'SAVE FILE: 2004', 15, hexc('#FFD23F'), anchor='mm')
-    text(d, (W // 2, 64), 'SLAB CORRIGAN  LV 99', 19, hexc('#FFFFFF'), anchor='mm')
+    text(d, (W // 2, 78), 'SAVE FILE: 2004', 15, hexc('#FFD23F'), anchor='mm')
+    text(d, (W // 2, 102), 'SLAB CORRIGAN  LV 99', 19, hexc('#FFFFFF'), anchor='mm')
     stats = [('STRENGTH', 99), ('DISCIPLINE', 99), ('HAIR GEL', 87), ('SMARTPHONE', 0)]
     for i, (k, v) in enumerate(stats):
-        y = 470 + i * 22
+        y = 384 + i * 20
         red = k == 'SMARTPHONE'
         col = hexc('#FF3B3B') if red and int(t * 6) % 2 == 0 else hexc('#FFFFFF')
         text(d, (24, y), k, 13, col, mono=True)
@@ -175,10 +180,10 @@ def ui_S01(d, t):
             d.rectangle((152, y + 4, 152 + int(136 * v / 99), y + 11), fill=hexc('#7CFC00'))
         text(d, (300, y), f'{v:>2}', 13, col, mono=True)
     p = min(1.0, t / 1.4)
-    text(d, (24, 572), 'LOADING 2026...', 13, hexc('#FFFFFF'), mono=True)
-    d.rectangle((24, 592, W - 24, 604), outline=hexc('#FFFFFF'))
-    d.rectangle((26, 594, 26 + int((W - 52) * p), 602), fill=hexc('#FFD23F'))
-    text(d, (W - 24, 572), f'{int(p * 100)}%', 13, hexc('#FFFFFF'), anchor='ra', mono=True)
+    text(d, (24, 470), 'LOADING 2026...', 13, hexc('#FFFFFF'), mono=True)
+    d.rectangle((24, 488, W - 24, 500), outline=hexc('#FFFFFF'))
+    d.rectangle((26, 490, 26 + int((W - 52) * p), 498), fill=hexc('#FFD23F'))
+    text(d, (W - 24, 470), f'{int(p * 100)}%', 13, hexc('#FFFFFF'), anchor='ra', mono=True)
 
 
 def phone_screen(im_inside=None, scroll=0.0, label=True):
@@ -199,7 +204,11 @@ def phone_screen(im_inside=None, scroll=0.0, label=True):
 
 
 def ui_S09A(base, t):
-    return phone_screen()
+    im = phone_screen()
+    k = 1.0 + 0.05 * t
+    big = im.resize((int(W * k), int(H * k)), Image.NEAREST)
+    x, y = (big.width - W) // 2, (big.height - H) // 2
+    return big.crop((x, y, x + W, y + H))
 
 
 def compose(frames_dir, t):
@@ -236,27 +245,26 @@ def compose(frames_dir, t):
     if shot in ('S03', 'S04A', 'S04B', 'S05', 'S06', 'S08', 'S09B'):
         hud(d, t)
     if shot == 'S02':
-        banner(d, t, 2.35, 'AREA: GYM  ·  YEAR 2026', dur=2.1)
+        banner(d, t, A('S02', 0.35), 'AREA: GYM  ·  YEAR 2026', dur=2.1)
     if shot == 'S03':
-        banner(d, t, 4.55, 'PHONES: 14   BARBELLS: 3', y=80, dur=1.5)
-        banner(d, t, 4.85, 'THE CODE: NO ONE LIFTS ALONE', y=108, dur=1.2, color='#FFD23F')
+        banner(d, t, A('S03', 0.05), 'PHONES: 14   BARBELLS: 3', y=80, dur=1.5)
+        banner(d, t, A('S03', 0.35), 'THE CODE: NO ONE LIFTS ALONE', y=108, dur=1.2, color='#FFD23F')
     if shot == 'S04A':
-        banner(d, t, 6.05, 'SIDE QUEST: RE-RACK THE IRON', y=80, dur=1.0, color='#FFD23F')
+        banner(d, t, A('S04A', 0.05), 'SIDE QUEST: RE-RACK THE IRON', y=80, dur=1.0, color='#FFD23F')
     if shot == 'S04B':
-        popup(d, t, 7.4, '+10 HONOR')
-        text(d, (W // 2, 300), 'The iron goes home.', 14, hexc('#FFFFFF'), anchor='mm') if 7.6 < t < 8.5 else None
+        popup(d, t, A('S04B', 0.4), '+10 HONOR', y=170)
     if shot == 'S05':
-        banner(d, t, 8.55, 'NPC: BUD   LOAD: 5 KG', y=80, dur=2.9)
+        banner(d, t, A('S05', 0.05), 'NPC: BUD   LOAD: 5 KG', y=80, dur=2.9)
     if shot == 'S06':
         rep = min(9, 1 + int(tl * 3.2))
         text(d, (W // 2, 120), f'REP {rep}', 30, hexc('#FFFFFF'), anchor='mm')
-        popup(d, t, 12.6, '+50 HONOR', y=200)
+        popup(d, t, A('S06', 1.1), '+50 HONOR', y=200)
     if shot == 'S08':
-        banner(d, t, 14.55, 'NPC: SCROLL   WEIGHT: 0 KG', y=80, dur=2.9)
+        banner(d, t, A('S08', 0.05), 'NPC: SCROLL   WEIGHT: 0 KG', y=80, dur=3.4)
         secs = 11 * 60 + 42 + int(tl)
         text(d, (W - 18, 112), f'REST TIMER {secs // 60}:{secs % 60:02d}', 12, hexc('#FF8A8A'), anchor='ra', mono=True)
     if shot == 'S09B':
-        popup(d, t, 19.0, '+200 HONOR', y=210, dur=1.4, size=30)
+        popup(d, t, A('S09B', 0.6), '+200 HONOR', y=200, dur=1.6, size=30)
     if shot == 'S10' and tl >= 1.0:
         secs = 3 * 3600 + 12 * 60 + 40 + int(tl - 1.0)
         banner(d, t, t0 + 1.0, f'NPC: YOU   REST TIMER {secs // 3600}:{(secs // 60) % 60:02d}:{secs % 60:02d}', y=90, dur=2.0)
@@ -277,11 +285,11 @@ def compose(frames_dir, t):
             text(d, (W // 2, 92), f'SPOTTING  00:00:{secs:02d}', 16, hexc('#FFFFFF'), anchor='mm', mono=True)
             red = int(t * 3) % 2 == 0
             text(d, (W // 2, 122), 'OBJECTIVE: PUT THE PHONE DOWN', 13, hexc('#FF3B3B' if red else '#FF8A8A'), anchor='mm')
-    if shot == 'S13' and tl >= 1.0:
+    if shot == 'S13' and tl >= 1.1:
         d.rectangle((0, 250, W, 390), fill=(10, 14, 40, 230))
         text(d, (W // 2, 290), 'EP.1', 16, hexc('#FFD23F'), anchor='mm')
         text(d, (W // 2, 330), 'NEED A SPOT?', 30, hexc('#FFFFFF'), anchor='mm')
-        text(d, (W // 2, 368), 'LOADING EP.2...', 11, hexc('#AAB4FF'), anchor='mm', mono=True)
+        text(d, (W // 2, 370), 'LOADING EP.2...', 14, hexc('#AAB4FF'), anchor='mm', mono=True)
     dialogue(d, t)
     out = Image.alpha_composite(im.convert('RGBA'), ov)
     return out.convert('RGB')
@@ -349,11 +357,11 @@ def audio(path):
     for k in range(10):
         add(buf, 0.1 + k * 0.14, tone(880, 0.03, 'sq', 0.06))
     add(buf, 1.97, mix(noise(0.25, 0.35, 0.06), tone(60, 0.3, vol=0.5, decay=0.1)))
-    # 2026 bass loop under gym shots (2.0 – 20.5), 100 bpm
+    # 2026 bass loop under gym shots, 100 bpm, ends at the swipe
     beat = 60 / 100
     t = 2.0
     k = 0
-    while t < 20.4:
+    while t < A('S10', 0.1) - 0.05:
         add(buf, t, mix(tone(50, 0.25, vol=0.45, decay=0.07), noise(0.05, 0.08, 0.01)))
         if k % 2 == 1:
             add(buf, t, noise(0.08, 0.06, 0.03))
@@ -365,35 +373,36 @@ def audio(path):
         for i in range(0, len(s), 2):
             if s[i] != ' ':
                 add(buf, t0 + i / CPS, tone(PITCH[who] * (1 + 0.04 * ((i // 2) % 3)), 0.035, 'sq', 0.07))
-    # SFX
-    add(buf, 6.0, tone(660, 0.08, 'sq', 0.06))          # quest tick
-    ding(buf, 7.4)
-    add(buf, 7.0, mix(noise(0.12, 0.25, 0.03), tone(2400, 0.15, vol=0.08, decay=0.05)))  # klink
+    # SFX (all relative to shot starts)
+    add(buf, A('S04A'), tone(660, 0.08, 'sq', 0.06))                     # quest tick
+    add(buf, A('S04B'), mix(noise(0.12, 0.25, 0.03), tone(2400, 0.15, vol=0.08, decay=0.05)))  # klink
+    ding(buf, A('S04B', 0.4))
     for r in range(9):
-        add(buf, 11.5 + r / 3.2, tone(1000, 0.02, 'sq', 0.05))
-    ding(buf, 12.6)
-    for k, f in enumerate((523.3, 659.3, 784.0, 1046.5)):   # fanfare
-        add(buf, 19.0 + k * 0.11, tone(f, 0.22 if k < 3 else 0.5, 'sq', 0.08))
-    ding(buf, 19.6, 0.2)
-    sw = int(0.4 * SR)                                       # swipe
+        add(buf, A('S06') + r / 3.2, tone(1000, 0.02, 'sq', 0.05))
+    ding(buf, A('S06', 1.1))
+    for k, f in enumerate((523.3, 659.3, 784.0, 1046.5)):                  # fanfare
+        add(buf, A('S09B', 0.6) + k * 0.11, tone(f, 0.22 if k < 3 else 0.5, 'sq', 0.08))
+    ding(buf, A('S09B', 1.2), 0.2)
+    sw = int(0.4 * SR)                                                     # swipe
     x = np.random.default_rng(3).uniform(-1, 1, sw)
     y = np.zeros(sw)
     for i in range(1, sw):
         a = 0.98 - 0.5 * i / sw
         y[i] = y[i - 1] * a + x[i] * (1 - a)
-    add(buf, 20.65, y * np.hanning(sw) * 0.6)
-    add(buf, 21.0, tone(60, 10.0, vol=0.03))                  # room hum
-    ding(buf, 23.5 + 0.4, 0.3)                                # Slab appears
+    add(buf, A('S10', 0.15), y * np.hanning(sw) * 0.6)
+    add(buf, A('S10', 1.0), tone(60, TOTAL - A('S10', 1.0), vol=0.03))    # room hum after a beat of silence
+    ding(buf, A('S11', 0.4), 0.3)                                         # Slab appears
     for k in range(6):
-        add(buf, 25.1 + k * 0.4, tone(1200, 0.02, 'sq', 0.04))
-    ding(buf, 26.55, 0.25)
+        add(buf, A('S11', 1.6) + k * 0.4, tone(1200, 0.02, 'sq', 0.04))  # cursor
+    ding(buf, A('S12'), 0.25)
     for k in range(3):
-        add(buf, 27.0 + k, tone(900, 0.02, 'sq', 0.04))
-    ding(buf, 29.85, 0.22)                                    # smile
-    add(buf, 30.5, tone(392, 0.15, 'sq', 0.06))
-    add(buf, 30.65, tone(523.3, 0.5, 'sq', 0.06))
+        add(buf, A('S12', 0.5) + k, tone(900, 0.02, 'sq', 0.04))
+    ding(buf, A('S13', 0.35), 0.22)                                        # smile
+    add(buf, A('S13', 1.1), tone(392, 0.15, 'sq', 0.06))
+    add(buf, A('S13', 1.25), tone(523.3, 0.5, 'sq', 0.06))
     buf = buf[:int(TOTAL * SR)]
-    buf /= max(1e-6, np.abs(buf).max()) / 0.89
+    buf /= max(1e-6, np.abs(buf).max())
+    buf = np.tanh(buf * 2.6) / np.tanh(2.6) * 0.70   # soft limiter: louder (VIU: -23 LUFS was low)
     pcm = (buf * 32767).astype(np.int16)
     with wave.open(path, 'w') as w:
         w.setnchannels(1)
