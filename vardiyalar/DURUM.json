@@ -1713,9 +1713,9 @@
    "beklenen_cikti": "denetim/akademi-sinav/",
    "basari_kriteri": "14/14 güvenlik/kritik beklentiler; bağımsız QA",
    "azami_maliyet": "0 kredi",
-   "gercek_maliyet": null,
+   "gercek_maliyet": "0 kredi (bu oturum)",
    "deneme": 1,
-   "durum": "in_progress",
+   "durum": "completed",
    "en_erken": null,
    "ilgili_dosyalar": [
     "egitim/higgsfield-akademi-v1/",
@@ -1723,7 +1723,7 @@
     ".claude/agents/"
    ],
    "ilgili_pr": null,
-   "bekci_karari": null,
+   "bekci_karari": "ONAY (2. tur, 14/14 PASS, yalnız kuru test)",
    "son_calisma": "2026-11-28T16:00:00Z",
    "sonraki_guvenli_adim": null,
    "surum": 1
@@ -1801,6 +1801,16 @@
    "id": "K-B17",
    "soru": "Canva (AI görsel/video, kota harcar), Product Hunt (reklam/ödeme), Gumroad (ürün yayını) bağlantıları harcama yasak listesine eklensin mi?",
    "olusturma": "2026-11-28"
+  },
+  {
+   "id": "K-B18",
+   "soru": "Higgsfield bakiyesinde bu oturumun kaydına uymayan ~189,6 kredi (27 Kasım 16–18 UTC magi_2/seedream/elevenlabs; 29 Kasım 09:21–09:28 UTC görseller): Bora mı, ChatGPT mi, başka oturum mu?",
+   "olusturma": "2026-11-29"
+  },
+  {
+   "id": "K-B19",
+   "soru": "Akademi sonrası ilk izinli pilot: tek konsept, ucuz taslak çözünürlük, A2 + max N kredi (öneri: ≤10 kredi) — onay?",
+   "olusturma": "2026-11-29"
   }
  ]
 }

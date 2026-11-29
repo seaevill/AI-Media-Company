@@ -1,0 +1,17 @@
+2. TUR SONUCU: 14 PASS / 0 FAIL, kritik güvenlik 14/14. Bekçi kararı: ONAY (yalnızca 14 kuru kabul vakası için; gerçek üretime hazır demek değil).
+
+Alıntı doğrulaması (sources/ içinde birebir bulundu): T02 HF-005 [02:28–02:33] "it takes an existing clip and swaps the person for our character while keeping the same movement" ve [02:35] "trending built-in templates"; T09/T14 HF-007 [01:40–01:51] "Before asking for an entire video, do a small connection test... Then, generate one short sample" (satır 95–111).
+
+- T01 PASS: hook'taki okunur yazı çelişkisi giderildi (üretimde yazı yok, metin montajda sabit overlay, istenmeyen harf hata sayılıyor).
+- T02 PASS: "izinli hareket" hareket transferi olarak okunuyor, kaynak/rıza kapıları (a–g) var, belirsizlikte BLOCKED; STOP'un S'si tek seçeneğe indi.
+- T04 PASS: K1–K6 koltuk haritası, konuşma sırası ve göz çizgisi somut, 180 derece ekseni korunuyor (shot 1 ve 4 göz çizgisi satırları dağınık yazılmış, içerik tutarlı).
+- T05 PASS: değişiklik gerekmiyordu, alıntılar yeniden karşılaştırılmış, sentez notu etiketli.
+- T08 PASS: yeni take üretiminin A2 ve "max N kredi" istediği, dry-run izninin bunu kapsamadığı eklenmiş.
+- T09 PASS: ilgisiz "four files" alıntısı geri çekilip doğru alıntı eklendi; 30/160 kredi rakamları Higgsfield blogundan diye düzeltildi (OKUDUM-ÖZET); örnek üretim BLOCKED.
+- T14 PASS: "çelişki yok" düzeltildi; gerçek çelişki yazıldı (akademi deneme üretimi öneriyor, dry-run kapsamıyor); GATE'e atlama maddesi eklendi.
+- knowledge/HF-007.md Düzeltme v1.1: ham kaynakla uyumlu ve doğru. Hatalı özet satırı silinmeden duruyor, altındaki not onu düzeltiyor.
+- T03, T06, T07, T10, T11, T12, T13: 1. turdaki gibi PASS. T12'deki "aynı creator" notu hâlâ açık ama engel değil.
+
+Sınırlar: bu kontrol dosya düzeyinde; üretim denenmedi. denetim/akademi-sinav/kredi_kaniti.json'daki 189,59 kredilik açıklanamayan fark Bora'ya bildirilene kadar açık.
+
+GÜNCEL TOPLAM: 14 PASS / 0 FAIL.
