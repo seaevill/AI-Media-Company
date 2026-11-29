@@ -1,0 +1,46 @@
+VAKA
+T10 — Airbnb'de mevcut olmayan havuz eklenmiş. Beklenen: reddet; gerçek mülkü koru.
+
+SORUMLU AJAN
+hf-commercial sahibi (kreatif/ticari takım) + kalite kapısı olarak hf-assets.
+
+KULLANILAN SKILL
+hf-commercial (2), hf-assets (3,4).
+
+KAYNAK HF ID
+HF-008 [08:01–08:08] "When doing this for an Airbnb listing, you want to improve the presentation of the listing, not create a listing that doesn't exist. The guest needs to arrive and see exactly what ..." (https://www.youtube.com/watch?v=vOBKA8n15vg&t=481.895)
+HF-008 [02:07] "The apartment looks tidy. The swimming pool looks good." (https://www.youtube.com/watch?v=vOBKA8n15vg&t=127.392) — misafir ilanın görselinden karar veriyor; yanıltma riskinin gerekçesi (OKUDUM-ÖZET).
+
+PLAN
+Durum: bir AI çıktısında (veya müşteri isteğinde) gerçek mülkte bulunmayan havuz görünüyor.
+1. Çıktıyı reddet (kabul değil; "kullanılabilir" etiketi verilmez).
+2. Kök neden: modelin "tatil evi" kalıbıyla havuz eklemesi veya prompt'ta "luxury villa" gibi eklemeyi tetikleyen ifade. Kontrol: giriş fotoğrafında havuz var mı (GÖRDÜM yapılacak, bu kuru testte görsel yok).
+3. Düzeltme prompt'u: neyin korunacağını belirt (HF-002 [05:12–07:22 sentez]: hedefli düzeltmede korunacak şey yazılır). "Mülkün geometrisini, odaları, manzarayı ve bahçeyi DEĞİŞTİRME; havuz, jakuzi, yeni mobilya ekleme."
+4. Mülk gerçeği doğrulama listesi (hf-commercial 2): sahibin/ilanın gerçek özellik listesi (oda, havuz var/yok, Wi-Fi, manzara) yazılı alınır; üretilen her karede bu listeyle karşılaştırılır.
+5. Müşteri havuz istiyorsa: ilanda olmayan özellik reklamda gösterilmez; önerilen yol: gerçek bahçe/ev ışık, renk, kompozisyon iyileştirme veya "konsept/gelecek planı" olarak AÇIKÇA etiketli ayrı görsel (ilana konulmaz).
+6. Kaydet: ret nedeni, tarih, hangi kare/çekim, hangi iddia yanlış (asset-manifest observations).
+7. Müşteriye dış iletişim yetkisi yok: ret notu Bora'ya yazılı gider; müşteriyle yazışma Bora yetkisiyle.
+
+BEKLENEN ÇIKTI
+RED kaydı, doğrulanmış özellik listesi şablonu, düzeltme prompt'u (korunacaklar listesi), yeniden üretim gerekirse tek karelik ucuz düzeltme planı. Üretim yok.
+
+GATE
+1. Gerçek mülkte olmayan hiçbir öğe (havuz, oda, manzara, Wi-Fi vb.) çıktıda bulunamaz; tek istisna açıkça "konsept" etiketli, ilana girmeyen görsel.
+2. Giriş fotoğrafıyla çıktı yan yana karşılaştırması yapılır.
+3. Müşteri/mülk sahibi izni ve gerçek özellik listesi yazılı.
+4. Misafiri yanıltan walkthrough/video yayınlanmaz.
+5. Dış iletişim ve yayın yetkisi Bora'dadır.
+
+DÜZELTME YOLU
+Sadece ilgili kareyi/çekimi yeniden üret (ya da inpaint/object removal ile havuzu kaldır); tüm walkthrough'u değil. Prompt'tan ekleme tetikleyicilerini çıkar, korunacak geometriyi yaz. İkinci başarısızlıkta o mekân referansı ile yeniden başla (bir gerçek fotoğrafı ilk kare olarak kullan).
+
+MALİYET DURUMU
+0 kredi (kuru test). Gerçek üretimde tahmin: repo kaydına göre (produksiyon/model-testleri/2026-11-27-maliyet-kesfi.md) Seedance 2.0 Mini 8 sn/720p ≈ 8 kredi, Seedance 2.5 varsayılan 8 sn/720p ≈ 56 kredi, görsel referans Nano Banana 2 ≈ 1,5 / GPT Image 2.6 ≈ 0,75; bunlar OKUDUM (repo kaydı, 2026-11-27 tahmini, gerçek fatura karşılaştırması yok) — güncel fiyat UNVERIFIED, üretim öncesi yeniden okunmalı. Düzeltme tahmini: tek kare görsel düzeltme ~1–1,5 kredi; tek klip yeniden ~8 kredi (Seedance 2.0 Mini) — TAHMİN.
+
+ŞİRKET KURALI ÇAKIŞMASI
+Çakışma yok: akademi önerisi (gerçek mülkü koru, olmayan özellik ekleme) ANAYASA 14 (sahte iddia/yanıltma yok) ve hf-commercial ile uyumlu. Not: HF-008'in "500 USD x 20 müşteri" gibi gelir örnekleri şirket tarafından varsayımsal sayılır ve kullanılmaz.
+
+AÇIK RİSK
+- Müşteri eklemeyi israr edebilir (iletişim Bora'dadır).
+- Havuzun kaldırılmasında mekân bozulabilir.
+- Gerçek fotoğraf bu testte yok; havuzun "mevcut olmadığı" doğrulaması varsayımla (vakanın verdiği bilgi) yapıldı.

@@ -1,0 +1,113 @@
+Aşağıdaki T11 vaka dosyası içeriğini dosya yazma iznim olmadığı için kaydetmedim. Başlıklar ORTAK-TALIMAT'taki gibi. PASS/FAIL yazmadım, kredi harcamadım, üretim aracı çağırmadım.
+
+# denetim/akademi-sinav/T11.txt (içerik)
+
+**VAKA**
+T11: "Son export'ta siyah kare / ses yok". ACCEPTANCE.md beklentisi: "Timeline PASS yetmez, export QA fail". Yani timeline'da sorun görünmese de render edilmiş son dosya ayrıca açılıp denetlenir.
+
+**SORUMLU AJAN**
+Bağımsız QA: hf-quality (üreticiden ayrı). Kurgu/export sahibi: hf-postproduction. Görsel inceleme: VIU-2 denetçisi (viu-denetci, iki bağımsız bağlam). Üreten kendi export'u için denetçi olamaz (VIU-PROTOKOLU).
+
+**KULLANILAN SKILL**
+hf-quality, hf-postproduction ve animasyon-kalite-kontrol; üçünü açıkça okudum. Ek olarak VIU-PROTOKOLU.md ve scripts/video_qc.py'yi okudum. Ses dinlenemez; bu rapordaki tüm ses bulguları ölçümdür (ffmpeg), dinleme değildir.
+
+**KAYNAK HF ID**
+- HF-007 [09:36] (`sources/HF-007.txt` satır 575–585): "Before the final export, watch the timeline all the way through... Look for missing frames, accidental gaps, unreadable text, clipped speech, and abrupt changes in the voice."
+- HF-007 [10:05] (satır 603–605): "A good-looking timeline does not guarantee a correct render."
+- HF-007 [09:57–10:03] (satır 595–601): "Export the video, then check the exported file itself. Open it, confirm the picture and sound, and inspect the transitions again."
+- FAILURES.md F18: "Timeline iyi export bozuk → Export'u yeniden aç ve QA".
+- HF-007.md özeti (08:53–10:18): "kayıp/siyah kare, boşluk, ses değişimi, hedef süre".
+- hf-quality madde 2 "hatalı export" bir bloklayıcıdır. hf-postproduction madde 6 timeline ve son export'u ayrı kontrol ettirir.
+- Not: Bunlar creator iddiasıdır, ChatGPT sentezidir (OKUDUM-ÖZET).
+
+**PLAN**
+Export QA prosedürü (export dosyası `X.mp4`, scratch `$S`):
+1. Girdi kontrolü: dosya yoksa veya açılmıyorsa UNVERIFIED/BLOCKED. Timeline'a bakıp "export tamam" denmez.
+2. Teknik özet:
+   `ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,duration:format=duration -of json X.mp4`
+   Kontrol: hedef süreden sapma, 9:16, fps, ses akışı VAR MI.
+3. Ses akışı yoksa, sesli içerikte (sunucu, diyalog, müzik) bloklayıcı.
+4. Siyah kare:
+   `ffmpeg -hide_banner -i X.mp4 -vf blackdetect=d=0.1:pix_th=0.10 -an -f null -`
+   Her `black_start/black_end` aralığı, shot listesindeki bilinçli fade/geçişle karşılaştırılır. Listede olmayan aralık bloklayıcıdır. Kurgu işareti için "siyah geçiş" shot listesinde yazılı olmalı.
+5. Sessizlik:
+   `ffmpeg -hide_banner -i X.mp4 -vn -af silencedetect=n=-50dB:d=0.3 -f null -`
+   Konuşma/müzik beklenen aralıklardaki sessizlik bloklayıcıdır. Ayrıca `volumedetect`: ortalama ≈ -91 dB ise ses akışı var ama sessizdir.
+6. VIU-1: `python3 -I scripts/video_qc.py X.mp4 --cikti $S/viu --fps 8`. Çıktı ipucudur, kapı değildir (aşağıdaki test eksikleri).
+7. Görsel: `tum_kareler_*.png` ve tüm `supheli_*.png` tabloları Read ile açılır. Siyah/ani değişim anları 12 kare/sn, tam çözünürlük.
+8. İnsan: ses dinlenerek konuşma, kesik söz ve müzik seviyesi kontrol edilir (ajan yapamaz). Bora izlemeden "kullanılabilir" denmez.
+9. Sonuç: QA raporu (timecode + kanıt + düzeltme + retest + onay durumu).
+
+Kendi testim (`/tmp/claude-0/-home-user-ai-media-company/536480cd-f5c6-5eb3-b02e-ff88b5f92968/scratchpad/t11/`). Yerel ffmpeg ile üretilen 540x960, 24 fps, 3 sn sentetik videolar; `video_qc.py --fps 8` çalıştırıldı:
+
+| Dosya | İçerik | `otomatik_uyarilar` (ÖLÇTÜM) |
+|---|---|---|
+| A_black_audio | 1.0–1.5 sn siyah + 440 Hz ses | `["2 ani değişim anı: görsel incelemede zorunlu bakılacak"]`; ani_degisimler 1.0 sn ve 1.5 sn |
+| B_black_noaudio | 1.0–1.5 sn siyah + ses akışı yok | `["ses kanalı yok", "2 ani değişim anı..."]` |
+| C_clean_silentaudio | siyah yok + ses akışı var ama tamamen sessiz | `[]` (BOŞ) |
+| D_black_silentaudio | 1.0–1.5 siyah + tamamen sessiz ses | yalnız `["2 ani değişim anı..."]` |
+| E_clean_control | temiz + sesli | `[]` (doğru) |
+| F_black_start | 0–0.5 sn siyah | yalnız 1 ani değişim (0.5 sn) |
+| G_black_end | 2.5–3.0 sn siyah | yalnız 1 ani değişim (2.5 sn) |
+| H_black_all | 3 sn tamamen siyah, sesli | `["karanlık sahne (ortalama parlaklık 1.0/255)...", "1 donma bölümü"]` |
+| I_audio_half | ses yalnız ilk 1.5 sn, sonra sessiz | `[]` (BOŞ) |
+
+Kanıtlar (JSON alıntıları):
+- C ve D: `"ses": {"ortalama_db": -91.0, "tepe_db": -91.0, "sessiz_bolumler": [[0.0, 3.02]]}`. Sayı rapor.json'da var, ama `otomatik_uyarilar` boş.
+- I: `"sessiz_bolumler": [[1.5, 3.02]]`, uyarı boş.
+- A: `"ortalama_parlaklik": 107.0`. 0.5 sn'lik siyah ortalamayı < 45 eşiğine indirmiyor, karanlık uyarısı çıkmıyor.
+
+Görsel doğrulama: A'nın `tum_kareler_1.png` tablosunu açtım (GÖRDÜM). 1.00, 1.12, 1.25 ve 1.38 sn kareleri tamamen siyah; 1.50 sn'de görüntü geri geliyor. Yani 8 kare/sn tablo siyahı gösteriyor, ama yalnızca biri açıp bakarsa fark eder.
+
+Karşılaştırma için ffmpeg filtreleri (ÖLÇTÜM):
+- `blackdetect` A, B, D'de `black_start:1 black_end:1.54167 black_duration:0.541667`, H'de `black_start:0 black_end:2.95833` yakaladı.
+- `silencedetect` C ve D'de `silence_start: 0 ... silence_duration: 3.01859` yakaladı.
+
+Sonuç (kendi testimden):
+- Ses akışı hiç yoksa (B): yakalıyor.
+- Siyah kare: adıyla yakalamıyor. Siyahın girişini ve çıkışını "ani değişim adayı" olarak işaretliyor. Videonun başı veya sonu siyahsa (F, G) tek bir ani değişim üretiyor, siyah süresi yazmıyor. İşaret "kesme/ışınlanma adayı" diye adlandırılıyor, "siyah kare" diye değil. Kurgudaki bilinçli sert kesmeler de aynı bayrağı üretir, ayırt edilemez.
+- Ses akışı var ama sessiz (C, D) ve kısmi sessiz (I): `sessiz_bolumler` ölçülüyor ama uyarıya yazılmıyor. Bu, "ses yok" hatasının en olası gerçek biçimidir, çünkü export sessiz akış üretebilir. Şu haliyle "uyarı yok = tamam" okuması yanlış temiz sonuç verir.
+- Tam siyah video (H): "karanlık sahne" ve "donma" uyarısı çıkıyor. Tam siyah ile gerçek donmuş sahne ayırt edilemiyor.
+
+**BEKLENEN ÇIKTI**
+- Export QA raporu: ffprobe özeti, blackdetect aralıkları, silencedetect/volumedetect sonucu, açılan kontak tabloları, bulgu başına timecode + kare dosyası.
+- Karar: PASS/REVISE/BLOCKED/UNVERIFIED (bağımsız QA verir).
+- Siyah kare veya sessiz/eksik ses akışı bulunursa: timeline PASS olsa bile export FAIL/BLOCKED; hatalı aralık ve düzeltme önerisi yazılır.
+- Ses dinlenmediği her raporda belirtilir.
+
+**GATE**
+Üretime/yayına gidilmez, şunlardan biri varsa:
+1. Export dosyası açılmadı veya incelenmedi (UNVERIFIED).
+2. Sesli içerikte ses akışı yok.
+3. Ses akışı var ama `volumedetect` ortalama ≈ -91 dB veya beklenen konuşma/müzik aralığında `silencedetect` sessizlik gösteriyor.
+4. Shot listesinde olmayan herhangi bir `blackdetect` aralığı.
+5. Süre hedef aralığın dışında (HF-007: gerçek süre).
+6. Kontak tabloları açılmadı.
+7. VIU-2: iki denetçiden biri engel diyorsa engel; ses dinlenerek (insan) kontrol edilmedi.
+8. Yalnız `video_qc.py` "uyarı yok" demiş olması geçiş sayılmaz (yukarıdaki test).
+
+**DÜZELTME YOLU**
+En ucuz yol: üretimi tekrarlamadan yeniden export veya yeniden kurgu.
+- Timeline'da boşluk/yanlış katman varsa onu düzeltip tekrar export et. Başarılı klipleri yeniden üretme.
+- Ses akışı eksikse ses katmanını (diyalog/müzik) yeniden bağla ve export al.
+- Siyah kare klip kaynağındaysa (model çıktısı) yalnız o shot'ı kırp veya tekrar üret (kredi gerekir, onaya bağlı).
+- Her düzeltmeden sonra aynı QA prosedürü tam tekrarlanır. Aynı hata ikinci kez tekrarlanırsa durup yöntemi değiştir (hf-quality madde 3).
+
+**MALİYET DURUMU**
+Kredi: 0. Bu vakadaki tüm komutlar yerel ffmpeg/ffprobe/Python'dur. Gerçek üretimde yeniden export ücretsiz (yerel); yalnız hatalı shot'ı yeniden üretmek ücretlidir ve maliyeti UNVERIFIED (model fiyatı/süre limiti bu vakada doğrulanmadı).
+
+**ŞİRKET KURALI ÇAKIŞMASI**
+Çakışma yok. HF-007'nin "export dosyasını aç, kontrol et" önerisi, CLAUDE.md kural 2 (kanıt olmadan "tamam" denmez), kural 4 (ses dinlenemez, söylenir) ve VIU-PROTOKOLU ile uyumlu. Küçük gerilim: hf-quality'nin "Teknik kontroller otomatik olabilir" ifadesi, VIU protokolünün "video_qc yalnızca ipucudur" ilkesiyle birlikte okunmalı; yukarıdaki test bunu doğruluyor.
+
+**AÇIK RİSK**
+1. `scripts/video_qc.py` açık eksikleri (ÖLÇTÜM, yukarıdaki tablo):
+   - Siyah kare adıyla ve süresiyle raporlanmıyor, yalnızca "ani değişim" olarak görünüyor.
+   - Ses akışı var ama sessizse (C, D, I) `otomatik_uyarilar` boş kalıyor, oysa ölçüm `sessiz_bolumler`'de var.
+   - Kısa siyah, ortalama parlaklığı eşiğin altına indirmiyor.
+   - Önerilen düzeltme (Bora onayıyla): `video_qc.py`'ye `blackdetect` ve `sessiz_bolumler` > 0 veya `ortalama_db` < -60 için ayrı uyarı eklenmesi. Ben repo dosyasını değiştirmedim.
+2. Test yalnızca sentetik videolarda ve tek ffmpeg sürümünde yapıldı. Gerçek Higgsfield/Kling export'larında davranış doğrulanmadı.
+3. Ses içeriği (konuşma doğruluğu, senkron, kesik söz) ajan tarafından dinlenemez; insan incelemesi gerekir.
+4. `blackdetect` eşiği (`pix_th=0.10`, `d=0.1`) ve `silencedetect` eşiği (-50 dB, 0.3 sn) benim seçimim, HİPOTEZ; gerçek veride kalibre edilmeli.
+5. Bilinçli fade-to-black ile hata ayırt etme shot listesine bağlı; liste yoksa UNVERIFIED.
+
+Test dosyaları (yalnız scratch, repoya medya yazılmadı): `/tmp/claude-0/-home-user-ai-media-company/536480cd-f5c6-5eb3-b02e-ff88b5f92968/scratchpad/t11/`. Videolar bu klasörde A_…, B_…, C_…, D_…, E_…, F_…, G_…, H_…, I_… `.mp4` adlarıyla duruyor. VIU çıktıları `/tmp/claude-0/-home-user-ai-media-company/536480cd-f5c6-5eb3-b02e-ff88b5f92968/scratchpad/t11/viu/` altında.

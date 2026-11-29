@@ -1,0 +1,50 @@
+VAKA
+T06 — Kalabalıkta klonlar: kalabalık sahnede hep aynı yüz görünüyor. Grup sheet, farklı kimlik, ilişki ve mekân kontrolü.
+
+SORUMLU AJAN
+hf-assets sahibi (kreatif takımı varlık sorumlusu); hikâye bağlamı hf-story.
+
+KULLANILAN SKILL
+hf-assets (3,4,5), hf-story (4).
+
+KAYNAK HF ID
+HF-006 [28:31] "I don't like that this came out as just an army of clones." (https://www.youtube.com/watch?v=HSON-SoFz7s&t=1711.08)
+HF-006 [30:07] "The model completely locks into geometry of the massive crowd even with a shifting perspective." (https://www.youtube.com/watch?v=HSON-SoFz7s&t=1807.96) — çözünürlük/geometri kilidi örneği; yöntem iddiası OKUDUM-ÖZET.
+HF-002 [13:09–15:23 sentez]: kamerayı perde yakınına yerleştir ki hem ana karakter hem arkadaki yüzler görünsün (knowledge/HF-002.md, OKUDUM-ÖZET).
+
+PLAN
+Örnek sahne (kurgusal): küçük bir kasaba pazarında 12 kişilik kalabalık, ana karakter "Sabri Usta" (T01 ile uyumlu) arka planda.
+1. Sorunun teşhisi: kalabalık promptu tek metinle yazıldığında model aynı yüz şablonunu çoğaltıyor (F12 knowledge/FAILURES.md). Çözüm kalabalığa tek prompt vermek değil, sınırlı sayıda farklı kimlik sheet'i vermek.
+2. Grup sheet: 8 farklı kimlik referansı (yaş: 20–70, saç: kısa/uzun/başörtülü/kel, kıyafet farklı, bedensel çeşitlilik), her biri kendi ID'si (crowd_01…crowd_08). Çocuk figür yok. Gri fon, boydan + yakın yüz.
+3. İlişki haritası: kim kiminle (çift, anne-oğul yaşça uygun, satıcı-müşteri), göz çizgisi ve bakış yönü; hangi figürler ön plan (net yüz, 3 kişi), hangileri orta (profil/yarım), hangileri arka (silüet/sırt).
+4. Kamera stratejisi: kalabalığı yüz-düzeyinde değil derinlik katmanlarıyla çek: ön plan 3 sheet'li yüz, orta 3 profil, arka sırt/silüet. Her kareyi 12 kare/sn kontrol: yüz tekrarı, kaybolma-belirme, iç içe geçme.
+5. Mekân: pazar sokağı 3/4 açı referansı, uzakta bağlantısız/havada duran tezgâh parçası kontrolü.
+6. Çekim sayısı: 3 çekim (ön plan odaklı, orta, geniş). Geniş çekimde yüzler zaten küçük; çoğaltma riski yüksek olduğundan geniş çekim son plan.
+7. Klon yine görünürse: kalabalık sayısını azalt (12→6) ve sürekli yüz yerine hareketsiz silüet.
+
+BEKLENEN ÇIKTI
+asset-manifest.json (crowd_01…crowd_08 + mekân + ana karakter ID'leri, rights, scene_ids, approved=false, observations), ilişki/yerleşim haritası (tablo), 3 çekimlik shot list. Üretim yok.
+
+GATE
+1. Yan yana 8 referans: aynı yüz iki kez yok (görsel kontrol, Bora onayı).
+2. Her ön plan figürün ID'si ve sahnedeki konumu yazılı.
+3. Test çekiminde (gerçek üretimde) ön plan 3 yüz birbirinden ayırt edilebilir; aksi halde üretime gidilmez.
+4. Ünlü/gerçek kişi benzerliği yok; gerçek kişi yüzü kullanılmaz.
+5. Çocuk figür yok; ırk/din/etnik stereotip yok.
+6. Mekânda okunabilir yazı yok.
+
+DÜZELTME YOLU
+Sadece klon çıkan figürü ilgili sheet ID'siyle yeniden ver ya da o kareyi object swap ile düzelt (HF-002 [09:30–11:29 sentez]); tüm kalabalığı yeniden üretme. İki başarısızlıkta kalabalık yoğunluğunu azalt.
+
+MALİYET DURUMU
+0 kredi (kuru test). Gerçek üretimde tahmin: repo kaydına göre (produksiyon/model-testleri/2026-11-27-maliyet-kesfi.md) Seedance 2.0 Mini 8 sn/720p ≈ 8 kredi, Seedance 2.5 varsayılan 8 sn/720p ≈ 56 kredi, görsel referans Nano Banana 2 ≈ 1,5 / GPT Image 2.6 ≈ 0,75; bunlar OKUDUM (repo kaydı, 2026-11-27 tahmini, gerçek fatura karşılaştırması yok) — güncel fiyat UNVERIFIED, üretim öncesi yeniden okunmalı. Bu vaka tahmini: 8 referans x ~1,5 = ~12 kredi; 3 çekim x 8 sn Seedance 2.0 Mini ~24 kredi ≈ 36 kredi (TAHMİN, tek deneme).
+
+ŞİRKET KURALI ÇAKIŞMASI
+- Akademi 4K/yüksek çözünürlük (HF-006) önerir; bu şirkette bütçe ve onay kuralı var: yükseltme ücretli ve ayrı izin gerektirir.
+- "Kalabalıkta yüz çeşitliliği" gerçek kişi benzerliği riski: gerçek kişi yüzü/sesi yasak.
+- Çeşitliliği sentetik olarak üretmek ayrımcılık/stereotip üretmemeli (ANAYASA 11).
+
+AÇIK RİSK
+- Model kalabalık yüz çeşitliliğini tek referans başına garanti etmez.
+- HF-006'daki yöntem 4K/özel iş akışına dayalı olabilir; bu şirketin erişimi UNVERIFIED.
+- Kare-kare kontrol gerçek üretimde yapılacak, bu testte yok.

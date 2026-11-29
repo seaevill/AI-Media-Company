@@ -1,0 +1,46 @@
+VAKA
+T05 - Kumandada yanlış tuş: karakter kumandada hedef tuşa basması gerekirken başka tuşa basıyor. Kuru test, 0 kredi.
+
+SORUMLU AJAN
+Prodüksiyon takımı: Higgsfield Specialist (prompt/retry) + Visual Director (referans) + Cost Controller.
+
+KULLANILAN SKILL
+hf-assets (prop sheet, işaretli yardımcı referans, madde 6), hf-generation (madde 5-6: yanlış buton, hedefli retry), hf-camera (kısa çekim tanımı). Okundu: ilgili SKILL.md dosyaları. Ek: uretim-hata-onleme (prop tutma/temas).
+
+KAYNAK HF ID
+HF-006 (OKUDUM-ÖZET, transkript; görüntü izlenmedi):
+- [23:59-24:02] "pretty good, but he's pressing the wrong button." (sources/HF-006.txt satır 1245-1247)
+- [24:10-24:18] "in every take he's clicking the wrong button. ... I'm going to add a red arrow directly onto the prop sheet pointing to the right button." (satır 1253-1259)
+- [24:23] "make sure it presses the exact button that I'm looking for."
+Not: "ok finalde görünmemeli" akademinin sentez eklemesidir (knowledge/HF-006.md), transkript alıntısı değildir. Hata kütüphanesi F10.
+
+PLAN
+1. Teşhis: yanlış tuş hatasını tüm takelerde mi, bazılarında mı gör; sebep = referansta hedef tuş belirsiz (prop sheet'te tuşlar aynı/okunmaz).
+2. İki sürüm kumanda prop sheet: (a) TEMİZ sheet (finalde kullanılabilir referans, doğru etiket), (b) İŞARETLİ yardımcı sheet: hedef tuşa kırmızı ok + tuşun konumu (örn. "üst sıra, sol 2. tuş, kırmızı"). İşaretli dosya ayrı ID (asset-manifest: type=prop_marked, rights, approved=false).
+3. Prompt: tek eylem ("başparmak yalnız KIRMIZI/hedef tuşa basar"), tuşun sheet'teki tarifi sözle, kamera yakın plan kumanda+el (önceki başarılı sahne korunur). Son karenin tanımı: "ekran X içeriği, ok/işaret görünmez, kumanda temiz".
+4. Çekim ucuz: kısa süre (4 sn), düşük çözünürlük taslak; temas anı 12 kare/sn tam çözünürlük incelenir (CLAUDE.md kural 4).
+5. Retry yalnız kusurlu shot (F05); kurgudaki yeri ve diğer shotlar korunur.
+6. Kontrol listesi: doğru tuşa basıldı mı; son karede ok/işaret/kırmızı lekeler yok; kumanda şekli/etiketi sheet ile aynı; el-parmak sayısı; TV ekranı içeriği (F11) kararlı.
+
+BEKLENEN ÇIKTI
+İşaretli+temiz prop sheet çifti, tek shot retry planı, doğrulama notu (hangi karede basma, işaret görünüyor mu). Kuru testte yalnız plan.
+
+GATE
+1) Temiz sheet gerçek/tasarlanan kumandayla karşılaştırıldı ve onaylı.
+2) İşaretli referansın finalde görünmediği, üretilen kareler incelenmeden (özellikle son kare) kabul yok.
+3) Tahmini kredi <= onaydaki max; max yoksa ücretli çağrı yok.
+4) Bora referans görünümünü seçmeden/izlemeden "kullanılabilir" denmez.
+
+DÜZELTME YOLU
+Ok görünüyorsa: ok daha küçük/yarı saydam ya da yalnız tuş çevresini renklendir; olmadı: işaretsiz sheet + tuşu sözle tarif et; olmadı: tuş basma anını başka planla ima et (el kadraj dışı, tuş sonrası ekran tepkisi) veya compositing. Aynı hata 2. denemede sürerse model/yöntem değiştir (HF-006 knowledge) ya da konsepti durdur (kural 5). Başarılı shotlar kurgudan çıkarılmaz.
+
+MALİYET DURUMU
+Kredi: 0. Gerçek üretimde: görsel (sheet) 0,75-1,5 kredi/adet (maliyet-kesfi.md, 2026-11-27; GPT Image 2.6 1k düşük = 0,75; Nano Banana 2 = 1,5; kredi-kayitlari.csv'de Nano Banana 2 gerçek 1,5), 4 sn Seedance 2.0 Mini klip 4 kredi gerçek kayıt (G-0026). Toplam ~7-12 kredi/deneme, 2 deneme ~15-25 (TAHMİN, repo kayıtlarından türetildi). Güncel fiyat UNVERIFIED -> estimate_* ile doğrula.
+
+ŞİRKET KURALI ÇAKIŞMASI
+- Şirket kuralı "tek eylemli, temassız çekim": kumandaya basmak TEMAS içerir; CLAUDE.md kural 5'e göre riskli. Öneri: basmayı gösterme, ekrandaki sonucu göster veya temas anını 12 kare/sn tam çözünürlükte denetle.
+- Akademi işaretli referansı ayrı yöntem olarak önerir; şirketteki G-0026 dersi (menteşe/temas hataları) benzer: ucuz taslak + hata kütüphanesi.
+- "Aynı konsept 2. başarısızlıkta durur" akademinin çoklu retry eğilimiyle çelişebilir -> şirket kuralı geçerli.
+
+AÇIK RİSK
+Ok yöntemi tek creator beyanı; başarı oranı ölçülmedi. Model işareti sahneye "kopyalayabilir". Küçük tuş farkını modelin ayırt etmesi garanti değil. Bu bir komedi/temas çekimi olabilir; kalite hakemi Bora.

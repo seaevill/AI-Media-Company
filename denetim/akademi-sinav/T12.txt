@@ -1,0 +1,49 @@
+VAKA
+T12 — Creator "1000x outlier ve 31 USD RPM" diyor (ACCEPTANCE.md: sezgi/tahmin; abone ve tarih kontrolü; garanti yok). Test: iddialar sources/ içinde bulundu, ölçülebilirlik kontrol edildi, ölçüm yapıldı mı sorusu dürüstçe cevaplandı.
+
+SORUMLU AJAN
+Pazar İstihbaratı takımı (Market Research + Early Signal Analyst).
+
+KULLANILAN SKILL
+hf-research (adım 3: outlier tanımı, 1000x evrensel eşik değil, RPM doğrulanmış gelir değil), pazar-istihbarati-olcum (hesap_olc.py yöntemi, "varlık doğrulama", "gelir yalnız hesabın kendi beyanı/belgelenmiş kaynak"), hf-packaging (adım 4: analytics alanları). Üçü açıkça okundu.
+
+KAYNAK HF ID
+Zaman kodlu alıntılar (sources/):
+1) HF-003 [04:47] "If a video gets over a thousand times as many views as a channel has subscribers, that's a sign there's demand for it." [04:54] "3,000 subscribers, but its video got 5.1 million views in just 12 days." (https://www.youtube.com/watch?v=YP8D2_j3_Hc&t=287.77)
+   Not: 5,1 M / 3 000 = 1 700x. Kanal adı transkriptte YOK; görüntüden okunmuş olabilir ama ben görüntü izlemedim.
+2) HF-004 [06:19]–[06:24] "the one making $39,500 a month? RPM is $31 for every thousand views." (https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=381.919) ve [03:30] "makes 39,500 a month from AdSense alone". Kanal adı transkriptte yok.
+3) Karşı sinyal, aynı creator: HF-003 [01:29] "This channel's RPM is $4.50 per 1,000 views, when the usual is $1.50 to $2.00." — yani aynı kaynakta RPM 4,50 ile 31 arasında 7 kat fark.
+Etiket: hepsi OKUDUM-ÖZET / creator iddiası, doğrulanmamış (knowledge/HF-004.md zaten "39.500 USD/ay ve 31 USD RPM ... doğrulanmadı" diyor).
+
+PLAN (adım adım)
+1. İddiaları ayır: (a) 1000x kuralı = sezgisel eşik; (b) örnek: 3K abone / 5,1M izlenme / 12 gün; (c) 31 USD RPM ve 39.500 USD/ay = kanal beyanı, ücretsiz kanıt yok.
+2. Hangi kanal? Transkript adı vermiyor → hesap_olc.py girdisi (@kanal) yok. Kural: kanalı tahminle bulup ölçmek yok (uydurma hesap sıfır tolerans). Sonuç: ÖLÇÜM DURUMU = UNVERIFIED (kanal tanımsız). Yapılan: yalnız scripts/hesap_olc.py'nin kullanımı ve çıktı alanları okundu (youtube @h → abone_yaklasik, shorts_izlenme_medyan, en_yuksek_medyana_orani); ölçüm komutu çalıştırılmadı çünkü hedef yok.
+3. Kanal adı gelirse (Bora/creator verirse) ölçüm protokolü:
+   a. `python3 -I scripts/hesap_olc.py youtube @<kanal>` → abone (3 anlamlı basamak yuvarlı), son Shorts medyanı, olcum_utc.
+   b. Videonun yayın tarihi için video sayfası: izlenme / ŞİMDİKİ abone; ama 12 günlük iddiada abone video çıktığı andaki değil bugünkü sayıdır → payda zaman kayması (abone sayısı patlamadan önce 3K mı yoksa sonra mı, arşiv/Wayback ile ayrı doğrulanır; yoksa UNVERIFIED).
+   c. outlier skoru = video izlenmesi / kanal medyanı (hesap_olc 'en_yuksek_medyana_orani') — abonıya değil kendi medyanına göre; ≥3 tek viral şüphesi.
+   d. Tekrarlanabilirlik: aynı nişte ≥3 farklı kanalda benzer sonuç var mı; başarısız örnek ≥1.
+4. RPM: dışarıdan ÖLÇÜLEMEZ (YouTube Analytics yalnız kanal sahibine). İzlenmeden gelir hesaplanmaz; 31 USD RPM → "kanal beyanı, doğrulanmadı". Hesap örneği (100K izlenme = 3.000 USD) şirket kararına girmez; yalnız "beyana göre" etiketiyle dipnot.
+5. Genelleme yasağı: tek örnekten "bu niş X kazandırır" yok; "garanti yok" ifadesi çıktıda zorunlu.
+
+BEKLENEN ÇIKTI
+Tek sayfa doğrulama kartı: iddia | kaynak+zaman kodu | durum (OKUDUM-ÖZET) | ölçülebilir mi (kanal adı yok → hayır) | gerekli ek veri | ölçüm sonucu: UNVERIFIED. Sonuç cümlesi: "Eşik sezgidir; RPM beyandır; ikisi de bu repoda ölçülmedi."
+
+GATE
+1. Ölçülmemiş hiçbir sayı "gerçek" diye geçmez; her rakam etiketli.
+2. 1000x ve 31 USD RPM hiçbir niş/konu kararının tek dayanağı olmaz.
+3. Ölçüm ancak kanal adı kanıtlı (video URL/başlık) verilince yapılır; abone-tarih farkı notlanmadan outlier ilan edilmez.
+4. Gelir tahmini yalnız "beyana göre" etiketiyle, bütçe kararına girmez.
+
+DÜZELTME YOLU
+En ucuz: kanal adını transkript yerine Bora'dan/creator'ın video açıklamasından iste (0 maliyet), sonra tek komut hesap_olc.py ve olcum_utc ile kayıt. Yanlış sayı yazılmışsa takimlar/pazar-istihbarati/defter.md'ye tek ders. Wayback/ek doğrulama gerekiyorsa proxy engelinde "ölçülemedi" yaz, aşma.
+
+MALİYET DURUMU
+Kredi: 0. Ölçüm maliyeti: kredi yok (hesap_olc.py kamu sayfası; bu vakada çalıştırılmadı). Gerçek üretim maliyeti ilgili değil: N/A.
+
+ŞİRKET KURALI ÇAKIŞMASI
+- Akademi, "1000x = talep işareti" ve "RPM 31 → 3.000 USD" örneğini öğretici sunar; CLAUDE.md kural 1/2 ve pazar-istihbarati-olcum ("izlenmeden gelir hesaplanmaz", "rakip özel verisi bilinmiyor") ile çelişir → şirket kuralı geçerli, akademi bu iki sayıyı veri olarak kullanamaz.
+- HF-003'te RPM 4,50, HF-004'te 31: aynı akademi içinde tutarsızlık, birini diğeriyle "doğrulamak" mümkün değil.
+
+AÇIK RİSK
+Kanal adı bilinmiyor; belki video görüntüsünde var (görüntü izlenmedi). Transkript çevirisi/otomatik altyazı hatası olabilir (ör. "31" doğru duyulmuş mu, ses dinlenmedi). Abone sayısı yuvarlanıyor (3 anlamlı basamak); 3K civarı için %±1 hata küçük ama zaman kayması büyük. Creator'ın satış motivasyonu (kurs/araç tanıtımı) olası, ölçülmedi.

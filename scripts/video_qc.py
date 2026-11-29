@@ -73,6 +73,20 @@ def ses_olc(yol):
     return {"ortalama_db": bul("mean_volume:"), "tepe_db": bul("max_volume:"), "sessiz_bolumler": sessiz}
 
 
+def siyah_olc(yol):
+    """ffmpeg blackdetect: >= 0,1 sn siyah bölümler (export QA, Academy T11)."""
+    r = calistir(["ffmpeg", "-hide_banner", "-i", str(yol), "-vf", "blackdetect=d=0.1:pix_th=0.10", "-an", "-f", "null", "-"])
+    out = []
+    for satir in r.stderr.splitlines():
+        if "black_start:" in satir:
+            try:
+                bas = float(satir.split("black_start:")[1].split()[0]); son = float(satir.split("black_end:")[1].split()[0])
+                out.append([round(bas, 2), round(son, 2)])
+            except Exception:
+                pass
+    return out
+
+
 def kareleri_oku(yol, fps, olcek=96):
     """Küçültülmüş gri kareleri bellek içine okur (hareket analizi için)."""
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(yol), "-vf", f"fps={fps},scale={olcek}:-2,format=gray",
@@ -147,6 +161,7 @@ def analiz(yol, cikti, fps, ad):
     else:
         hareket = {}
     parlaklik = round(float(kareler.mean()), 1) if kareler.size else None
+    siyah = siyah_olc(yol)
     tum = kontak_tablosu(yol, fps, klasor / "tum_kareler")
     supheli = []
     for b in bayraklar[:8]:
@@ -157,6 +172,15 @@ def analiz(yol, cikti, fps, ad):
         uyarilar.append("9:16 değil")
     if not teknik["ses_kanali"]:
         uyarilar.append("ses kanalı yok")
+    if siyah:
+        uyarilar.append(f"{len(siyah)} siyah kare bölümü: {siyah} (export QA FAIL adayı)")
+    if teknik["ses_kanali"]:
+        sure = teknik.get("sure_sn") or 0
+        sessiz_toplam = sum(b - a for a, b in ses.get("sessiz_bolumler", []))
+        if (ses.get("ortalama_db") is not None and ses["ortalama_db"] <= -60) or (sure and sessiz_toplam >= 0.9 * sure):
+            uyarilar.append(f"ses kanalı var ama sessiz (ort {ses.get('ortalama_db')} dB, sessiz {round(sessiz_toplam,2)}/{sure} sn)")
+        elif sure and sessiz_toplam >= 0.5:
+            uyarilar.append(f"sessiz bölüm(ler) {ses.get('sessiz_bolumler')} — kasıtlı mı kontrol et")
     if parlaklik is not None and parlaklik < 45:
         uyarilar.append(f"karanlık sahne (ortalama parlaklık {parlaklik}/255): kilit anlar okunmayabilir")
     if bayraklar:
@@ -164,7 +188,7 @@ def analiz(yol, cikti, fps, ad):
     if donmalar:
         uyarilar.append(f"{len(donmalar)} donma bölümü")
     rapor = {"video": str(yol), "ad": ad, "teknik": teknik, "ses": ses, "hareket": hareket,
-             "ani_degisimler": bayraklar, "donmalar": donmalar, "ortalama_parlaklik": parlaklik,
+             "ani_degisimler": bayraklar, "siyah_bolumler": siyah, "donmalar": donmalar, "ortalama_parlaklik": parlaklik,
              "otomatik_uyarilar": uyarilar, "kontak_tablolari": tum, "supheli_an_tablolari": supheli,
              "sinir": "Anlamsal hatalar (iç içe geçme, uzuv, menteşe, nesne çoğalması, komedi okunurluğu) VIU-2 görsel incelemesi gerektirir."}
     (klasor / "rapor.json").write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")

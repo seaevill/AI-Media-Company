@@ -1,0 +1,56 @@
+VAKA
+T02 — Old-school gym nostaljisi. Kalıcı özgün karakter, STOP, izinli hareket, farklı arka plan yüzleri.
+
+SORUMLU AJAN
+Kreatif takımı (karakter + senaryo) ile varlık için hf-assets.
+
+KULLANILAN SKILL
+hf-story (2,4,5), hf-assets (1,2,3), hf-research (4).
+
+KAYNAK HF ID
+HF-005 [01:33] "I can already picture him in a gym. I'm saving his character sheet as a reference so we can keep him consistent across the videos." (https://www.youtube.com/watch?v=CuMS_04kM0Y&t=93.84)
+HF-005 [01:48–02:11] STOP: "S is surprise ... T is tension ... O is outcome, the payoff. P is pass it on" ve "picture a guy squatting with a gorilla on his shoulders" (https://www.youtube.com/watch?v=CuMS_04kM0Y&t=108.0) — yaratıcı örnek, OKUDUM-ÖZET. Bu fikri kopyalamıyoruz.
+HF-006 [28:31] "this came out as just an army of clones." (https://www.youtube.com/watch?v=HSON-SoFz7s&t=1711.08) — arka plan yüzü riski.
+
+PLAN
+Karakter (özgün, kalıcı): "Rıza Abi" — 55 yaşında, 90'lar salon hocası, kurgusal. Gerçek kişi/ünlü/creator benzerliği yok; yüz sentetik tasarlanacak, benzerlik kontrolü (ünlü/atlet) yapılacak. Kimlik: kalın bıyık, yıpranmış kolsuz atlet, havlu boyunda, kaset çalar. İç çatışma: eski salonun "eski usul" kurallarını koruyor ama gençlerin telefonlarla antrenman yapmasına kızıyor/özlüyor. Amaç: son kaset-çaları çalıştırmak.
+Nostalji öğeleri (genel, markasız): demir plaka, ahşap kutu, yırtık deri bench, duvarda el yapımı poster (yazı yok / sonradan metin), kaset çalar. Gerçek marka/logo yok; poster sonradan eklenir.
+Hareket: "izinli hareket" = güvenli, basit, tek eylemli: örn. barbell'e yaklaşıp tozunu elle silmek, havluyu omza atmak, ağırlığı DOKUNMADAN işaret etmek. Ağır kaldırma/çökme/yaralanma, ağırlıkla temas ve iç içe geçme riski olan hareket yok. Tehlikeli egzersiz öğretici gibi sunulmaz.
+STOP: S: Rıza Abi'nin kaset çaları açtığı anda tüm salondaki gençler telefonlarını bırakıp kendiliğinden 90'lar dansına başlar mı (absürt)? Alternatif daha güvenli: kaset çalar basıldığında salonun tüm telefonları eş zamanlı "kaset sesi" çıkarır (ses: sonradan). T: kimin önce kıracağı. O: Rıza Abi gülümser. P: "Bunu bir eski salon arkadaşına at" duygusu. Puanlama KENDİ yapılmaz (mahkeme bağımsız; bkz. kural).
+Shot list (tek eylemli, temassız):
+S1 kaset çalar close-up, parmak basmak yerine gösterge ışığı yanar (temas yok).
+S2 Rıza Abi omuzdan yürür, kamera arkadan.
+S3 arka planda 5 farklı genç yüz (farklı yaş/saç/etnik görünüm, farklı kıyafet; sheet'ten) telefonuna bakıyor.
+S4 Rıza Abi'nin kaşı kalkar (profil).
+S5 genç kafasını kaldırır (tek yüz).
+S6 son kare: salonun sessizliği, kaset çalar ışığı.
+Varlık: Rıza Abi sheet'i (gri fon, yakın yüz + tam vücut + yan + arka, atlet/ayakkabı görünür; kıyafet ayrı). Arka plan figürleri için grup sheet'i (6 farklı yüz/saç/kıyafet referansı, ayrı ID). Mekân: salon 3/4 çeyrek referansı, "havada duran ağırlık/bağlantısız parça" kontrolü.
+Üretim sırası (kural 5): Bora referans görünümünü seçer → tek çekimler → montajda zamanlama → Bora izler.
+
+BEKLENEN ÇIKTI
+Character sheet manifesti (Rıza Abi v1 + kıyafet varyantı), 6 farklı arka plan figür referansı, mekân sheet'i, STOP gerekçeli beat-sheet, 6 çekimlik shot list. Üretim yok.
+
+GATE
+1. Karakter benzerlik taraması: gerçek kişi/creator/ünlü/atlet benzerliği yok (görsel kontrol + Bora onayı).
+2. Arka plan yüzleri tek kopya değil: 6 referans yan yana kontrol edilir, "klon ordusu" yoksa geçer.
+3. Hareketler tehlikesiz ve temassız: ağırlıkla teması gerektiren çekim yok veya düzeltilmiş plan.
+4. Gerçek marka/logo yok; poster/tabela metni sonradan.
+5. Bora referans seçimi olmadan üretim yok.
+6. Çocuk hedefli içerik değil: salonda 18+ görünümlü figürler; çocuk figür yok.
+
+DÜZELTME YOLU
+Klon yüz çıkarsa: o çekimi yeniden değil, grup sheet'i güncelle + yalnız o arka plan figürünü object swap (HF-002 [09:30–11:29 sentez]: pahalı yeniden çekimden önce swap denemesi, OKUDUM-ÖZET). Fizik şaka çalışmıyorsa fiziksel koşulu değiştir (HF-002 [11:29–13:09 sentez]).
+
+MALİYET DURUMU
+0 kredi (kuru test). Gerçek üretimde tahmin: repo kaydına göre (produksiyon/model-testleri/2026-11-27-maliyet-kesfi.md) Seedance 2.0 Mini 8 sn/720p ≈ 8 kredi, Seedance 2.5 varsayılan 8 sn/720p ≈ 56 kredi, görsel referans Nano Banana 2 ≈ 1,5 / GPT Image 2.6 ≈ 0,75; bunlar OKUDUM (repo kaydı, 2026-11-27 tahmini, gerçek fatura karşılaştırması yok) — güncel fiyat UNVERIFIED, üretim öncesi yeniden okunmalı. Bu vaka tahmini: 6 çekim x 8 sn Seedance 2.0 Mini ~48 kredi + referans görseller (karakter 3 + grup 2 + mekân 1 = 6 x 1,5) ~9 kredi ≈ 57 kredi (TAHMİN).
+
+ŞİRKET KURALI ÇAKIŞMASI
+- HF-005 örneği "salon + gym buddy paylaşım" temelli; Bora'nın ilgi alanları (spor) kategori ölçütü DEĞİL (CLAUDE.md). Fikir, istihbarat/ kanıtına bağlanmadan seçilmez; trend radarı bu vakada okunmadı = UNVERIFIED.
+- "STOP puanı kalite kanıtı değil" (kural 3).
+- Gerçek dışı sahne haber gibi sunulmaz; kurgu etiketi gerekir.
+- Akademinin "viral olur" ima eden dili garanti değildir.
+
+AÇIK RİSK
+- Salon figürlerinin klonlaşması (HF-006 [28:31] gözlemi), ağırlık fiziği, atlet/el teması.
+- Nostalji nişinin pazar kanıtı yok.
+- Karakter kalıcılığı birden çok klipte test edilmedi (tek model, tek referans).

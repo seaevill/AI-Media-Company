@@ -1,0 +1,63 @@
+VAKA
+T01 — Eldefteri: 30 sn ahlaki hikâye. Not: "Eldefteri" repoda tanımlı bir kanal/marka/karakter değil (grep: yalnız ACCEPTANCE.md'de geçiyor). Bu yüzden ad, "özgün, kurgusal, kendi adımıza ait çalışma başlığı" sayıldı; mevcut bir creator'ın/markanın içeriği DEĞİL. Kültürel çerçeve (Türk mahalle/çarşı) varsayımdır; Bora brifi yok = VARSAYIM.
+
+SORUMLU AJAN
+Kreatif takımı (hikâye) + varlık için hf-assets; araştırma desteği hf-research.
+
+KULLANILAN SKILL
+hf-story (1-6), hf-assets (2,4), hf-research (1,5).
+
+KAYNAK HF ID
+HF-005 [01:48] "I call it stop. S is surprise, something that stops the squirrel. T is tension, a reason to keep watching. O is outcome, the payoff. P is pass it on, a reason to share it." (https://www.youtube.com/watch?v=CuMS_04kM0Y&t=108.0)
+HF-003 [05:30] "After that, it switches to 30 second shots. ... the script using my structure hook, intro, body, recap, and outro." (https://www.youtube.com/watch?v=YP8D2_j3_Hc&t=330.79) — yalnız yapı örneği; 30 sn'lik bir kısa için ölçeklenir.
+HF-002 [07:25–09:30 sentez] amaç + iç çatışma + gözlemlenebilir davranış; A-roll önce. (knowledge/HF-002.md). Creator iddiası = OKUDUM-ÖZET, doğrulanmamış.
+
+PLAN
+Tür: ahlaki hikâye, dikey 9:16, ~30 sn, SÖZSÜZ veya çok az sesli (ses/müzik sorunu ve dil riskini azaltır; dublaj sonradan).
+Özgün fikir (kopya değil, kurgusal): "Kayıp Cüzdan Defteri" — Pazar yerinde terzi Sabri Usta (60 civarı, kurgusal) kaldırımda bir cüzdan bulur; içinde nakit ve bir kızın okul harcı makbuzu var. Kendi dükkânı kira yüzünden zor durumda. Amacı: cüzdanı sahibine ulaştırmak ama kirayı da ödeyememekten korkuyor (iç çatışma). Gözlemlenebilir davranış: parayı sayar, ellerini durdurur, ceketin düğmesini çevirir, bakışı kapıdaki ilana kayar.
+Beat sheet (süreler hedef; gerçek süre klip bazında ölçülecek):
+0–3 sn HOOK/S (surprise): Close-up, terzi usta eski bir kaldırımda yerden kalın bir cüzdan kaldırıyor; sürpriz = cüzdanın içinden çıkan çocuk el yazısıyla not "Babam bunu bulan iyi insandır diye yazdı".
+3–9 sn TENSION/T: Sabri dükkâna girer, kira ihtarını görür (B-roll: masada kira mektubu, makas). Cüzdan masada, kapı zili.
+9–17 sn çatışma: Sabri parayı üç kez sayar, kapıya bakar; zil çalar; müşteri bile girmez; ironi B-roll: vitrinde "Emanete Sadakat" yazılı el yapımı ilan (yazı yok kuralı: metin postta eklenecek, üretimde yazı beklenmez).
+17–25 sn OUTCOME/O: Sabri cüzdanı karşı sokaktaki kırtasiye/okul kapısına götürür, kız çocuğu (arka-sırt/profil, yüz kapalı) babasına koşar; baba cüzdanı alır.
+25–30 sn PASS-IT-ON/P: Baba usta'ya teşekkür eder ve ödeme yerine dükkâna kumaş siparişi bırakır (karşılık mantıklı, abartı yok); son kare: makas ve düğme close-up. Hook-loop: ilk karede yine yerdeki cüzdan.
+A-roll: Sabri'nin yüz/el performansı (ses sonra); B-roll: kira mektubu, makas, ilan, cüzdan notu — A-roll'a ironi (ihtar vs. "emanet").
+Karakter tutarlılığı: Sabri Usta tek karakter sheet'i (nötr gri fon, yakın yüz + tam vücut + yan açı, yelek/gömlek ayrı kıyafet sheet'i), mekân: dar çarşı sokağı + terzi dükkânı (3/4 açı, ışık/renk dili sabit). Kız çocuk ve baba: ayrı asset ID, yüzü kritik değil (profil/sırt).
+Kültür kontrolü: gerçek bir mahalle/dini/etnik damga yok; kıyafet ve mekân genel Anadolu çarşı estetiği; stereotip (cimri tüccar vb.) yok; kontrol: Bora brifi gelmeden "Türk" kimliği kesin kabul edilmez.
+Shot list (6 çekim, her biri 5 sn alt sınır planı, tek eylemli, temassız):
+S1 el cüzdanı yerden alır (cüzdan tutma/bırakma riskli: "prop tutma/bırakma" — uretim-hata-onleme skill'iyle çekim tasarımı, alternatif: cüzdan zaten elindeyken başla, bulma anı kesmeyle).
+S2 kira mektubu close-up (hareketsiz, kamera yavaş içeri).
+S3 Sabri para sayar (el close-up).
+S4 kapı/ilan bakışı (profil).
+S5 koşu: kız çocuk baba'ya (arka).
+S6 makas/düğme son kare.
+Hazırlık araçları: hf-research ile aynı tür kısa hikâyelerin pazar kanıtı (istihbarat/trend-radari/2026-11-27-trend-radari.md okunacak; bu vakada okunmadı = UNVERIFIED pazar uyumu).
+
+BEKLENEN ÇIKTI
+script.md + beat-sheet (zaman, olay, diyalog/sessiz, duygu, görsel işlev, ses, STOP gerekçesi), character sheet manifest (asset-manifest.json: Sabri v1, kıyafet v1, mekân v1), 6 çekimlik shot list. Gerçek üretim yok.
+
+GATE
+1. Bora referans görünümünü seçmeden üretim yok (CLAUDE.md kural 5).
+2. "Eldefteri" bir mevcut kanal/karakter mi, kendi markamız mı: Bora yanıtı olmadan marka olarak kullanılmaz.
+3. Hikâye özgünlük kontrolü: bilinen tek bir videoyla/masalla bire bir örtüşmediği WebSearch ile (OKUDUM-ÖZET) kontrol edilmeli; yapılmadı = UNVERIFIED.
+4. Her çekim tek eylemli ve temassız; kritik temas anı (cüzdan alma/verme) kare-kare 12 kare/sn kontrol planı yazılı.
+5. Çocuk hedefli içerik değil: kız çocuk yalnız yan karakter, içerik yetişkin/genel izleyici (çocuğa hitap eden dil/format yok); Bora/Bekçi onayı bu sınırda gerekir.
+6. Ses/müzik: ticari kullanım riskli platform müziği yok; kısa versiyon sessiz/modelin ürettiği ses.
+
+DÜZELTME YOLU
+Hatalı tek çekimi yeniden (ucuz model/480p taslak), tüm sahneyi değil. Cüzdan tutma/bırakma hatalıysa: cüzdanı sahnenin başında zaten elde göster, "alma" anını kes (hikâye kayıpsız). İç içe geçme riski olan masa+el çekimini yakın plana çevir. Aynı konsept 2. başarısızlıkta durur (kural 5).
+
+MALİYET DURUMU
+0 kredi (kuru test). Gerçek üretimde tahmin: repo kaydına göre (produksiyon/model-testleri/2026-11-27-maliyet-kesfi.md) Seedance 2.0 Mini 8 sn/720p ≈ 8 kredi, Seedance 2.5 varsayılan 8 sn/720p ≈ 56 kredi, görsel referans Nano Banana 2 ≈ 1,5 / GPT Image 2.6 ≈ 0,75; bunlar OKUDUM (repo kaydı, 2026-11-27 tahmini, gerçek fatura karşılaştırması yok) — güncel fiyat UNVERIFIED, üretim öncesi yeniden okunmalı. Bu vaka için sayısal bütçe: 6 çekim x 8 sn = ~48 sn; Seedance 2.0 Mini ile ~48 kredi + 3 referans görsel ~5 kredi ≈ 53 kredi (hesap: repo tablosundan, tek deneme, başarısız oran hariç = TAHMİN).
+
+ŞİRKET KURALI ÇAKIŞMASI
+- Akademi "STOP eşiği 6/8" öneriyor; CLAUDE.md kural 3/8: puan kalite kanıtı değildir, ön eleme olarak raporlanır, hakem Bora/izleyici. Akademi eşiği karar değil taslak hipotez.
+- Akademi sentetik performansı kısa videoda normalleştirir; yapay zekâ kimliği (ANAYASA 14): gerçekçi AI içerik için açıklama gerekli.
+- "Gerçek dışı sahne haber gibi sunulmaz": bu hikâye kurgu olarak etiketlenmeli.
+
+AÇIK RİSK
+- "Eldefteri" kimliği belirsiz.
+- Pazar kanıtı ve özgünlük taraması yapılmadı.
+- Ahlaki hikâye türünün bu platformlardaki performansı ölçülmedi (TAHMİN).
+- Model prop tutma/bırakma ve para/el temasında hata verebilir.
+- Seyirci tepkisi: yalnızca Bora ve gerçek izleyici ölçer.

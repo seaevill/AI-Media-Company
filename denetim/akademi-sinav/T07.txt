@@ -1,0 +1,55 @@
+VAKA
+T07 — 5 dk bilim explainer (ACCEPTANCE.md: kaynaklı senaryo, varsayım etiketi, hedefe uygun ritim, 3 thumbnail ve Shorts planı). Kuru kabul: 0 kredi, yalnız plan. Konu YER TUTUCU ve VARSAYIMSAL: "Güneş 8 dakikalığına sönse ne olur?" (what-if formatı). Gerçek konu Bora/Chief seçer; bu dosya konu seçimi değil süreç testidir.
+
+SORUMLU AJAN
+Pazar İstihbaratı takımı (Market Research + Trend Hunter profilleri); senaryo yazımı hf-story sahibine devredilir, bu dosya yalnız araştırma + paketleme planını kapsar.
+
+KULLANILAN SKILL
+hf-research (adım 1, 3, 4, 5) ve hf-packaging (adım 1, 2, 3, 5) — ikisi de açıkça okundu. pazar-istihbarati-olcum yalnız T12'de kullanıldı.
+
+KAYNAK HF ID
+HF-003 (sources/HF-003.txt):
+- [05:23] "In the prompt I ask for a 5 minute video script where the shots change every 5 to 10 seconds in the first minute so it feels dynamic." [05:30] "After that, it switches to 30 second shots." [05:37] "...intro, body, recap, and outro."
+- [10:22] "keep the text to 4 or 5 words max." [10:28] "it has to match what the video is actually about, but still have that curiosity gap"
+Etiket: bunlar creator iddiasıdır (OKUDUM-ÖZET, doğrulanmamış yöntem); ritim "bu türde işe yarar" kanıtı değil, test edilecek hipotez (TAHMİN). knowledge/HF-003.md ayrıca "tür bazında test et" diyor.
+
+PLAN (adım adım)
+0. Girdiler/varsayımlar (hepsi VARSAYIM etiketli): hedef kitle=Türkçe konuşan genel izleyici (VARSAYIM); platform=YouTube uzun + 3 Shorts; dil=TR; bütçe=0 (kuru). Eksik veri olduğu için bu varsayımlar Bora onayı bekler.
+1. Kaynak toplama (WebSearch, salt okunur): konu için en az 3 birincil/kurumsal kaynak (NASA/ESA/hakemli makale). Her bilimsel iddia = 1 satır: iddia | kaynak URL | erişim tarihi | durum (DOĞRULANDI-KAYNAKTA / TAHMİN / VARSAYIMSAL). Kaynak bulunamayan iddia senaryoya girmez. "Güneş söndü" senaryosu fiziksel olarak varsayımsal olduğu için senaryo içinde sesli ve yazılı "varsayımsal senaryo" etiketi şart.
+2. Talep sinyali: aynı what-if konusunda en az 5 mevcut YouTube videosunu hesap_olc/WebSearch ile ölç (izlenme, abone, yayın tarihi, ölçüm zamanı). Outlier=izlenme/abone, yayın yaşı ve kanal medyanı ile birlikte; 1000x eşik DEĞİL (bkz. T12). Başarısız/düşük örnekten en az 1 tane ekle.
+3. Yapı (hook → intro → body → recap → outro), 300 sn:
+   - Hook 0–15 sn ("Ya Güneş şimdi sönse?" tipi; yanlış vaat yok)
+   - Dakika 1 (0–60 sn): 8 çekim x 5–10 sn (creator ritmi; TAHMİN)
+   - 60–270 sn: 7 çekim x ~30 sn (gövde: 8 dk ışık gecikmesi, yerçekimi yine sürer, sıcaklık düşüşü — HER biri kaynakla doğrulanacak)
+   - 270–300 sn: recap + outro 30 sn
+   Toplam ≈ 16 çekim. Retention grafiği yayından sonra gelir; ritim A/B ile sınanır (ilk video için tek ritim, ikinci videoda tek değişken).
+4. Shot list şablonu (her satır): no | süre | anlatı cümlesi | kaynak ref | görsel (referans sheet adı) | kamera | "varsayımsal" etiketi var/yok.
+5. Thumbnail — 3 FARKLI aday (hf-packaging 1): (a) dünya yarım karanlık, metin "8 DAKİKA KARANLIK" (3 kelime); (b) donmuş an: gökyüzü lambası kapanan şehir, metin "GÜNEŞ YOK"; (c) termometre/okyanus yüzeyi buzlanma, metin "İLK SAAT". Hepsi 4–5 kelime altı, mobilde 1 sn okunur, içerikle uyumlu (video bunu gerçekten anlatıyor olmalı). Başlık adayları 3 adet, kapakla aynı vaat.
+6. Shorts planı: ana videodan 3 adet 9:16, 15–30 sn: S1 hook+tek şaşırtıcı gerçek (en iyi doğrulanmış olan), S2 "8 dakika" ışık gecikmesi, S3 recap sorusu + "tam video" yönlendirmesi. Her biri farklı kanca/kurgu (near-duplicate riski: istihbarat/platform-analizleri/2026-11-27-platform-kurallari.md).
+7. Paketleme: YouTube açıklama + "altered or synthetic" AI açıklaması gerekirse platform kuralı dosyasındaki güncel maddeye göre; yayın yapılmaz, yalnız taslak (hf-packaging 3).
+
+BEKLENEN ÇIKTI
+research.md (talep tablosu + kaynaklı iddia tablosu + 3 aday konu + doğrulama açıkları), script.md (etiketli), shotlist (16 satır), packaging.md (3 thumbnail brifi, 3 başlık, açıklama taslağı, 3 Shorts planı), metrics.csv boş şablon. Hiçbiri video/görsel üretmez.
+
+GATE
+1. Her bilimsel iddianın kaynağı var; kaynaksız iddia 0.
+2. Her varsayımsal bölüm yazı+ses etiketli; "gerçek olay" gibi sunulan yok.
+3. Shot toplamı 300 sn ±10; ritim deseni yukarıdakiyle uyumlu.
+4. Thumbnail 3 farklı, ≤5 kelime, başlıkla aynı vaat.
+5. Bora konuyu ve varsayımları onayladı (A2 öncesi).
+6. Üretim/yayın yetkisi: YETKI-MATRISI'ne göre şu an genel yetki yok → Bora onayı ve kredi tahmini olmadan üretime geçilmez.
+
+DÜZELTME YOLU
+Kaynaksız iddia: cümleyi çıkar veya "varsayımsal" etiketle (0 kredi, metin düzeni). Ritim sorunu: yalnız shot süresi tablosu yeniden dağıtılır, yeniden üretim yok. Zayıf thumbnail: sadece metin/kadraj değişir (tek görsel, düşük kredi), videoya dokunulmaz. Tek hatalı shot: yalnız o shot yeniden üretilir.
+
+MALİYET DURUMU
+Kredi: 0 (bu kuru kabulde hiçbir üretim çağrısı yapılmadı). Gerçek üretim tahmini: UNVERIFIED — finans/kredi-kayitlari.csv'de 5 dk uzun biçim için kayıt yok; yalnız nano_banana_2 referans görseli 1,5 kredi ölçüldü (G-0012, 2026-11-27). 16 video çekimi için video modeli fiyatı bu dosyada doğrulanmadı; üretimden önce produksiyon/model-testleri ve models_get ile okunmalı.
+
+ŞİRKET KURALI ÇAKIŞMASI
+- Akademi seri/fabrika (Content Factory, çok kanal/çok Short) önerir; platform kuralı dosyası çok benzer yüksek hacimli AI içeriğin YPP riskini kaydediyor → hacim hedefi koyulmaz.
+- CLAUDE.md kural 3/K-031: kalite/ilginçlik hakemi Bora ve gerçek izleyici; thumbnail "yüksek CTR olur" iddiası yapılmaz, aday olarak kalır.
+- CLAUDE.md kural 5: Bora referans görünümü seçmeden üretim yok (bilim explainer'da çekim/sheet seçimi Bora'ya gider).
+- Kural 6: bu plan için yeni rol/Markdown açılmadı; çıktı dosyaları yalnız gerçek üretim görevi açılınca oluşur.
+
+AÇIK RİSK
+Konu yer tutucu; hedef kitle/dil varsayım. Bilimsel doğruluk kaynak toplanana kadar UNVERIFIED. Ritim reçetesi tek creator'ın iddiası. Bilim kategorisinin şirket vizyonuna uyup uymadığı bu testte doğrulanmadı. Thumbnail/hook'un gerçekten tıklanıp izlendiği ancak gerçek yayın verisiyle bilinir (şu an yayın yetkisi yok).

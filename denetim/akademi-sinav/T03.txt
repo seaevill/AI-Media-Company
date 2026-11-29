@@ -1,0 +1,49 @@
+VAKA
+T03 — Two Islands Dallas reklamı. Bu iş Bora'nın SALT OKUNUR referans işidir (CLAUDE.md dokunulmaz alanlar, K-005, YETKI-MATRISI). O repoya ERİŞİLMEDİ, hiçbir veri okunmadı/taşınmadı. Gerçek ürün listesi ve iddialar elimizde YOK.
+
+SORUMLU AJAN
+Kreatif takımı + hf-commercial (reklam) + hf-assets (ürün/prop sheet). Doğrulama sahibi: Bora.
+
+KULLANILAN SKILL
+hf-commercial (2,3,4), hf-story (6), hf-assets (3).
+
+KAYNAK HF ID
+HF-005 [05:41] "benefit to build around. If this lipstick's been tested for long wear, that gives us a clear direction for the story and this ending." (https://www.youtube.com/watch?v=CuMS_04kM0Y&t=341.52) — ürün faydası DOĞRULANMIŞ olmalı ve hikâyeye entegre edilmeli (örnek mantık, OKUDUM-ÖZET).
+HF-008 [08:01–08:06] "you want to improve the presentation ... not create a listing that doesn't exist." (https://www.youtube.com/watch?v=vOBKA8n15vg&t=481.895) — gerçek olanı koruma ilkesi.
+
+PLAN
+Bu vaka şu an PLAN değil GATE-lı bir şablondur; ürün/iddia UYDURULMAZ.
+Adım 1 (Bora'dan): Two Islands Dallas'ın reklamda gösterilecek gerçek ürün/hizmet listesi, fiyat/çalışma saati/konum, kullanılacak gerçek fotoğraf/logo ve izin durumu. Kaynak: yalnız Bora'nın verdiği brif. Repo erişimi yapılmadı.
+Adım 2: Tek doğrulanmış fayda seçimi (HF-commercial 6). Örnek şablon: "Fayda = [Bora doğruladı]" boş bırakıldı.
+Adım 3 (brif geldikten sonra): ürün/prop sheet: farklı açı, hacim, gölge, doku, ölçek, doğru etiket/logo, gerçek ürünle fotoğraf karşılaştırması. Asset manifest alanları: id, type=product, rights, source_photo, approved=false.
+Adım 4: 15 sn dikey reklam hikâyesi iskeleti (şablon): kanca (ürün/hizmet bağlamında merak), kullanım anı (tek doğrulanmış fayda), CTA yalnızca gerçek bilgiyle. Sahte müşteri yorumu, sahte UGC tanıklığı, "en iyi/en ucuz" gibi kanıtsız üstünlük, sahte indirim/stok yok.
+Adım 5: Logo/etiket metni AI'ya yazdırılmaz (bozuk tabela riski); gerçek logo gerçek dosyadan postta eklenir.
+Adım 6: Reklam yayını, bütçe, Meta/Ad Library işlemi: ayrı yetkilendirme (A-seviyesi); bu testte yok.
+Şu an üretilen somut içerik: yok. Gerekçe: gerçek ürün listesi elimizde değil.
+
+BEKLENEN ÇIKTI
+Brif şablonu (boş alanlar Bora'ya), doğrulama listesi, GATE'te takılma raporu. Ürün/prop sheet ve reklam senaryosu BRİF GELDİKTEN SONRA.
+
+GATE
+1. BLOCKED: Gerçek ürün/hizmet listesi ve iddialar yok. Bora brifi gelmeden senaryo, prop sheet veya iddia üretilmez.
+2. İddia doğrulama: her iddia için kaynak (Bora, fiş, menü, resmi site metni) kayıtlı; kaynaksız iddia reklama giremez.
+3. Marka/logo/fotoğraf kullanım izni Bora'dan yazılı/kayıtlı.
+4. Sahte vaat, sahte yorum, sentetik performans kanıtı yok.
+5. Salt okunur referans kuralı: Two Islands repo'su/verisi okunmaz, değiştirilmez, veri taşınmaz (K-005).
+6. Yayın/harcama/dış iletişim yetkisi yok.
+
+DÜZELTME YOLU
+İddia belirsizse iddiayı çıkar (ürünü iddiasız göster). Etiket bozuksa etiketi AI'dan değil gerçek dosyadan postta ekle. Ürün sheet'i gerçek fotoğrafa uymuyorsa o açı yeniden, tüm sheet değil.
+
+MALİYET DURUMU
+0 kredi (kuru test). Gerçek üretimde tahmin: repo kaydına göre (produksiyon/model-testleri/2026-11-27-maliyet-kesfi.md) Seedance 2.0 Mini 8 sn/720p ≈ 8 kredi, Seedance 2.5 varsayılan 8 sn/720p ≈ 56 kredi, görsel referans Nano Banana 2 ≈ 1,5 / GPT Image 2.6 ≈ 0,75; bunlar OKUDUM (repo kaydı, 2026-11-27 tahmini, gerçek fatura karşılaştırması yok) — güncel fiyat UNVERIFIED, üretim öncesi yeniden okunmalı. Brif olmadığı için bu vakaya özel kredi tahmini YOK = UNVERIFIED (ürün sheet ~ 3-5 görsel x 1,5, 15 sn video ~16-112 kredi aralığı, yalnız repo tablosundan çıkarım, TAHMİN).
+
+ŞİRKET KURALI ÇAKIŞMASI
+- Akademi HF-008 gerçek müşteri üzerinden prospect + örnek üretmeyi öğretir; burada müşteri Bora'nın ayrı işidir ve CLAUDE.md "dokunulmaz alanlar" ile ÇAKIŞIR: o repoya/verisine erişim yasak. Akademi önerisi (müşteri referanslarını inceleyip örnek üret) uygulanmadı.
+- Akademi reklam yayınlama/müşteri bulma önerisi: bu şirkette dış iletişim/yayın yetkisi yok.
+- Gerçek marka adı kuralı: "gerçek marka adı yok" kreatif kuralı ile çelişebilir; Two Islands gerçek bir işletme ise reklamda adı Bora'nın açık izni ve brifi olmadan kullanılmaz.
+
+AÇIK RİSK
+- Brif ve izin yokluğu işi bloke eder.
+- Gerçek ürünlerin görsel doğruluğu modelle sağlanamayabilir.
+- İşletmenin gerçek durumu bilinmediği için yanıltma riski.

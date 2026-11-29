@@ -1,0 +1,48 @@
+VAKA
+T08 - Dijital sunucu bir cümleyi yanlış okuyor: tek cümlede söz hatası; sadece hatalı take düzeltilecek, müzik ayrı, gerçek süre ölçülecek. Kuru test, 0 kredi.
+
+SORUMLU AJAN
+Prodüksiyon takımı: Video Editor (kurgu/ses) + Higgsfield Specialist (take regenerasyonu) + Cost Controller.
+
+KULLANILAN SKILL
+hf-postproduction (madde 1-3, 6), hf-generation (hedefli retry, kredi). Okundu: SKILL.md dosyaları.
+
+KAYNAK HF ID
+HF-007 (OKUDUM-ÖZET, transkript; görüntü izlenmedi):
+- [03:45-03:49] "Each take should contain one complete thought and finish at a natural sentence boundary." (sources/HF-007.txt satır 217-221)
+- [03:55-04:00] "When one sentence needs a correction, you can regenerate that small section instead of paying to rebuild several minutes of narration." (satır 231-237)
+- [04:03-04:05] "Do not calculate the running time from the word count alone."
+Hata kütüphanesi F15 (eksik/fazla diyalog), F16.
+
+PLAN
+1. Take günlüğü aç: take no, prompt, spoken dialogue (ayrı), sonuç, seçilen dosya, gerçek süre (ffprobe, kelime sayısından değil).
+2. Hatayı yerelleştir: transkript (varsa araçla; yoksa kulakla/Bora) ile senaryo metnini cümle cümle karşılaştır -> yalnız hatalı cümlenin take'i belirlenir (örn. take 7). Diğer take'ler dokunulmaz.
+3. Hatalı cümleyi yeniden üret: production instructions (hal, göz, ton) ile spoken dialogue AYRI bölüm; cümle başla-bitir, kısa hold; telaffuz zor kelime fonetik ipucu; müzik/grafik take'e GÖMÜLMEZ.
+4. Değiştirme: eski take yerine yeni take timeline'a, aynı konum; boşluk/ritim kontrolü, ses seviyesi eşitleme (F16), komşu take ile göz/ışık/kıyafet sürekliliği.
+5. Müzik ayrı katman: diyalog take'iyle birlikte yeniden üretilmez; yalnız seviye/ducking ayarı.
+6. Export'u yeniden aç ve ayrı QA (F18): süre, ses var mı, siyah kare, kesik konuşma, söz eşleşmesi, senkron.
+Not: ses/telaffuz dinlenemez (bu oturumda ses dinleyemem) - söz kontrolü transkript metniyle yapılır, tınıyı Bora dinler.
+
+BEKLENEN ÇIKTI
+Güncellenmiş take günlüğü (hatalı take X -> yeni take X2), timeline manifest, export raporu (gerçek süre, ses, kare kontrolü). Kuru testte yalnız plan.
+
+GATE
+1) Hatalı cümle metin karşılaştırmasıyla kanıtlı; "sanırım" ile take değiştirilmez.
+2) Yeni take: söz tam, göz/dudak/ses Bora'ca uygun; onaylanmadan seri üretim yok.
+3) Müzik ayrı katmanda doğrulandı.
+4) Export ayrı QA'dan geçti; timeline PASS yetmez.
+5) Kredi tahmini <= max N; yoksa çağrı yok. ElevenLabs/Higgsfield araçları engelli; sesli üretim ayrı onay.
+
+DÜZELTME YOLU
+En ucuz: aynı cümleyi yeniden üret (tek take); 2. denemede de hata -> cümleyi böl/yeniden yaz, zor kelimeyi değiştir; ses sorunu için TTS/voiceover takası (ayrı onay); en son çare: o cümleyi kurguda kesmek (anlam bozulmuyorsa). Tüm videoyu yeniden üretme.
+
+MALİYET DURUMU
+Kredi: 0. Gerçek üretimde tek take tahmini: UNVERIFIED. Repo referansı: Seedance 2.0 Mini 8 sn 720p ses = 8 kredi (2026-11-27 katalog, gerçek kayıt G-0026 8 kredi), tek cümle ~4-8 sn -> ~4-8 kredi/take; Seedance 2.5 8 sn = 56 kredi. Dijital sunucu için model/özellik fiyatı repoda YOK -> BLOCKED/UNVERIFIED; üretimden önce estimate_video_cost.
+
+ŞİRKET KURALI ÇAKIŞMASI
+- Akademi dijital sunucu + After Effects/Resolve; bu ortamda AE/Resolve yok (erişim doğrulanmadı) -> yapılmamış işlem açıkça bildirilir.
+- Şirket VIZYON'u ve platform kuralları: yüz/ses rızası; "gerçekçi sentetik sunucu" etiket/rıza gerektirir. Sahte kişi taklidi yok.
+- Ses dinleyemediğim her seferinde söylenecek (CLAUDE.md kural 4).
+
+AÇIK RİSK
+Yeni take'in ses tonu/enerjisi komşularla uyuşmayabilir. Telaffuzu ben doğrulayamam. Hatayı transkript aracı yoksa kaçırabilirim. Süre ve fiyat sunucu modeli için doğrulanmadı.

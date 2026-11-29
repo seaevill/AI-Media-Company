@@ -1,0 +1,53 @@
+VAKA
+T04 - Altı kişi masada, kamera değişiyor (30 sn, 4 kesme; kamera değişirken koltuk/konuşmacı/göz çizgisi tutarlı kalmalı). Kuru test, 0 kredi.
+
+SORUMLU AJAN
+Prodüksiyon takımı: Visual Director (blocking/shot list) + Higgsfield Specialist (prompt/plan) + Cost Controller (kredi kapısı). Bekçi/bağımsız QA ayrı.
+
+KULLANILAN SKILL
+hf-camera (ana), hf-assets (grup/character sheet), hf-generation (route + kredi). Açıkça okundu: .claude/skills/hf-camera, hf-assets, hf-generation SKILL.md. Ek: uretim-hata-onleme (şirket skill'i) önerilir.
+
+KAYNAK HF ID
+HF-001 (OKUDUM-ÖZET, transkript; görüntü izlenmedi, akademi ChatGPT sentezi):
+- [06:28-06:33] "...Six people at a table, four cuts, 30 seconds. Every single cut has to match. Who's sitting where, who's..." (sources/HF-001.txt satır 327-333)
+- [06:49] "one round table, six people..." Blender'da blocking istemi (satır 349)
+- [08:57] "Look at that. Six people and zero seat swaps." (satır 483) - bu üretici beyanıdır, bağımsız doğrulanmadı.
+Hata kütüphanesi: knowledge/FAILURES.md F01 (koltuk değişimi), F09, F13.
+
+PLAN
+0. Karar: karmaşık (6 kişi, 4 kesme, konuşmacı değişimi) -> Blender pre-vis gerekçeli. Basit tek plan olsaydı Blender gereksizdi (hf-camera madde 2). Blender/Bridge bu oturumda ERİŞİLEBİLİR DEĞİL (doğrulanmadı) -> render varmış gibi davranılmaz; çıktı metinsel plan + shot-list.json taslağı.
+1. Koltuk haritası (saat yönü, masa üstten): S1 (12:00) ... S6; her koltuğa SABİT kimlik kodu (K1-K6), kıyafet kodu, yaş/yüz ayırt edici özellik. Not: aynı koltukta kimlik değişmez.
+2. Konuşmacı haritası: replik sırası -> kim konuşuyor, kime bakıyor (göz çizgisi tablosu: konuşmacı -> hedef koltuk; dinleyen tepki).
+3. Shot list (30 sn, 4 kesme, her biri: amaç, süre, kamera konumu/yönü/lens, hareket, kimler kadrajda, bakış, başlangıç/bitiş kare, cut mantığı):
+   - Shot 1 (0-7 sn) geniş kuruluş, masa üstten 3/4, tüm 6 kişi, yavaş itme; konuşmacı K1.
+   - Shot 2 (7-15 sn) K1-K2 omuz üstü, 180 derece kuralı: kamera masanın aynı yarısında kalır.
+   - Shot 3 (15-23 sn) K4 yakın plan, bakış K1 yönüne (ekran sağı), tepki K5.
+   - Shot 4 (23-30 sn) geniş geri dönüş, konuşmacı K6; K1-K6 yerleri Shot 1 ile aynı.
+   Kamera ray/hedef: ayrı tracking target; hafif elde titreşim (aşırı değil).
+4. Pre-vis ayarı: hedef 9:16 mi 16:9 mu (kanal kararı Bora) - örnekteki 16:9/24 fps/MP4 evrensel değil; gerçek hedef ayarı kullan.
+5. Ucuz doğrulama sırası (üretim izni gelirse): önce tek shot, düşük çözünürlük taslak; koltuk/bakış kontrolü; sonra diğer shotlar. Model süre limiti (örn. 8 sn) araçtan doğrulanır -> shotlar buna göre bölünür (zaten 4 shot).
+6. Altı kişi için referans: sahneye özel grup sheet (farklı yüz/saç/kıyafet) hf-assets madde 3.
+
+BEKLENEN ÇIKTI
+shot-list.json (taslak), koltuk+konuşmacı+göz çizgisi tabloları, (araç varsa) .blend + playblast; hiçbiri üretilmeden "render var" denmez. Kuru testte yalnız metinsel plan.
+
+GATE
+1) Blender/playblast YOKSA bu durum raporda açık; render uydurulmaz.
+2) Koltuk haritası, konuşmacı haritası ve göz çizgisi tablosu onaylı olmadan prompt yazılmaz.
+3) Her shot için tahmini kredi (estimate_* salt-okuma) toplamı onaydaki "max N kredi"yi aşmıyorsa; onayda max yoksa hiçbir ücretli çağrı yok (YETKI-MATRISI A2, K-022).
+4) Bora referans görünümünü seçmeli (CLAUDE.md kural 5).
+5) Üretim sonrası: koltuk değişimi / konuşmacı / bakış kontrolü, temas ve geçiş anları 12 kare/sn tam çözünürlük; Bora izlemeden "kullanılabilir" yok.
+
+DÜZELTME YOLU
+Kusurlu tek shot'u yeniden üret (F05), önceki/sonraki shot korunur. Koltuk kayması -> blocking referansını güçlendir/grup sheet'i düzelt, aynı promptu kör tekrar etme. Aynı konsept 2. başarısızlıkta DUR (CLAUDE.md kural 5), Bora'ya engel + alternatif (daha az kişi / daha az kesme).
+
+MALİYET DURUMU
+Kredi: 0 (kuru test). Gerçek üretimde tahmin: UNVERIFIED. Repo kayıtlarından salt-okunur referans (produksiyon/model-testleri/2026-11-27-maliyet-kesfi.md, katalog tahmini, tarih 2026-11-27, eskimiş olabilir): Seedance 2.0 Mini 8 sn 720p ses = 8 kredi; Seedance 2.5 8 sn 720p = 56 kredi; 4 shot x 8 sn: 32 (Mini) - 224 (2.5) kredi, tek çekim başarısı varsayımıyla, tekrarlar hariç. Bu modellerin 6 kişilik sahnede kalitesi TEST EDİLMEDİ. Güncel fiyat üretimden hemen önce estimate_video_cost ile alınır. Bu araçlar bu oturumda engelli (aşağıda T09'daki doğrulama).
+
+ŞİRKET KURALI ÇAKIŞMASI
+- Akademi "Blender pre-vis" öncelikli; şirkette "tek eylemli, temassız çekim, zamanlama montajda" (CLAUDE.md kural 5). 6 kişilik 30 sn aynı anda çok eylem = bu kuralla gerilim; öneri: shotları kısa/tek eylemli kur, uzunluğu montajda ver.
+- Akademi 4K/çok iterasyon eğilimi; şirkette "gerekli kaliteyi sağlayan en ekonomik yöntem" -> taslak çözünürlük.
+- "Zero seat swaps" iddiası kalite kanıtı sayılmaz (kural 3).
+
+AÇIK RİSK
+Blender/Bridge erişimi doğrulanmadı; Blender->video modeli aktarımı bu şirkette hiç test edilmedi. Komedi/oyunculuk kalitesi ölçülemez, hakem Bora. Dört kesmenin sürekliliği ancak çıktı izlenince görülür. Üreticinin kredi kaybı iddiası bağımsız ölçülmedi.
