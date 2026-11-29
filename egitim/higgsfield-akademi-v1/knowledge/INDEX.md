@@ -18,7 +18,7 @@ Her görevin başında bu tablodan satır seç; dersi + kendi deneyimimizi birli
 | Görev türü | Akademi dersi | Skill | Kendi deneyimimiz (önce bunu oku) |
 |---|---|---|---|
 | Kısa video üretimi, model seçimi, kredi | HF-002, HF-006, HF-007 | hf-generation, uretim-hata-onleme | `produksiyon/basarisiz-uretimler/README.md`, `produksiyon/pilot-001/`, FAILURES "Kendi gözlemlerimiz" |
-| Kamera, blocking, çok karakter | HF-001, HF-006 | hf-camera | G-0026 Kapı (iç içe geçme), FAILURES O-01/O-02 |
+| Kamera, blocking, çok karakter, orbit/takip, ürün hareketi | HF-001-T01…T06 (detaylı), HF-006 | hf-camera | G-0026 Kapı (iç içe geçme), FAILURES O-01/O-02 |
 | Karakter / referans / sheet | HF-002, HF-005, HF-006 | hf-assets | G-0012 vombat kimlik kayması (diğer kimlikler sabit), pilot-001 sheet bütçe dersi |
 | Senaryo, komedi, oyunculuk | HF-002, HF-004 | hf-story, komedi-yazimi | K-016/K-026 Bora tepkileri, `denetim/komedi-beceri/` |
 | Araştırma, niş, trend, rakip | HF-003, HF-004, HF-008 | hf-research, pazar-istihbarati-olcum | `istihbarat/olcumler/`, G-0048 pazar ölçümü |
