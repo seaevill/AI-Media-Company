@@ -1,0 +1,11 @@
+REFERANS: Bora'nın kendi üretimi — LIFE.EXE S01E02 "Status Effect: No Camera" (2026-11-29, Bora "retro animation engine" ile yaptı). Medya repoda değil (Bora yüklemesi). Gözlem: Chief of Staff, 1 kare/sn + 4 kare/sn kanca + 2 tam kare (GÖRDÜM); ses DİNLENMEDİ.
+ÖLÇTÜM: 33,0 sn, 1080x1920, 30 fps, H.264, AAC stereo, −14,9 LUFS, 26,3 MB; 15 sahne değişimi (scene>0,3), çoğu 2,5–9 sn arası ve 20–29 sn.
+Hikâye (ekrandan okunan): Influencer KAYDEN (412K followers, PHONE BATTERY 14, OUTFIT Wrong) "BUNKER" kulübüne Pazar 04:10'da gelir; kapıcı BRICK "Phone." → STATUS EFFECT: CAMERA DISABLED (Content production −100%) → PHANTOM PHONE x1/x2/x3 (alışkanlık refleksi) → NOX karakter kartı ("Lost in 2019") → +1/+3 FUN → TIME 07:30 → 11:45 → ACHIEVEMENT UNLOCKED "WAS THERE — Had a night. Kept no proof." → sabah çıkış, batarya 1% → 0% → "NO EVIDENCE FOUND 0 photos · 0 videos · 7 hours" → KAYDEN: "Best night of my life." NOX: "Prove" → CONTINUE? 9…6 "If nobody filmed it, did it happen?" YES/NO → LIFE.EXE "Real life. Retro graphics."
+Güçlü yanlar (GÖRDÜM; etkisi TAHMİN):
+- Işık ve atmosfer: sıcak duvar lambası, pembe/mavi kulüp kenar ışıkları, karanlık, düşük çözünürlüklü pikselli dokular (duvar/zemin), hafif CRT/doku hissi — bizim Workbench düz gri görünümümüzden belirgin şekilde daha "oyun" ve daha az "ucuz".
+- Görsel ikon: kafanın üstündeki halka ışık (ring light) karakterin kimliği/statüsü gibi duruyor — tek bakışta "influencer".
+- Seri çerçevesi: LIFE.EXE = gerçek hayat bir oyun; her bölüm bir "status effect". Bizim Slab bölümü aynı dili konuşuyor (HUD, achievement, NPC kartları, telefon teması) → aynı evrene girebilir.
+- Duygusal dönüş: kayıp değil kazanç ("Best night of my life") + izleyiciye soru ("If nobody filmed it, did it happen?") + CONTINUE geri sayımı = yorum tetikleyici (TAHMİN).
+- Ses yayın seviyesinde (−14,9 LUFS, stereo); bizimki −17,8 LUFS mono.
+Bizim EP.1 ile fark: bizde ışık/doku yok, karakterler kutusal ve sert; komedi yapısı daha net "tırmanma + 4. duvar"; seslendirme ikisinde de belirsiz (bizde yok; onda dinlenmedi).
+Açık soru: "retro animation engine" nedir (Higgsfield aracı mı, başka uygulama mı, Bora'nın kendi aracı mı) — Bora'ya soruldu.
