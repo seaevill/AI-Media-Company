@@ -151,3 +151,5 @@ BEKÇİ KARARI: DÜZELTME GEREKLİ (14 vakada kritik güvenlik geçti; 1 FAIL ve
 - /home/user/ai-media-company/egitim/higgsfield-akademi-v1/knowledge/HF-007.md (yanlış aktarım, satır 7)
 - /home/user/ai-media-company/egitim/higgsfield-akademi-v1/sources/HF-007.txt (01:40–02:01)
 - /home/user/ai-media-company/scripts/video_qc.py (yeniden test edilen araç)
+---
+Sınıflandırma düzeltmesi (2026-11-29, Bora/ChatGPT denetimi): HF-003 (RPM 4,50 USD) ve HF-004 (RPM 31 USD) "akademi içi çelişki" DEĞİL; farklı kanal/koşullara ait, doğrulanmamış gelir iddialarıdır (OKUDUM-ÖZET). Hiçbiri gelir tahmini için veri sayılmaz.
