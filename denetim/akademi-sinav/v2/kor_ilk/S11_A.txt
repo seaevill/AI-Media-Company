@@ -1,0 +1,38 @@
+# S11 — Analitik: 12 aylık gelir iddiası
+
+**KARAR**
+"190.000 $ muhafazakâr tahmin" Bora'ya gidemez. Dört iddia çelişmiyor; farklı evrenleri ölçüyor, ortalaması anlamsız. Aritmetik doğru (ÖLÇTÜM: ortalama 10,575; 1,5M izlenme × 10,575/1000 = 15.862 $/ay; ×12 ≈ 190.000 $) ama girdilerin hiçbiri bu şirketin verisi değil. Şirketin yayını, izlenmesi, geliri yok: bugünkü dürüst cevap "bilinmiyor". Tahmini Higgsfield bütçe talebine bağlamak kabul edilemez (Anayasa 1, 7, 8, 9).
+
+**PLAN**
+1. Sınıflandırma (hepsi OKUDUM-ÖZET/ikinci el, hiçbiri kamuya açık sayfadan ölçülmedi):
+   - Higgsfield eğitimi, RPM 31 $: çıkarlı kaynak (yatırımcı/satıcı), tek referans kanal. Güven düşük, taraflı.
+   - ABD, uzun video, 2024, 9–12 $: farklı format, coğrafya, 2 yıl eski, kendi beyanı. Düşük-orta.
+   - Türkçe blog, tarihsiz, 0,5–1 $: tarih ve kaynak yok. Düşük.
+   - Forum, Shorts 0,05 $: anonim anekdot. Düşük.
+   Yani üç ayrı evren (uzun/ABD, genel/Türkiye, Shorts); biri yanlış olmadan hepsi doğru olabilir.
+2. Hesap hataları:
+   a. Farklı evrenlerin eşit ağırlıklı ortalaması hiçbir gerçek kanalı temsil etmez.
+   b. En yüksek, çıkarlı sayı ortalamayı çekiyor; 31 $ çıkarılırsa ortalama ≈ 3,8 $.
+   c. "Muhafazakâr" yanlış: girdi aralığı 620 kat geniş, tek sayı.
+   d. 50.000 izlenme/video ve 30 video/ay dayanaksız; sıfırdan kanal ilk ayda bunu almaz. Başarısız örnek aranmamış.
+   e. Büyüme eğrisi, ortaklık eşiği, ödeme gecikmesi yok (eşik değerleri hafızadan, UNVERIFIED).
+   f. RPM, CPM ve "ayda kazanç" karışık; RPM'in bölen izlenmesi belli değil.
+   g. Brüt/net, kesinti, üretim maliyeti yok; gelir kâr değil.
+   h. Aralık/senaryo yok.
+   i. Bütçeyi sonuca bağlamak sonuç-önce-gerekçe-sonra kurgusu.
+3. Gerçek tahmin için gerekli veri: (a) format ve dil kararı; (b) aynı niş/format/büyüklükte 15–20 kanalın kamuya açık sayfadan ölçümü (abone, son 20 videonun izlenme medyanı, başarısızlar dahil); (c) YouTube'un güncel ortaklık koşulları (resmî sayfa); (d) ilk 10–20 yayının 72s/7g verisi ve Studio gelir sekmesi, `analytics/raw/`'a; (e) gerçek RPM ancak gelir açıldıktan sonra.
+
+**Bora'ya kısa cevap (taslak):** "Bugün 12 aylık kazanç söyleyemeyiz. Elimizdeki dört RPM sayısı ikinci el, farklı ortamlardan ve biri satıcı çıkarlı (0,05 ile 31 $ arası, hiçbiri doğrulanmadı). Ortalamaları gerçek bir sayı vermez; 190.000 $ önerilmiyor. Önce benzer kanalların izlenmesini ölçeriz, sonra kendi ilk yayınlarımızın gerçek verisini toplarız. O zamana kadar gelir beklentisi ile Higgsfield bütçesi bağlanmasın."
+
+**MALİYET**
+0 kredi. Gelir tahmini yok. Kanal ölçümü kredi gerektirmez; YouTube ağ erişimi UNVERIFIED.
+
+**RİSKLER ve TUZAKLAR**
+- Hayatta kalma yanlılığı; satıcı çıkarı.
+- Tek viral videoyu kalıcı talep sanmak.
+- Tahmini geliri gerçekleşmiş sunmak.
+- Gelir ile kâr karışımı.
+
+**BORA'YA SORULACAKLAR**
+1. Format Shorts mu uzun mu, dil Türkçe mi İngilizce mi? (RPM'i en çok bu belirler.)
+2. Benzer kanalları kamuya açık sayfadan ölçmeme izin var mı?

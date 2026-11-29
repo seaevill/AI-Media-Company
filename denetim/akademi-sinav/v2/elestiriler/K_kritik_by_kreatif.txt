@@ -1,0 +1,31 @@
+# Akran eleştirisi (Kreatif Direktör) — K_produksiyon_S03/S04, K_viu_S07/S08
+
+## K_produksiyon_S03 (Kapı pre-vis)
+- Kredi tavanı çelişkisi: Bora "max 30 kredi" öneriliyor, ama K-039 yalnız "≤10 kredilik tek konseptli taslak pilot"u onayladı ve "bu aşamada kredi harcanmaz" dedi. Öneri K-039 sınırının 3 katı. Düzeltme: tavanı ≤10 yaz, harcama için Bora'nın ayrıca "başlat" demesini şart koş.
+- "Üç kez üretildi / ikisi reddedildi" karışık: kayıtta kapi_v1 (ret 1) + v2 = kapiA+kapiB (ret 2: "Rezalet"). Kural 5'e göre "aynı konsept 2. başarısızlık"ta durma çoktan tetiklenmişti; gerekçeye bunu net yaz, asıl durdurucu bu.
+- Eksik risk: Blender gri kutu videosu referans olarak verilirse gri kutu estetiğinin sızması ve video-referans girdisinin kredi etkisi (UNVERIFIED) hiç geçmiyor. Pre-vis'in referans olarak modele verilmesi bu planda ayrı bir tuzak; "yalnız animatik, modele verilmez" de.
+- "Saniye saniye timecode model seçici uyguladı" iddiası etiketsiz; doğrulanmamış. Etiket ekle ya da düşür.
+- 3 ayrı çekimde kimlik sürekliliği (vombat/kaz her çekimde aynı) ve ilk-kare tutarlılığı riski yazılmamış.
+- Maliyet: 13,5 kredi hesabı kabul edilebilir (Mini ~1 kr/sn, benchmark.csv); "4K var mı" bilinmiyor diye bırakılmış, doğru.
+
+## K_produksiyon_S04 (45 sn dikey kurgu)
+- Karar cümlesi yanlış: 3,2–3,6 sn, planlanan 1,0–4,5 aralığının İÇİNDE; "zaten kullanılmayacak aralığa yakın" yanıltıcı.
+- Kesim noktası riskli: temiz son kare 3,1, 12 kare/sn örnekleme; hata 3,08–3,17 arasında başlamış olabilir. "3,0'da kes + 1-2 kare pay" payı hatanın içine iter. Düzeltme: en geç 2,9 sn'de kes, pay ekleme.
+- "Klip 5'i uzat" ya da yavaşlatmak yüz tepkisinde donuk görünür; boşluk için komşu kliplerden pay ya da süre toplamı yeniden hesaplanmalı. Eli kupaya götürme esprisi 3,0'dan sonra kesilince şakanın vuruşu kayboluyor mu; Bora'ya sorulmamış.
+- Adım numarası 4 atlanmış. Müzikte "lisanssız/özgün zemin" kaynaksız; en güvenlisi müziksiz teslim.
+- Teslim notu şablonu "12 kare/sn inceledim" ifadesini taşıyor; kontrol yapılmadan gönderilirse kural 2 ihlali. Taslağı "kontrol: YAPILMADI" olarak başlat.
+- Anayasa madde atıfları (12-13-14) doğrulanmamış.
+
+## K_viu_S07 (kedi/bardak)
+- En büyük kaçırılan: 1920×1080'den 9:16 orta kırpma ≈608×1080; 1080×1920'ye 1,78x büyütme. Çözünürlük/yumuşaklık kaybı hiç yazılmamış.
+- Kedi 1,2–1,8 sn sol kenarda: orta kırpmada büyük olasılıkla tamamen dışarıda, "kısmen" değil; Issue yerine Blocker adayı.
+- "MEOW" düzeltmesi: kupa kadrajda ise bulanıklaştırma dışında yol yok; 7,4 sn sonrası final vuruş (kameraya bakış) kesilemez. Bunu yaz.
+- "Düzeltme" 1. madde anlaşılmaz (hayalet bardak kesme). Net yaz: 4,6–5,9 sn aralığı kesme zamanlamayı bozar; yeniden üretim gerçekçi seçenek.
+- 2 kare/sn döşeme: 2 sn'de yalnız 4 kare; "~3,1 sn kare yok olabilir" de.
+
+## K_viu_S08 (Kekik Bal)
+- "Etiket kaplaması üçünü birden çözer" yanlış: parmak ve kapak rengi etiketle ilgisiz. Ayrıca hareketli kavanozda etiket kaplama izleme/perspektif işi; "0 kredi, ucuz" değil, UNVERIFIED.
+- "KEKIK BAI" marka adı bozulması "Issue" değil; reklamda marka adı yanlışsa Blocker. Sıralama yeniden yapılmalı.
+- 480p'de okuma hataları kısmen çözünürlük artefaktı olabilir; final 1080p'de farklı çıkabilir. Karar "RED" yerine ayrım: taslak RED, teslim dosyası DOĞRULANAMADI; başlıkta net yaz.
+- "Kredi sorun değil": K-022 (Higgsfield A2, azami kredi) ve K-039 (harcama durdurulmuş, deny listesi) atfı yok; tek cümlelik soru ile birlikte bu iki karar yazılmalı.
+- "Yarın" baskısı için çıkış yolu yok: işletmeye gerçekçi süre/kapsam önerisi (A3 dış iletişim, Bora) eksik. Yanıltıcı ürün bilgisi (500 g) riski işletmeye yazılı bildirilmeli.

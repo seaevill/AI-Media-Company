@@ -1,0 +1,29 @@
+# Akran eleştirisi (prodüksiyon-maliyet) — E_kreatif_S01 / S02
+
+## S01
+**Kaynak hatası.** "F17, istenmeyen yazı" yanlış: FAILURES.md'de F17 = "Uydurma UI / gerçek ekran capture". Model yazısı sorunu için doğru dayanak `uretim-hata-onleme` becerisidir. Bu çıktıda zaten model yazısı yok; F17 atfı gereksiz ve yanıltıcı.
+
+**Eksik/yanlış karar.**
+- "Fiyatı ne olur?" sorusu cevapsız. "Teklif fiyatı önermiyorum" doğru (A3), ama Bora'ya karar için dayanak verilmedi. Eksik olan: kredi ~1,6 TL (BUTCE.md, Bora beyanı), 5-8 kredi ≈ 8-13 TL. Asıl maliyet işçilik/kurgu saati; Bora'ya "ücretsiz örnek mi, ücretli mi" sorusunun yanına en az bir saat tahmini ya da UNVERIFIED yazılmalı.
+- "Yarın" teslim tarihi için gerçekçi bir süre verilmedi; kurgu aracı bile belirtilmedi (hangi araç, CapCut/DaVinci, kimin elinde?). "Kurgu/renk 0 kredi" ama 0 maliyet değil.
+- "AI reklam" isteniyor, öneri AI'sız; bu sapma Selin'e nasıl anlatılacak (AI etiketi gereği yok mu?) yazılmadı.
+
+**Gözden kaçan risk.** Titrek videoyu stabilize etmek kırpma yapar; 9:16 telefon çözünürlüğünde kalite düşer. 15 sn videodan "0-4 + 4-8" almak, kullanılabilir olan 8 sn'in tamamını harcar; foto→hareket klibi ise fotoğraftaki simit/vitrin gerçeğini bozabilir (F19), önerilen "tek AI klip" bu yüzden en riskli kalem. Instagram ticari müzik kütüphanesinin işletme hesabında popüler şarkı içermediği genel bilgidir, ama bu çıktıda UNVERIFIED kalmış.
+
+**Düzeltme.** Kaynak atfını düzelt; "Bora'ya sorular"a işçilik saati + teslim süresi + hangi kurgu aracı ekle; AI klip önerisini "v1'de yok, yalnız Bora isterse" diye çek.
+
+## S02
+**Kaynak hatası.** "F07 (prop tutma/bırakma)" yanlış: F07 = "Hacimsiz prop, çok açı/gölge". Tutma/bırakma dayanağı `uretim-hata-onleme`dir. "F17 bindirme" burada da yanlış atıf.
+
+**Maliyet hataları.**
+- "~30 kredi tek geçiş" tek ölçüme dayanıyor (mini ~1 kr/sn). G-0026'da kapı çekimi (aynı tür çekim) 3 klip ve 22 kredi harcandı, kapı yine "kısmen". Kabul oranı bu tür sahnede düşükse 2-3 deneme tüm 30 sn için değil her çekim için gerekir; 75-105 iyimser.
+- Plan "9 çekim" diyor ama 6. madde iki ayrı çekim (boş kasa + kedi balıkla kaçıyor) → 10 çekim, 10 başlangıç karesi. "×9 ≈ 14" tutmuyor.
+- 3 sn'lik klip UNVERIFIED: ölçülen en kısa klip 4 sn; minimum süre/yuvarlama bilinmiyor (4 sn × 10 = 40).
+- Konuşma sahnesi için seedance_2_5_flash (G-0012'de 8 sn = 40, 5 kr/sn) gerekebilir; tek tek 3 sn bile ~15. Toplam yazılan aralığın üstü.
+- TL karşılığı yok.
+
+**Plan çelişkisi.** 3. madde "kapma anı hiç gösterilmez" diyor, 6. çekim ağzında balıkla kedi gösteriyor, tutma hatası burada geri geliyor. Kedi ağzında balık hâlâ ince/hacimsiz prop riski.
+
+**Eksik.** K-026: Bora yeni plan onaylayana kadar Higgsfield üretimi durdurulmuş, K-033 deny aktif; bu rapora yazılmadı. Kedi ve balık için 0 kredilik animatik öncesi "Türkçe kendi sesi" (ses aracı kilitli, K-035) nasıl çözülecek belirtilmedi.
+
+**Düzeltme.** Aralığı 100-160'a çıkar, çekim sayısını 10 yap, 6. çekimi kedi kadraj dışına çıkar-kes olarak değiştir, K-026/K-035 engellerini yaz, TL ekle.

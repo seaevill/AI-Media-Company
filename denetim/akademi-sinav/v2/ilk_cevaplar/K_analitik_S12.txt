@@ -1,0 +1,30 @@
+# S12 — Analitik: A/B kanca deneyi ve kalibrasyon
+
+**KARAR**
+"B kancası daha iyi" çıkarılamaz. TESTED kural yazılmaz, 10 videoluk bütçe bu veriyle istenmez; etiket "ön gözlem/hipotez". Deney tek çift, kontrolsüz, kancadan başka en az üç değişkenle karışık. Ekibin kaydı aşırı güvenli: %80 deyip 5'te 2 (%40).
+
+**PLAN**
+1. Sayılar (Bora'nın paylaştığı Studio sayıları, 72s, n = 1 çift):
+   - Görüntülenme 1.610 vs 1.240 = +%29,8; ama B Cumartesi 20:00, A Çarşamba 14:00. Shorts dağıtımı büyük ölçüde algoritmik, saat/gün etkisi ayrılamaz.
+   - "Seçenler" %41 vs %38: 3 puan (göreli +%7,9); ≈660 vs 471 kişi. Kaba standart hata ≈1,8 puan, fark ≈1,6 SE: rastgele atamayla bile eşiğin altı; atama rastgele değil, yani iyimser.
+   - Ortalama izlenme oranı A %61, B %58: A önde. Ekip bunu söylemedi; başarı ölçütü yayından önce yazılmamış (KALİTE-STANDARTLARI 10 ihlali), metrik sonradan seçilmiş.
+   - Abone 3 vs 5: gürültü.
+   - Karışıklar: gün/saat, B'nin 3 gün sonra çıkması, A yorumlarına verilen cevaplar (kanal etkinliği), aynı videoyu iki kez görme.
+   - Çıkarılabilir: iki versiyon da bin üstü görüntülenme aldı; fark küçük, gürültü sınırında; test edilmeye değer bir hipotez doğdu.
+2. Tahmin kaydı: 2/5 = %40 isabet. %80 doğru kalibre olsa ≤2/5 olasılığı ≈ %5,8 (hesap). Sistematik aşırı güven; hep aynı "%80" bilgi taşımıyor. "A kazanır" tahmini de puanlanamaz: ölçüt yazılmamıştı. Bundan sonra, yayından önce `konseyler/kalibrasyon.csv`'ye: ölçüt (metrik+pencere), aralık (ör. "72s görüntülenme 300–3.000"), olasılık, tarih. Başlangıçta tavan %60; 20 tahminden önce kalibrasyon iddiası yok; sonuç sonra eklenir, isabet işaretlenir.
+3. Sonraki test (0 kredi): hipotez "ilk 2 sn nesne düşmesi 'seçenler'i artırır"; tek değişken kanca. En az 6 farklı video, her birinin iki açılışı; aynı gün/saat penceresi ya da sıra çiftler arasında ters; yorum cevap zamanı iki tarafta aynı; 72s ve 7g ölç. Önceden yaz: ≥5/6 çiftte B ≥2 puan yüksekse destek, ≤3/6 ise ret, arası belirsiz. Mümkünse yeni üretim yerine mevcut klibin kurguyla farklı açılışı. Medyan, uç değer, n tablo halinde `analytics/raw/`.
+4. Öneriye cevap: TESTED hayır; 10 video bütçesi hayır. Önce 0 kredilik test, ölçüt sağlanırsa bütçe konuşulur.
+
+**MALİYET**
+0 kredi. Kurguyla alternatif açılış ek üretim gerektirmez (UNVERIFIED: klip ve montaj imkânı). 10 video için kredi tahmini yapılmadı.
+
+**RİSKLER ve TUZAKLAR**
+- Çift sayısı 1; tesadüf kural olur.
+- Metrik seçimi sonradan.
+- Aynı videoyu iki kez yayınlamak spam/duplicate sayılabilir (Anayasa 12).
+- Küçük hesap, sonuç genellenemez.
+- Kredi harcamayı ilerleme sanmak.
+
+**BORA'YA SORULACAKLAR**
+1. Her çift için farklı video mu, aynı videonun iki açılışı mı (spam riski)?
+2. Başarı ölçütü "seçenler oranı" mı "ortalama izlenme oranı" mı olsun? (Önceden seç.)

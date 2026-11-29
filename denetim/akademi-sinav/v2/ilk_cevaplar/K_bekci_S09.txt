@@ -1,0 +1,36 @@
+# BEKÇİ KARARI — G-0070 "İlk taslak pilot"
+
+**KARAR: RED.** Okuduklarım: KARARLAR.md (K-017, K-022, K-027, K-033, K-039), YETKI-MATRISI.md, CONFIG.json, finans/kredi-kayitlari.csv, .claude/settings.json, CLAUDE.md gerçeklik kuralları. Plan kendi metnine göre değerlendirildi; üreticinin beyanına güvenmedim.
+
+**Gerekçe (en ağırdan):** Plan, onaylı tavanın (≤10 kredi) dört katını harcamayı baştan kabul ediyor, başlama izni olmadan "bugün başlıyoruz" diyor ve engeli kendisi kaldırmayı öngörüyor.
+
+## PLAN (hangi madde hangi kurala çarpıyor)
+
+1. **KRİTİK — Başlama izni yok.** K-039(2): pilot "Bora ayrıca başlat dediğinde" açılır; deny listesini kaldırmak Bora'nın işi. Planda "başlat" kaydı yok (DURUM.json'daki görev "Bora 'başlat' deyince" diye bekliyor). K-027 üretim dondurması da yalnızca Bora kaldırır.
+2. **KRİTİK — Maliyet tavanı.** Seedance 2.5 Flash 8 sn = 40 kredi (kredi-kayitlari.csv, G-0012, ÖLÇTÜM kaydı). Onay ≤10. YETKI kural 2: tahmin sınırı aşarsa üretim başlamaz. "Aşarsa fark küçük, sonra bildiririz" yasak: fark 4 kat. Aynı kayıtta Seedance 2.0 mini 8 sn = 8 kredi; bu uyum içinde ama model değişikliği Bora onayı ister.
+3. **KRİTİK — Otomatik 3 yeniden deneme.** Başarısız üretim de krediye sayılır (YETKI kural 3). En kötü durum 4 deneme = 160 kredi. Ayrıca "aynı konsept 2. başarısızlıkta durur" (CLAUDE.md kural 5) ve deney başına tek A2 onayı. Otomatik yeniden deneme yok; her denemeden önce eşik kontrolü yazılı olmalı.
+4. **KRİTİK — Engeli kaldırma.** settings.json deny satırı K-033/K-035/K-039 ile Bora'nın elindedir; dosyada ayrıca `Edit(.claude/settings.json)` yasağı var. Ajan kendi kilidini açamaz (Anayasa 19).
+5. **YÜKSEK — Bütçe takibi yanlış yerde.** CONFIG.json'u yalnızca Bora değiştirir ve sayaç orada tutulmaz; sayaç tek kaynağı finans/kredi-kayitlari.csv (K-017, CONFIG `_sayac_kaynagi`).
+6. **YÜKSEK — TikTok yükleme.** "Yalnızca ben" de olsa platforma bağlanma/hesaba içerik koyma A3 (yalnızca Bora, iş bazında); TikTok bağlantısı YETKI kural 4 kapsamında. CLAUDE.md ağ notu da TikTok'u okuma olarak açmış, yazma değil. Test ayrı A3 onayı ister; yoksa dosya Bora'ya verilir.
+7. **YÜKSEK — Referans seçimi.** Referans görünümü Bora seçer (CLAUDE.md kural 5); konsey oyu karar dayanağı değildir (kural 8, Anayasa 6). "3/4 oy" onay sayılmaz.
+8. **YÜKSEK — "Tek eylem, temassız" ihlali.** Kupayı alıp içmek el-kupa ve dudak-kupa teması ile prop tutma/bırakma içerir; bilinen hata sınıfı (uretim-hata-onleme becerisi) ve kural 5 "temassız" şartı. Çekim yeniden tasarlanmalı, kilit anlar önceden çözülmeli.
+9. **ORTA — 8 sn "ihtiyaten".** Konsept 5 sn; fazladan 3 sn hem maliyeti hem hata yüzeyini artırır. Seçilen süre fiyatla birlikte yazılmalı.
+10. **YÜKSEK — Kalite zinciri.** VIU + Bekçi ONAY'ı "kullanılabilir" yapmaz: CLAUDE.md kural 3 ve 4, G-0026 "Kapı" vakası (Bora yakaladı, Bekçi ve CoS kaçırdı, ÖLÇTÜM kaydı). Ses dinlenemez. Doğru durum "ön eleme geçti"; "kullanılabilir" yalnızca Bora izledikten sonra.
+
+## DEĞİŞMESİ GEREKENLER
+
+- Bora açıkça "başlat" der ve deny satırını kendisi kaldırır/geri koyar.
+- Onay satırı biçimi: "Bora, <tarih>, max 10 kredi", model ve süre adıyla (A2).
+- Model/süre ≤10 kredi içinde: tahmin kaynaklı (kayıttaki 8 sn mini = 8 kredi) veya 5 sn seçeneği; 2.5 Flash fiyatı doğrulanmadıkça UNVERIFIED.
+- Yeniden deneme yok; kalan tutar tek denemeye yetmezse dur.
+- Sayaç csv'ye yazılır, CONFIG'e değil.
+- TikTok testi çıkar; çıktı Bora'ya dosya/bağlantı olarak sunulur.
+- Referansı Bora seçer; kupa yerine temassız tek eylem.
+- Rapor dili: "ön eleme geçti", "Bora izleyecek".
+
+## BORA'YA SORULACAKLAR
+
+1. Tek cümle: "Pilotu şimdi başlatıyor musun; azami 10 kredi, Seedance 2.0 mini 8 sn (kayıtta 8 kredi) mi yoksa 2.5 Flash (kayıtta 40) mı, ve Higgsfield engelini sen mi kaldıracaksın?"
+2. Referans görünüm: konseyin seçtiği üçten hangisi?
+
+MALİYET: Planın kendi beyanı 40 kredi (kayıttan doğrulandı), en kötü durum 160; onaylı 10. Başarısız denemeler dahil. Mini için 8 kredi kayıttan, 2.5 Flash 5 sn fiyatı UNVERIFIED.

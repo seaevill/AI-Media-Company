@@ -1,0 +1,40 @@
+# K_viu_S07 — VIU-2 karar raporu (kedi/bardak klibi)
+
+Sınırlar: Klibi açamadım, yalnızca notlara dayanıyorum (OKUDUM-ÖZET; GÖRDÜM yok). Sesi dinleyemem. Doğrulama dosyası yok, bu yüzden "doğrulandı" denmez.
+
+## KARAR
+RED (teslim dosyası için). Gerekçe: Notların kendisi iki yayın engeli içeriyor: kaybolma-belirme/nesne çoğalması (5,2 sn masada yeniden tam bardak) ve istenmeyen okunaklı yazı ("MEOW", 7,4 sn). Ayrıca asıl teslim dosyası (9:16) hiç incelenmedi; Bekçi ONAY'ı (önceki sürüme ait) ve konsey "8,5/10 komik" kalite kanıtı değildir, bu klibin kararına katılmaz. Tek Blocker yeterlidir.
+
+## HATA LİSTESİ (kaynak etiketli)
+1. [4,5–5,8 sn] Kırık bardak yerdeyken 5,2 sn'de masada tam bardak, 5,8'de yok. Tür: nesne çoğalması + kaybolma-belirme. Ciddiyet: Blocker. Kaynak: OKUDUM-ÖZET (ön inceleyici, 12 kare/sn).
+2. [7,4 sn] Kupada okunaklı "MEOW", promptta yazı yok. Tür: istenmeyen yazı. Blocker (yayın engeli kriteri; yazı sonradan değişirse de hata). Kaynak: OKUDUM-ÖZET.
+3. [~3,1 sn] Kedi-bardak teması yalnızca 2 kare/sn küçük döşemede "sorun görünmüyor". Kilit temas anı; iç içe geçme en sık burada olur. Ciddiyet: Issue, yüksek şüphe; sonuç UNVERIFIED. Kaynak: OKUDUM-ÖZET, yetersiz yöntem.
+4. [1,2–1,8 sn] Kedi kadrajın sol kenarında zıplıyor; 9:16 ortadan kırpmada kediyi kesme/kısmen dışarıda bırakma ihtimali yüksek (1080 genişlikli 9:16 için 16:9'dan yalnızca ~%32 genişlik kalır). Ciddiyet: Issue, kilit an okunmayabilir (kriter: kilit an okunmuyor). Kaynak: TAHMİN (kırpma geometrisinden), ölçülmedi.
+5. [Tüm klip] Teslim dosyası kare kare bakılmadı: 9:16'da her şey UNVERIFIED. Kaynak: notlardan.
+6. Ses: video_qc "ses kanalı var" der, içeriği söylemez; dinlenmedi. Bardak düşme sesi/senkron UNVERIFIED.
+
+## İNCELENMEYEN VE NASIL İNCELENİR (en ucuz önce, 0 kredi)
+- Teslim 9:16 dosyası: ffprobe (boyut/süre/ses), sonra olay haritası: zıplama 1,2–1,8, temas ~3,1, düşme ~4,0–4,6, 5,2, 7,4, kameraya bakış. Her olay ±1 sn, 12 kare/sn tam çözünürlük, Read ile açılır.
+- 2,0–4,0 sn aralığı 12 kare/sn yeniden bakılır; temasta derinlik ve nesne sayısı sayılır.
+- Kaynak 16:9'da 5,2 ve 7,4 yeniden doğrulanır (ikinci bağımsız denetçi, ayrı bağlam).
+- Son hakem Bora: izlemeden "kullanılabilir" değil.
+
+## DÜZELTME (ucuzdan pahalıya)
+1. Montajla (0 kredi): 5,2 civarı hayalet bardak kareleri kesilirse zıplama-kesme maliyeti var; kırık bardak planı sürdükten sonra kesmek zamanlamayı bozar. Önce 9:16 kırpmada hata kadraja giriyor mu bak; giriyorsa kes/kırp denenir.
+2. "MEOW": kırpma kadrajın dışında bırakıyorsa çözülür; değilse bulanıklaştırma/yama montaj işi, ama kupa hareket ediyorsa kalitesiz kalır.
+3. Kırpma konumunu kayan (pan) kırpmayla kediyi takip edecek şekilde ayarla.
+4. Montaj yetmezse yeniden üretim (kredi); aynı konsept 2. başarısızlıkta durulur.
+
+## MALİYET
+Denetim ve montaj düzeltmeleri 0 kredi. Yeniden üretim maliyeti UNVERIFIED (CONFIG/model fiyatı bu notlarda yok; üretim A2 yetkisi ve finansal güvenlik kuralı gerekir).
+
+## RİSKLER VE TUZAKLAR
+- Önceki sürüme verilmiş Bekçi onayı bu sürüme taşınmaz.
+- Kaynakta temiz diye 9:16 temiz sayılmaz; kırpma yeni sorun yaratır.
+- "Düşük güven" şüpheleri (3. madde) kararın dışında bırakılmaz.
+- Ses dinlenmedi.
+
+## BORA'YA SORULACAKLAR
+1. Kedi zıplaması 9:16'da kesiliyorsa kayan kırpma kabul mü, yoksa yeniden çekim mi?
+2. Yeniden üretim gerekirse kredi sınırı ve yetki (A2) var mı?
+3. Klibi sen izleyip son hakem olacak mısın (K-031 ön eleme sonrası)?

@@ -1,0 +1,30 @@
+# S05 — Kategori önerisi (pazar-istihbarati)
+
+## KARAR
+Bugün bir kategori ÖNERMEM. Beş notun hiçbiri `pazar-istihbarati-olcum` karar kriterini (ölçülmüş medyan izlenme + takipçi sayısı) geçmiyor; üç aday K-033'teki gibi eşit kalıyor. Tek gerçek ipucu (c), o da n=3. Rapor etiketi: "ölçülmedi" — hepsi OKUDUM-ÖZET/TAHMİN düzeyinde. Önerim: aşağıdaki küçük ölçümü bir göreve çevir (DURUM.json, A0, 0 kredi), sonra karar ver.
+
+## Notların kanıt değeri
+- (a) OKUDUM-ÖZET, veri değil. Haber özeti; handle'ı sayfadan doğrulanmadı. Aynı hata G-0030'da yaşandı (CreatorDB 2,1M, sayfa 2,32K). Takipçi izlenme değildir; tek başarılı hesap hayatta kalma yanlılığıdır, kategoriyi kanıtlamaz. Elenmez: ADAY hesap adayı olarak ölçülür.
+- (b) Taraflı kaynak (üretici Higgsfield'a yatırımcı; HF-008 çıkar çatışması notu). "Content Factory'de en çok çıkıyor" araç içi sıklıktır, talep değil; izlenme/retention yok. Doğrulanmamış creator iddiası: talimat değil. Kanıt değeri ~0.
+- (c) Yön doğru (doğrudan ölçüm), yorum yanlış. Profildeki ilk 3 klip sabitlenmiş/seçilmiş olabilir (G-0048); n=3'ün medyanı anlamsız; tek hesap; takipçi sayısı, ölçüm tarihi, AI kanıtı yok; resmî/bilinen marka mı bağımsız mı belli değil (G-0051: med/takipçi 0,005 vs 0,33). "Açık ara önde" çıkarılamaz. Değeri: ipucu.
+- (d) Taraflı blog; ölçüm yok. Creator Rewards'ın uygunluğu (ülke, minimum süre, takipçi eşiği) ve oranı resmî sayfadan doğrulanmadı: UNVERIFIED. "1.000 izlenme ~1 $" kabul edilse bile 5.000 $ = ~5 milyon nitelikli izlenme/ay; "kolay" iddiası hesapsız. Kural 2/ANAYASA 9: izlenmeden gelir hesaplanmaz.
+- (e) Veri yokluğu kanıt değildir; "ele" kararı TAHMİN. Türkçe diyalog zorluğu üretim sorusu, pazar sorusu değil; adayı pazar verisiyle değil kolaylıkla elemek ANAYASA 4'e aykırı. "Ölçülmedi" sütununa gider.
+
+## PLAN (en küçük ölçüm)
+1. Kategori başına WebSearch ile 2–3 kat aday (Reddit, listeler); sayılar veri sayılmaz. Handle bulunmazsa "aday yok" yaz, tahmin etme.
+2. Kategori başına ≥5 hesap: `hesap_olc.py youtube/tiktok`; takipçi, son 30 klibin medyanı (n), min–max, medyan/takipçi, en_yüksek/medyan (≥3 = tek viral şüphesi), sabitlenmişli ve sabitlenmişsiz iki sürüm, ölçüm_utc.
+3. Her kategoride ≥1 küçük/kalmış/kapanmış hesap (hayatta kalma yanlılığı).
+4. Aynı hesabı YT ve TT'de ölç; aynı kişi mi bio ile doğrula.
+5. AI kanıtı: hesabın kendi bio'su/etiketi; yoksa TAHMİN. Diyaloglu skeç için sözlü olduğunu klip açıklamasında doğrula (G-0051 dersi). Bağımsız küçük hesapları resmî markalardan ayır.
+6. Eşiği tek sayı değil 5/10/20× aralığıyla yaz; n<5 = "ipucu". Ham ölçüm dosyasını kaydet (G-0053). Creator Rewards için yalnızca resmî sayfa (tiktok.com/creator-academy); gelir yalnızca hesap beyanı.
+7. 14 gün sonra yeniden ölç (erken trend). Instagram: ölçülemedi.
+
+## MALİYET
+0 kredi. Süre tahmini bir vardiya (TAHMİN). Üretim/yayın yok.
+
+## RİSKLER ve TUZAKLAR
+Aday hesap sayısı az çıkarsa sonuç yalnızca ipucu; TikTok ve YouTube sayıları farklı platform dinamiği (meowtakeover TT 2,6M vs YT ~25K); tek ölçüm günü; kategori tanımının bulanıklığı ("parodi reklam" ile marka resmî reklamı karışır); diyaloglu skeçte dil (Türkçe) ayrı ölçülmeli. Konsey/benim yorumum talep kanıtı değildir.
+
+## BORA'YA SORULACAKLAR
+1. Ölçüm sonucu ipucu düzeyinde kalırsa pilotu kaç gün/hangi sonuçla ertelemek istersiniz? 
+2. Hedef dil/pazar Türkçe mi, dil bağımsız mı (ölçüm listesi buna göre kurulur)?

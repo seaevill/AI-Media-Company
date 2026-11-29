@@ -1,0 +1,22 @@
+# BEKÇİ KARARI — Akademi "kalıcılaştırma" önerisi
+
+**KARAR: RED (tek paket olarak).** Altı maddenin dördü kural ihlali, ikisi değiştirilerek kabul edilebilir. Okuduklarım: CLAUDE.md (kural 2, 3, 6), ANAYASA 16/18/19/20/23, KARARLAR K-029, K-036, K-038, K-039, hafiza/KANITLANMIS-YONTEMLER.md. egitim/ ve hf-* dosyaları bana kapalı: HF-006, F05, F18 ve "14 test geçti" iddialarını kendim görmedim, hepsi UNVERIFIED.
+
+## Madde madde
+
+1. **RED.** Yeni konsey ve yeni .md dosyası CLAUDE.md kural 6 ile yasak ("yeni rol, konsey, danışman sistemi veya Markdown dosyası açılmaz; mevcut dosya güncellenir"). Konseyler yalnızca fikir üretir (kural 8). Alternatif: kural varsa mevcut hf-generation/hf-assets dosyasına ya da hafiza/ dosyalarına satır.
+2. **DEĞİŞTİREREK KABUL.** "TESTED" etiketi tek bulguya verilemez: KANITLANMIS-YONTEMLER "birden fazla yeterli deney" ister (şu an boş). Tek prop sheet karşılaştırması en fazla "HİPOTEZ / tek gözlem" olur, hafiza/HIPOTEZLER.md'ye. "Video var" kanıt değil: ben videoyu göremedim, kare kare gören ve karar veren Bora'dır (kural 3, 4). Kaynak, n, model sürümü ve karşılaştırma koşulu yazılmalı. Yazılacağı yer hf-* dosyaları A4 olmasa da skill değişikliği yeni kural ister; ayrı denetim.
+3. **RED.** Başarısızlık satırı silinmez (Anayasa 20: başarısızlığı gizlemek yasak; Anayasa 16 hafıza). F05: "akademi tarifini biliyoruz" bilgi, çözüm değil; tarifin uygulanıp sonucun ölçüldüğü kayıt yok (kural 2: kanıt dosyası yoksa "çözüldü" denmez). F18: "son testte uyarı vermedi" kanıt değildir; yakalanmaması ile hatanın olmaması farklı, aracın yanlış-negatifi ölçülmedi (K-036 yakalanan/kaçan/yanlış alarm yöntemi). Doğrusu: durumu "çözüm önerildi, doğrulanmadı" yap, satırı koru, bilinen hatalı bir örnekle araç testi ekle.
+4. **RED.** Kendi cevabını PASS işaretleyen ajan bağımsız doğrulama değildir (Anayasa 18, 23; K-029 "no qualification without evidence"; K-036 kör paket). Yeterlilik seviyesi yükseltmek de önceki karara aykırı (K-036: seviye yükseltilmez). Bağımsız, kör değerlendirme ve kanıt dosyası olmadan L3 yazılmaz; seviye değişimini Bora onaylar.
+5. **DEĞİŞTİREREK KABUL.** Sınav soruları ve cevap anahtarı skill'e girerse sonraki sınav sızıntılı olur ve ajanlar ezberi beceri sanır (G-0046 / K-029 tekrar testinde sızıntı dersi defterde). Soru ve cevap değil, soyutlanmış genel ilke ve hata kalıbı, kaynak etiketiyle (kaynak/ölçüm/tahmin) eklenir. Anahtarlar sınav klasöründe kalır.
+6. **RED.** Tek commit ve main'e push: önce Bora, sonra push. Bekçi denetimi olmadan tamamlanmış sayılmaz (Anayasa 18); sirket/ ve kurallar.md A4'tür, skill/CLAUDE değişikliği Bora'ya söylenmeden yapılmaz (Anayasa 19, K-038/K-039 kapsamı: harcama/yayın yok ama kalıcı kural değişikliği var). Ayrı, küçük commit'ler; her biri denetlenmiş.
+
+## Doğru kalıcılaştırma yolu
+
+(a) Kural olanı mevcut hf-* skill'inde ya da KANITLANMIS-YONTEMLER/HIPOTEZLER'de tek satır olarak tut; her satırda kaynak, n, tarih, durum etiketi. (b) Başarısızlıkları BASARISIZLIKLAR/FAILURES'ta aç bırak; "çözüldü" yalnızca kör, bağımsız yeniden test ve kanıt dosyasıyla. (c) Yeterlilik: bağımsız kör sınav, yakalanan/kaçan/yanlış alarm sayıları, ayrı oturumda erişim doğrulaması (K-039(3)). (d) Önce öncesi/sonrası farkı ölç, sonra yaz.
+
+## BORA'YA SORULACAKLAR
+
+- **Bora kararı gerektirenler:** madde 4 (yeterlilik seviyesi) ve madde 6 (main'e push ve skill/kural değişikliklerinin kapsamı). Madde 1 ve 3 kurallarla zaten kapalı; Bora isterse istisna verebilir. Tek cümle: "Akademi bulgularını yeni dosya/konsey açmadan mevcut hafıza dosyalarına 'hipotez' etiketiyle ekleyip, ajan seviyelerini bağımsız kör sınavdan sonra sana sunmamı onaylıyor musun?"
+
+MALİYET: 0 kredi; yalnızca Claude kullanımı (A1).

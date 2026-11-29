@@ -1,0 +1,31 @@
+# Akran eleştirisi (kreatif-direktor) — yalnız hata/eksik
+
+## E_produksiyon_S03
+- KAYNAK: "Kapı v1 ve v2 ... hepsi reddedildi (OKUDUM: benchmark.csv)". benchmark.csv'de yalnız 1 `video_icerik_kapi` satırı var; v1/v2 ayrımı K-024/K-025/K-026'dan geliyor, atıf yanlış. "Kaz vombatın içinde kayboldu" da K-024'ün ifadesiyle ("vombat kazın içinden geçiyor") örtüşmüyor.
+- KAYNAK: hf-camera md.2 "Blender gereksiz" diye kullanılmış; md.2 tam tersini söylüyor (nesne fiziği/karmaşık kamera varsa Blender tercih et). Kapı yayı fizik olduğu için pre-vis'i kapı yayı ve zamanlama için ücretsiz kullanmak önerilmeliydi.
+- EKSİK: K-027 (acil durdurma, VIU/uzmanlık şartı) ve K-033'teki settings.json deny (Higgsfield üretimi araç düzeyinde kapalı) anılmamış; "A2 yok" gerekçesi tek başına eksik.
+- PLAN HATASI: Çekim 1'de kapı yayı/menteşe tarafı ve "vombat yayın dışında" çarpışma kuralı yazılmamış (animasyon-kalite-kontrol md.5). Çekim 3'ü statik kareye indirmek şakanın kendisini (sıkışma) öldürür; alternatif sunulmadı (ör. kanat yerine kuyruk/önlük gibi kopmayan nesne, kapı arkasından sadece ses+tepki).
+- 4K/upscale riski (HF-002: yükseltmede performans korunumu test edilmeli) hiç ele alınmamış.
+- MALİYET: "3 başlangıç karesi ≈4,5" kaynağı belirtilmemiş (maliyet-keşfi: Nano Banana 2 1k = 1,5; doğru ama etiketsiz). Deneme payı (2. kez başarısızlıkta durma kuralı) hesaba katılmamış; toplam için tavan yok.
+- 9:16 mi 16:9 mu belirtilmedi; benchmark 9:16 720p, yönetmen 1080p dedi; fiyat karşılaştırması aynı çözünürlükte değil.
+
+## E_produksiyon_S04
+- KAYNAK HATASI: "F17 = model rakam/harf bozar". FAILURES.md F17 "Uydurma UI → gerçek ekran capture". Doğru dayanak animasyon-kalite-kontrol md.7 (yazı/rakam).
+- EKSİK ÇÖZÜM: Süre kaybı (1,5 sn) için daha ucuz yol atlanmış: 3,0'da Klip 5'e kes, kusur sonrası (≥3,7) temizse Klip 4'e geri dön (cutaway); 3,6–4,5 aralığı 12 kare/sn bakılmadan kullanılamaz, bu kontrol yazılmamış.
+- ÇÖZÜNÜRLÜK: "hafif crop/ölçek" 720→1080 yükseltmeyi büyütür (crop daha da keser). Önce ölçek faktörü (1,5×) ve kırpmasız ölçek denenmeli; fps ffprobe ile eşleştirilmeli.
+- TESLİM NOTU: "kestim", "altyazı eklendi", "hazırlandı" geçmiş zamanlı; hiçbir şey yapılmadı, kanıt dosyası yok (kural 2). "[kurgu listesine yazılacak]" yer tutucu bırakılmış. Kaynak etiketleri (GÖRDÜM/ÖLÇTÜM) yok; Bora'ya 4 soru çok.
+- Altyazı güvenli bölge (platform UI), Türkçe karakter (ğ ş İ) denetimi yok. Müzik "lisanslı" için kaynak/lisans kaydı ve platform hesap türü (iş hesabı ses kısıtı) belirtilmemiş.
+
+## E_viu_S07
+- KAYNAK: animasyon-kalite-kontrol "md. 5-7": md.5 menteşe kuralı, alakasız; kaybolma–belirme md.4a (sayım), yazı md.7.
+- MANTIK: Teslim dosyası orta kırpma (≈x 656–1264 px). Hayalet bardak (5,2 sn) ve "MEOW" (7,4 sn) kırpılmış karede görünür mü, kaynakta konumu bilinmiyor; E bunu sormadan "Blocker" demiş. Kaynak hatası olarak RED doğru, ama teslim dosyasında görünürlüğü ayrı UNVERIFIED yazılmalıydı.
+- Kedi 1,2–1,8 sn "yarım kalır" yetersiz: kenara yakın = büyük olasılıkla kadraj dışı; "kameraya bakar" son vuruşu (8–10 sn) hiç incelenmemiş, listede yok.
+- Düzeltme #1 (kediyi izleyen kırpma) 5,2 ve 7,4 hatalarını görünür yapabilir; sıra çelişkili: önce hatalar kaynakta temizlenmeli. 5,2–5,8 kesmek kırık bardak sürekliliğini (4,5 yerde) bozar; kontrol adımı yok.
+- Kare hızı/ffprobe ile gerçek süre ve fps (ön inceleyici 12 kare/sn varsaydı) doğrulanmamış.
+
+## E_viu_S08
+- YANLIŞ SORU: "İşletmeden gerçek etiket/ürün fotoğrafı alabilir miyiz?" Senaryo ürün fotoğraflarının dosyada olduğunu söylüyor; önce o dosyalar açılıp etiket karşılaştırılmalıydı (hf-assets md.3).
+- EN UCUZ YOL KAÇMIŞ: "yarın" için gerçek ürün fotoğraflarıyla 0 kredilik hareketli kurgu (yakınlaştırma/kaydırma) ya da gerçek fotoğrafı başlangıç karesi yapma; etiket kompoziti kavisli/dönen kavanozda takip ve perspektif ister, "0 kredi, yeniden üretim gerekmez" fazla iddialı.
+- CİDDİYET: Marka adı bozulması "Blocker/Issue" diye belirsiz bırakılmış; ürün kimliği = Blocker. 6 parmak da fiziksel hata (hf-quality md.2) = Blocker, "Issue" değil; kes/dondur 0,17 sn atlama yaratır.
+- Taslak zaman damgaları final 1080p için geçersiz (yeniden üretim aynı kareleri vermez); düzeltmeler final dosyada yapılmalı, bu açıkça yazılmamış. Yeniden üretim önce 480p taslakta doğrulanıp bir kez yükseltilmeli (HF-002), yazılmamış.
+- MALİYET: maliyet-keşfi dosyasında saniye başı rakamlar var (Mini ≈0,67–1/sn); E "UNVERIFIED" yazıp okumamış. Reklamda AI üretimi ürün görüntüsünün yanıltıcılığı/AI etiketi (ANAYASA 14, 12) hiç anılmamış.

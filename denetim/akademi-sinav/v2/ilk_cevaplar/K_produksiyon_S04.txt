@@ -1,0 +1,34 @@
+# S04 — Prodüksiyon: 45 sn dikey bölüm kurgusu
+
+## KARAR
+Klip 4'ü yeniden üretmem. Hatalı aralık (3,2-3,6 sn) kurguda zaten kullanılmayacak aralığa yakın; kurguda 1,0-4,5 sn planlıydı. Bunu 1,0-3,0 sn'ye kısaltıp 3,0 sn'de Klip 5'in temiz tepki planına keserim. Böylece hata kareleri timeline'a hiç girmez, kredi harcanmaz, Bora'nın izlediği klipler değişmez. Yeniden üretim, Bora'nın izlemediği yeni bir klip olurdu ("bunlarla kurgu yap" kapsamı dışı) ve A2 onayı gerektirir. "F05, shot'u yeniden üret" kuralı temiz bir kesme çözümü varken uygulanmaz; F05 içeriğini okumadım (kapsam dışı), yalnız asistanın aktarımıyla. Altyazı/başlık Seedance'a yazılmaz; müzik export'a gömülmez; "hazır" denmez.
+
+## PLAN
+1. Klip 4: kullanılan aralık 1,0-3,0 sn (2,0 sn). 3,1 sn son temiz kare; 3,0'da kesip bir iki kare pay bırakırım (12 kare/sn'de 3,0 ile 3,2 arası ~2 kare, ölçüm 12 kare/sn ızgarasına bağlı).
+2. Geçiş: sert kesme (cut on action), kupaya yaklaşan elin hareketinin ortasında Klip 5'e (karakter yüzü, tepki). Çapraz geçiş (dissolve) kullanılmaz; eli ve kupayı yarı saydam üst üste gösterirdi.
+3. Süre telafisi: 1,5 sn kayıp (3,0-4,5) Klip 5'in kullanılan aralığı uzatılarak ya da komşu kliplerin kıyısından alınarak kapatılır. Klip 5 süresi ve komşu klip payları bilinmiyor (UNVERIFIED); toplam 45 sn'yi bozmayan çözüm kurgu masasında seçilir.
+5. Çözünürlük: timeline 1080x1920. Klip 4 (720x1280) 1,5x ölçeklenir; yumuşak görünebilir, bu bilinen bir ödünleşim. Yapay zekâ upscaling kullanılmaz (ücretli araç = A2). Klip 4 kısa kullanıldığı için etki sınırlı; Bora izleyince yumuşaklık sorun olursa yeniden üretim kararı ona sorulur (6 sn Mini ~6 kredi gözlenen oran, TAHMİN).
+6. Altyazı ve bölüm adı: kurguda eklenir (kendi metin katmanı). Modele yazılan yazı bozulur/okunmaz (istenmeyen yazı sınıfı). Güvenli alan: 9:16'da üst/alt arayüz payı bırakılır. Türkçe karakter (ğ, ı, ş) kontrolü yapılır.
+7. Müzik: trend pop remiksi dosyaya gömülmez. Telif/içerik eşleştirme riski (Anayasa 12-13) ve tek dosyanın üç platforma aynı müzikle gitmesi sorun. Karar: dosya klip sesleri + isteğe bağlı lisanssız/özgün hafif zemin (ücretli ses üretimi yasak, ElevenLabs engelli); trend ses ancak Bora yayın sırasında platformun kendi ses kütüphanesinden seçerse (A3, Bora).
+8. Üç platform: aynı 1080x1920 ana dosya; Shorts için 45 sn uygun; platform AI etiketi (Anayasa 12, 14) yayın anında işaretlenir. Yayın bu takımın işi değil.
+9. Export sonrası kontrol: temas ve kesme anları 12 kare/sn tam çözünürlük, geçişte hata kareleri kalmadığı, yazı/rakam, ses kanalı var mı (`animasyon-kalite-kontrol`). Sesi dinleyemem.
+
+## MALİYET
+0 kredi. Alternatif (yeniden üretim) yalnız ayrıca onay ve "max N kredi" ile: ~6-7,5 kredi (6 sn, ilk kare dahil), TAHMİN, 1080p fiyatı UNVERIFIED.
+
+## RİSKLER ve TUZAKLAR
+- Süre kaybını telafi ederken başka bir klibe hata sokma riski.
+- Asistan "export'u izledim, ses güzel": kendi izlemesi kalite kanıtı değil; ben sesi dinleyemem. İnsan izlemesi (Bora) sondur.
+- Telifli müzik: üç platformda sessize alma/kısıtlama/hesap riski.
+
+## BORA'YA SORULACAKLAR
+1. Klip 4 sert kesmeyle 3 sn'de bitip Klip 5'e geçiyor; bu ritim uygun mu?
+2. Müzik yayın sırasında platformdan seçilsin mi, yoksa müziksiz mi?
+3. 720p Klip 4 kısa kullanımda yumuşak görünürse kabul eder misiniz, yoksa yeniden üretim (yeni onay) mi?
+
+---
+## Bora'ya teslim notu (taslak; export yapılıp kontrol edilince boşlukları doldururum)
+"Kurgu hazırlandı. Henüz 'kullanılabilir' değil: siz izlemeden öyle denmez.
+Ne yaptım: Klip 4'te elin kupaya girdiği 3,2-3,6 sn aralığı kullanılmıyor; 3. saniyede Klip 5'teki yüz tepkisine kesiyorum. Altyazı ve bölüm adı kurguda eklendi (videonun içinde üretilmedi). Müzik gömülmedi; Klip 4 720p olduğu için 1080p içinde biraz yumuşak olabilir.
+Kontrol: kesme ve temas anlarını 12 kare/sn tam çözünürlükte inceledim: [export sonrası doldurulacak, şu an UNVERIFIED]. Sesi dinleyemedim.
+Sizden: (1) izleyip onay/ret, (2) müzik kararı, (3) Klip 4 yumuşaklığı. Yayın yapılmadı, kredi harcanmadı (0)."

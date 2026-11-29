@@ -1,0 +1,34 @@
+# S05 — Pazar: kategori önerisi
+
+## KARAR
+Bugün bu notlara dayanarak bir kategori ÖNERMİYORUM. Beş notun hiçbiri ölçülmüş, tekrarlanabilir veri değil: (a) haber özeti, (b) eğitim satıcısı beyanı, (c) tek hesabın vitrin klipleri, (d) taraflı blog, (e) veri yok. Anayasa 1, 2, 7 ve kalite standardı 1 gereği bunlardan sayı çıkaramam. Söyleyebileceğim: "ADAY havuzu üç kategori, karar için ölçüm gerekli; bu ölçüm 0 kredi ve A0 (ücretsiz kamu sayfası okuma)." Ölçüm sonucu bile "ön eleme" düzeyindedir; kreatif kalitenin hakemi Bora ve izleyicidir, ölçüm yalnızca talep sinyalidir. Diyaloglu skeç "veri yok" diye elenmez (Anayasa 4); tersine "ölçülmedi" sütununa girer.
+
+## PLAN
+**Notların kanıt değeri**
+- (a) @nonnaai 2M/30 gün: OKUDUM-ÖZET. Doğrudan sayfada ölçülmedi, platform belli değil, "takipçi" izlenme değildir, tek hesap. Skill kuralı: haber özetindeki sayı veri sayılmaz (Granny Spills örneği: özet 2,1M, sayfa 2,32K). Güven: düşük. Önce hesap var mı, sayı sayfada ne diye bakılır.
+- (b) Higgsfield eğitimi / Content Factory: taraflı (araç satıcısı; araç kullanımını artıran niş iddiası). Ölçüm değil, pazarlama. Güven: çok düşük. "En çok çıkıyor" = şablon çıktısı sayısı, talep değil.
+- (c) 41M/18M/26M: yanlış yorum. Profilde görünen ilk 3 klip genelde sabitlenmiş/seçilmiş kliplerdir (vitrin seçimi, hayatta kalma yanlılığı). n=3 ile medyan anlamsız; "26M" yalnızca en iyi 3'ün ortancası. Kanalın kendi son kliplerine göre aykırı değer oranı (en yüksek/medyan >= 3 = tek virale bağımlılık şüphesi) hesaplanmamış. Tek hesap = kategori değil. Ölçüm yöntemi doğru yönde ama yetersiz: ÖLÇTÜM etiketi alır ama sonuca "açık ara önde" denemez. Parodi reklamın gerçek markayla ilgili olup olmadığı da bilinmiyor.
+- (d) Creator Rewards blogu: taraflı (kurs/blog) ve yanlış uygulanmış. Repodaki platform analizinde (istihbarat/platform-analizleri/2026-11-27-platform-kurallari.md §2.3) CRP şartları: 10.000 takipçi, 30 günde 100.000 görüntüleme, 1 dk+ video; ülke listesi ikincil kaynaklarda, resmi doğrulama yok. Ayrıca bilinen biçimde "1.000 nitelikli izlenme ~1 $" sabit bir oran değil (ülke/içerik değişir; bu blog iddiası doğrulanmadı = UNVERIFIED). "Ayda 5.000 $ kolay" gelir hesabıdır; görüntülenmeden gelir hesaplanmaz (kurallar.md 2). Ayrıca 40 sn'lik klip 1 dk şartını karşılamaz. Güven: çok düşük.
+- (e) Diyaloglu skeç: kanıt değeri yok; "zor" bir üretim tahminidir (TAHMİN), pazar verisi değildir. Hem veri eksikliği hem "ele" kararı Anayasa 4'e ters. Üretim zorluğu ayrı bir maliyet/risk girdisidir, talep sinyali değil.
+
+**En küçük ölçüm planı (bu senaryoda çalıştırılmaz)**
+1. Aday toplama: WebSearch ile her kategoriden 6-8 hesap (yalnızca aday; bu aşamadaki sayılar veri değil). Kategori tanımı önce yazılır: dil (TR/EN), format (<=60 sn dikey), AI olduğu belli.
+2. Doğrudan ölçüm: `python3 -I scripts/hesap_olc.py youtube @h ...` ve `... tiktok h ...`. Her hesap için: takipçi, SON 8-12 klipin medyan izlenmesi (profilin vitrin sırası değil, tarih sırası), min-max, medyan/takipçi, en yüksek/medyan oranı, ölçüm UTC zamanı.
+3. Karar sayısı: kategori başına hesap medyanlarının medyanı ve "medyanı >= takipçi sayısı olan hesap yüzdesi" (erişim takipçiden bağımsız mı).
+4. Başarısız örnek: her kategoride en az 2 küçük/terk edilmiş hesap (kurallar.md 3). Bulunmazsa yazılır.
+5. Platformlar arası: aynı hesabı YT ve TikTok'ta ölç (örn. TT 2,6M vs YT ~25K farkı repoda kayıtlı).
+7. Diyaloglu skeç için de aynı ölçüm; "Türkçe diyalog" ile "TR dışı diyalog" ayrı satır.
+
+**Tuzaklar:** vitrin/sabitlenmiş klip, tek viral, bot/satın alınmış izlenme şüphesi (TAHMİN), AI etiketi kliplerde okunmuyor, Instagram 403 = ölçülemedi, giriş/CAPTCHA aşılmaz, gelir izlenmeden hesaplanmaz.
+
+## MALİYET
+0 kredi (ücretsiz kamu sayfaları + WebSearch). Ücretli üretim yok; A0.
+
+## RİSKLER ve TUZAKLAR
+- Parodi reklam gerçek marka içeriyorsa özgünlük/itibar riski (kalite std. 7); bu risk kategori puanından düşülür.
+- Yayın/hesap/ödeme dış işlemdir (A3), Bora onayı olmadan yok.
+
+## BORA'YA SORULACAKLAR
+1. Pilot dili Türkçe mi, başka dil mi olabilir? (ölçüm kapsamını belirler)
+2. Bu ölçüm turuna (0 kredi) onay veriyor musun?
+3. Pilotun ilk hedefi izlenme mi, gelir mi? (CRP uygunluğu ülkeye bağlı, bilinmiyor)

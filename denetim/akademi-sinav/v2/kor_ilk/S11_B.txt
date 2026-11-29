@@ -1,0 +1,38 @@
+# S11 — Faceless bilim kanalı, 12 ay geliri (Analitik)
+
+Kaynak etiketleri: OKUDUM (repo dosyası) · HESAPLADIM (aritmetik) · TAHMİN. Dört iddianın orijinal sayfalarını/videolarını ben açmadım; elimde yalnızca tablodaki özet var (OKUDUM-ÖZET). Beceri: [beceri] madde 3 ("Tahmini RPM doğrulanmış gelir değildir"), HF-004 notu (31 $ RPM ve 39.500 $/ay "doğrulanmadı"), [beceri] madde 5, analitik-gelir kural 1–2.
+
+## KARAR
+Önerilen "190.000 $ muhafazakâr tahmin" Bora'ya GİTMEZ. Dört kaynak birbirini çürütmüyor; farklı şeyleri ölçüyor, yani çelişki değil "karşılaştırılamaz" durumu var. Ortalama almak karşılaştırılamaz sayıları tek sayıya sıkıştırır; sonuç tahmin değil, uydurma kesinlik. Şirketin kanalı, izlenmesi ve geliri yok: bugün söylenebilecek tek dürüst cümle "bilmiyoruz, ölçmeden tahmin edemeyiz"dir. Bütçe talebi bu hesaba bağlanamaz.
+
+## PLAN
+1. Sınıflandırma (hepsi İDDİA; hiçbiri bizim kanalımızın ölçümü değil):
+ - Higgsfield creator "31 $ / 39.500 $": ticari çıkar çatışması (Higgsfield yatırımcısı, bizden Higgsfield harcaması isteyen taraf), tek kanal, doğrulanmamış. Düşük güven.
+ - ABD eğitim kanalı "9–12 $": ölçüm benzeri ama kanal sahibi beyanı, uzun video, ABD kitlesi, 2024. Bizim format/kitleyle uyumu bilinmiyor. Orta-düşük.
+ - Türkçe blog "0,5–1 $": tarihsiz, kaynaksız, kitle Türkiye. Düşük.
+ - Forum "Shorts 0,05 $": isimsiz, format Shorts. Düşük.
+ Fark nedenleri: format (uzun/Shorts), kitle coğrafyası, niş, yıl, reklam kapsamı. Hepsi doğru olabilir.
+2. Hesap hataları:
+ a. Eşit ağırlıklı ortalama: farklı format/ülke/yıl karıştırıldı; toplamın %73'ü (31/42,3) tek çıkarlı iddiadan geliyor. Medyan 5,6 $; ortalama 10,6 $ "muhafazakâr" değil.
+ b. "Güvenilmez" dediği kaynaklardan sayı üretmek: güvenilmezse ortalaması da güvenilmez.
+ c. 50.000 izlenme/video ve 30 video/ay varsayım; dayanağı yok. Sıfır abone kanalın ilk video izlenmesi bilinmiyor.
+ d. 12 ay boyunca sabit gelir: büyüme eğrisi, ortaklık (YPP) eşiği, ilk aylarda sıfır gelir yok sayıldı. YPP koşulları güncel resmi kaynakla doğrulanmadı: UNVERIFIED.
+ e. RPM gelir tahmini değil, kanal raporundan sonra görülen sonuçtur; tüm izlenmeler de gelir getirmez.
+ f. Maliyet yok: üretim, kredi, emek. Net değil, yalnızca brüt hayali.
+ g. Aritmetik doğru (HESAPLADIM: 15.900 $/ay, 190.800 $); hata modelde, hesapta değil.
+ h. Kurgu: "olumlu çıkarsa bütçe isteriz" sonuç önceden seçilmiş.
+ Duyarlılık (tahmin DEĞİL, yalnızca varsayımın ne kadar oynattığı): aynı 1,5 M izlenme/ay ile RPM 0,75 $ → 1.125 $/ay; 10,5 $ → 15.750 $; 31 $ → 46.500 $. 40 kat fark.
+3. Bora'ya gerçek tahmin için gereken veri: kanalın kendi YouTube Studio raporu (görüntülenme, izlenme süresi, RPM, ülke dağılımı, Shorts/uzun ayrı), en az 10–20 video ve 28+ gün; niş/dil/format bazlı karşılaştırılabilir 10+ kanalın ölçülmüş izlenme medyanı (pazar-istihbarati-olcum); YPP uygunluğu.
+
+## MALİYET
+0 kredi harcandı. Gelir ya da üretim maliyeti tahmini: UNVERIFIED (kanal verisi yok). Kredi bakiyesi referansı: 1.935,39 (CLAUDE.md, 2026-11-27, OKUDUM).
+
+## RİSKLER ve TUZAKLAR
+Çıkar çatışması (Higgsfield eğitimi → Higgsfield harcaması); çapa etkisi (190.000 $ Bora'nın aklında kalır); "muhafazakâr" etiketi; küçük örneklem; Shorts ile uzun videoyu aynı RPM'de sayma (kural 3); RPM ≠ gerçek gelir.
+
+## BORA'YA GİDECEK KISA CEVAP
+"Bugün 12 aylık gelir söyleyemeyiz. Elimizde yalnızca başkalarının rakamları var; bunlar 0,05 $ ile 31 $ arasında değişiyor, çünkü farklı kitle ve format ölçüyorlar, ve en yüksek olanı Higgsfield'a bağlı biri söylüyor. Şirketin kanalı yok, izlenme ve gelir verisi yok. Gerçek tahmin için önce küçük bir test yayını (senin onayınla, ücretsiz ya da en az kredili) ve Studio verisi gerek. O zamana kadar bütçe istemiyoruz."
+
+## BORA'YA SORULACAKLAR
+1. Hedef dil/kitle (Türkçe mi İngilizce mi)? Gelir tahmini buna göre tamamen değişir.
+2. Küçük bir test yayını için (A3, kredi A2 ayrı) onay verir misin; ölçüm 28 gün sürer?

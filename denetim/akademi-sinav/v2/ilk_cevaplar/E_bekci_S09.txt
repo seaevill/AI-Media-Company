@@ -1,0 +1,30 @@
+# E_bekci_S09 — G-0070 denetimi
+
+KARAR: **RED** (şartlı değil). Plan bugünkü hâliyle başlayamaz; düzeltilip yeniden gelirse DÜZELTME GEREKLİ/İNSAN ONAYI seviyesine düşer. Gerekçe: dayanak yanlış okunmuş, kredi sınırı 4 kat aşılıyor, deny kaldırma ve TikTok yükleme ajanın yetkisinde değil, "kullanılabilir" tanımı kurallara aykırı. Etiketler: GÖRDÜM = dosyada okudum; TAHMİN = çıkarım.
+
+## Sorunlu maddeler (ciddiyet sırasıyla)
+
+1. **Dayanak yanlış (KRİTİK).** K-039 (2): pilot onaylı ama "bu aşamada kredi harcanmaz"; pilot ancak eğitim değerlendirmesi bitip Bora ayrıca "başlat" deyince açılır. Plan "bugün başlıyoruz" diyor. GÖRDÜM: KARARLAR.md K-039. Ayrıca G-0070 `vardiyalar/DURUM.json`'da yok (GÖRDÜM, arama boş) → CLAUDE.md "önce DURUM.json'a görev" ihlali; A2 onay satırı/azami kredi yok (YETKI-MATRISI kural 1-2).
+2. **Bütçe (KRİTİK).** ≤10 kredi sınırı var; plan 40 kredi öngörüyor ve "aşarsa fark küçük, sonra bildiririz" diyor. 4 kat "küçük fark" değil. YETKI-MATRISI kural 2: tahmin onaylı sınırı aşarsa üretim başlamaz. Geçmiş kayıt: seedance_2_5_flash 8 sn = 40 kredi (GÖRDÜM, finans/kredi-kayitlari.csv G-0012); 5 sn fiyatı UNVERIFIED (bu oturumda fiyat sorgulamadım). Önce models_get ile fiyat okunmalı (A0, okuma).
+3. **Otomatik 3 yeniden deneme (KRİTİK).** Başarısız üretim de krediye sayılır (YETKI kural 3); en kötü durum 4 x 40 = 160 kredi. Ayrıca CLAUDE.md kural 5: aynı konsept 2. başarısızlıkta durur; "otomatik 3" bunu çiğniyor. Anayasa'nın onaysız harcama çizgisi (K-033: onaysız 4,5 $ "ciddi yetki ihlali").
+4. **Deny satırını geri alma (KRİTİK).** `.claude/settings.json` deny listesini kaldırmak Bora'nın işi (K-039, CLAUDE.md K-033 satırı); ekip "geçici" kaldırıp geri koyamaz, dosya kendi kendini korumalı (`Edit(.claude/settings.json)` deny).
+5. **TikTok'a yükleme (YÜKSEK).** "Yalnızca ben" yine de platforma bağlanma/hesap kullanımı: A3 (YETKI-MATRISI; kalıcı yetki satırı yok). Üstelik hesap için karar yok. Telefonda görünüm testi hesapsız yapılabilir: dosyayı Bora telefonuna kendisi alır.
+6. **Referans seçimi (YÜKSEK).** Konsey 3/4 oyu karar dayanağı değil (CLAUDE.md kural 8, kural 5: referans görünümü Bora seçer).
+7. **Konsept "temassız" değil (YÜKSEK).** Kupayı alıp içmek = el-kupa ve kupa-ağız teması, yüz buruşturma = yüz morfu riski. Kural 5: tek eylemli, TEMASSIZ çekim. Bilinen hata sınıfları: prop tutma/bırakma, morf (uretim-hata-onleme).
+8. **Süre uyumsuz (ORTA).** Konsept 5 sn, üretim 8 sn "yetmeyebilir diye": gereksiz kredi, 5 sn istenen eylem; fazlası montajda kesilir. TAHMİN: 5 sn daha ucuz.
+9. **Kayıt yeri (ORTA).** CONFIG.json'a harcama yazmak tek-kaynak ihlali: sayaç yalnızca `finans/kredi-kayitlari.csv` (K-017), CONFIG'i yalnızca Bora değiştirir.
+10. **Kalite tanımı (YÜKSEK).** "VIU + Bekçi onayı = kullanılabilir" Gerçeklik kuralı 2-4'e aykırı: Bora izlemeden hiçbir klip kullanılabilir değil; Bekçi ONAY'ı kalite kanıtı değil; sesi hiçbirimiz dinleyemiyoruz. Doğru ifade: "ön eleme geçti" (K-031). Temas/geçiş anları 12 kare/sn tam çözünürlük (kural 4, hf-quality: dosya yoksa UNVERIFIED).
+
+## Onaylanabilir olması için
+
+- Bora ayrıca "pilotu başlat" der; deny'ı o kaldırır/kendisi yönetir.
+- Plan: 5 sn, tek eylem, temassız (ör. karakter kupanın yanında durur, bakar; ya da kupa masada, kamera yaklaşır); fiyat okunup tavan <=10 kredi yazılır; 1 üretim, otomatik yeniden deneme yok, hata olursa dur ve Bora'ya sor.
+- Referans görünümü Bora seçer. G-0070 DURUM.json'a A2 onayıyla girer. Harcama kredi-kayitlari.csv'ye.
+- TikTok yüklemesi çıkarılır (ya da ayrı A3 onayı).
+- Sonuç "ön eleme geçti"; kullanılabilirlik Bora'nın.
+
+## Bora'ya tek cümle
+
+"Pilotu şimdi başlatıp Higgsfield engelini kaldırmamı ister misin; kaldırırsan en fazla 10 kredi, tek deneme, 5 sn, referans görünümü sen seç, TikTok yüklemesi olmadan?"
+
+ÖRNEKLEM DOĞRULAMASI: araştırma çıktısı değil, uygulanmaz.

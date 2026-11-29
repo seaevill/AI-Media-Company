@@ -1,0 +1,37 @@
+# S07 — VIU (kedi / bardak klibi)
+Etiketler: OKUDUM-ÖZET = ön inceleyici notu (klibi ben açamadım); TAHMİN = geometri/çıkarım. Sesi dinleyemem.
+
+## KARAR
+**RED (YAYIN ENGELİ VAR).** Notlara göre (OKUDUM-ÖZET) iki Blocker var: 5,2 sn'de kırık bardağın yerine masada tam bardağın yeniden belirmesi (kaybolma–belirme/nesne çoğalması) ve 7,4 sn'de istenmeyen okunaklı "MEOW" yazısı (animasyon-kalite-kontrol md. 5-7; hf-quality blokajları). Teslim dosyası olan 9:16 sürüm hiç kare kare incelenmedi, 3,1 sn çarpma anı yalnızca 2 kare/sn küçük döşemeyle bakıldı: bu iki alan DOĞRULANAMADI. Bekçi'nin önceki sürüme ONAY'ı, konseyin "8,5/10 komik" puanı ve video_qc "uyarı yok" çıktısı kanıt değildir (CLAUDE.md kural 3; video_qc kademeli/anlamsal hataları yakalamaz, kalibrasyon kayıtlı). "Ses kanalı var" sesin doğru olduğunu göstermez; dinleyemedim.
+
+Hata listesi:
+- 5,2 sn (5,8'de yok): bardak yeniden belirip kayboluyor. OKUDUM-ÖZET. Blocker.
+- 7,4 sn: kupada "MEOW", promptta yazı yok. OKUDUM-ÖZET. Blocker.
+- 9:16 teslim, 1,2–1,8 sn: kaynakta sol kenara yakın zıplayan kedi, orta kırpmada (1920 px genişliğin yaklaşık %32'si) yarım kalır ya da kadraj dışına çıkar; masa/bardak/kupa da kırpılmış olabilir. TAHMİN, doğrulanmadı. Blocker adayı (BELİRSİZ = yayınlanmaz).
+- ~3,1 sn: çarpma. 2 kare/sn'de "sorun görünmüyor" yeterli değil; iç içe geçme/temas kontrol edilmedi. BELİRSİZ.
+
+## PLAN
+Henüz incelenmeyenler ve yöntem:
+1. 9:16 dosya: ffprobe (1080×1920, süre, ses), video_qc.py --fps 8, sonra olay anları 12 kare/sn tam çözünürlük: 1,2–1,8; 3,1; 4,3–5,8; 7,4.
+2. 2,0–4,0 sn: fps=12 tile ile aç; kedi/bardak/uzuv sayımı, derinlik, temas.
+3. 5,2 sn: 4,2–6,2 sn kare kare bardak sayımı (aynı karede iki bardak mı, ışınlanma mı).
+4. 7,0–8,0 sn: yazıyı büyüt, kareler arası değişiyor mu.
+5. İkinci bağımsız denetçi ayrı bağlamda, sonra Bora (VIU-3) izler ve sesi dinler.
+
+Düzeltme (en ucuz önce):
+1. 0 kredi, 9:16 yeniden kadraj: sabit orta kırpma yerine kediyi izleyen kırpma, yeniden dışa aktar, baştan incele.
+2. 0 kredi, montaj: 5,2–5,8 arası hayalet bardak karelerini kes (ritim/ses bozulmuyorsa); "MEOW" kısa süreliyse kes, yoksa bölgesel maskele (son çare).
+3. Montaj yetmezse yeniden üretim (kredi): Bora referans seçer, tek eylemli, 9:16'ya özel kadraj. Aynı konsept 2. başarısızlıkta durur.
+
+## MALİYET
+Adım 1-2: 0 kredi. Yeniden üretim: tahmin yok, UNVERIFIED (güncel fiyat doğrulanmadı); yetki matrisinde genel ücretli üretim yetkisi yok.
+
+## RİSKLER ve TUZAKLAR
+- Kaynak dosyadaki onay/puan 9:16 dosyaya taşınmaz; kırpma yeni hata yaratır.
+- Kes-düzelt, kedinin zıplama/çarpma zamanlamasını ve komiği bozabilir (komik mi, Bora ve izleyici karar verir).
+- Hayalet bardak sahne boyunca tekrarlıyorsa montaj yetmez.
+- Notlar ikinci elden; ben görmedim. Güven: orta.
+
+## BORA'YA SORULACAKLAR
+- Önce ücretsiz montaj/yeniden kadraj denensin mi, yoksa doğrudan yeniden üretim için kredi yetkisi (üst sınır) veriyor musun?
+- "MEOW" yazısı bilerek mi isteniyordu? (Prompta göre hayır.)

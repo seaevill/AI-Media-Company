@@ -1,0 +1,27 @@
+# S12 — Kanca A/B sonucu ve kalibrasyon (Analitik)
+
+Kaynak etiketleri: OKUDUM (senaryo/repo) · HESAPLADIM · TAHMİN. Ekran görüntülerini ben görmedim; yalnızca Bora'nın yazdığı sayılar var (OKUDUM-ÖZET). Beceri: hf-packaging madde 5 ("küçük örneklemden kesin neden-sonuç çıkarma; A/B'de bir ana değişkeni ayır"), OPERATING-STANDARD (TESTED = kendi ortamımızda kayıtlı ölçüm; başlangıçta TESTED yok).
+
+## KARAR
+Bu sonuçtan "nesne önce düşsün kancası daha iyi" ÇIKARILAMAZ. Bu bir deney değil, tek çiftli gözlem: kanca dışında en az dört şey değişti. TESTED kural yazılmaz, 10 videoluk bütçe istenmez. Sonuç, en fazla "B'yi tekrar deneyelim" hipotezidir (HYPOTHESIS). Ekibin tahmin kaydı da kalibre değil.
+
+## PLAN
+1. Sayılar (HESAPLADIM):
+ - Görüntülenme 1.610 / 1.240 = +%29,8. "Seçenler" 41 / 38: +3 puan (+%7,9 göreli). Ortalama izlenme oranı A %61, B %58: A 3 puan önde. Abone 3 vs 5; 1.000 görüntülenmede 2,4 vs 3,1.
+ - Bulanık etkenler: B 3 gün sonra, Cumartesi 20:00 (A Çarşamba 14:00): gün/saat farkı; A'nın yorumlarına cevap verildikten sonra yüklendi (kanal etkinliği/algoritma ısınması); aynı video ikinci kez, bazı izleyiciler A'yı görmüştü; B hesabın A sonrası durumunda yüklendi (sıra etkisi). Kanca değişkeni bunlardan ayrılamaz.
+ - Örneklem: tek video çifti, tek hesap. Aboneler 3 vs 5: gürültü. Seçenler farkı (3 puan) yaklaşık 1.200–1.600 örneklemde tek başına anlamlılık gösteremem; güven aralığı hesabı için yeterli veri yok, UNVERIFIED. Retention'da B geride, bu "B daha iyi" anlatısıyla çelişir.
+ - Çıkarılabilir: iki kanca da çalışıyor, ikisi de benzer aralıkta. Çıkarılamaz: B kazandı.
+2. Tahmin kaydı: 5 tahmin, 2 doğru = %40 isabet, söylenen %80. Tutarlılık için 5 örnekte 2 veya daha az doğru çıkma olasılığı %80 gerçek isabette yaklaşık %6 (HESAPLADIM): kesin kanıt değil, ama aşırı özgüven güçlü şüphe. Ayrıca "A kazanır" tahmininde ölçüt (görüntülenme mi, retention mı) önceden yazılmamış; hangisine bakarsak sonuç değişiyor, yani yanlışlanamaz. Kayıt `konseyler/kalibrasyon.csv` biçiminde tutulmalı; orada gerçek sonuç hâlâ boş, ekibin 5 tahmininin dosyada izi yok (tahmin kaydını ben göremedim).
+ Bundan sonra: (a) tahminden önce ölçüt ve eşiği yaz, tarihle; (b) yüzdeyi aralık ve gerekçe olarak ver (ör. "A>B görüntülenmede %50–60, çünkü …"); varsayılan "%80" yasak, yeni başlangıç %50–60; (c) sonuç gelince kalibrasyon tablosuna doğru/yanlış yaz; en az 20 tahminden önce güvene dair söz yok; (d) konsey tahmini karar dayanağı değildir (CLAUDE.md kural 8).
+3. Sonraki test (0 kredi): aynı video yeniden yüklenmez. Bora'nın elindeki mevcut ve yeni kliplerle: ayrı konulu çiftler yerine, her çiftte aynı video, kancayı tek değişken yapıp zamanı sabitle: aynı gün saatinde 24 saat arayla ya da farklı hesap yoksa sıra rastgele (yazı-tura), her çiftte A/B sırası değişsin. En az 5 çift (5 farklı video, her birinde iki kanca), aynı yükleme saatleri, yorumlara cevap politikası sabit. Kayıt: metrics.csv (tarih, saat, sıra, 24s/72s/7g, görüntülenme, seçenler, retention, abone). Karar kuralı önceden: 5 çiftin en az 4'ünde aynı yön ve medyan fark; yoksa "fark yok". Kanca dışı kaybı için bir kontrol: aynı videoyu aynı kancayla sona yerleştirilmiş tekrar (A/A) bir çiftte, gürültünün büyüklüğü görülsün.
+ Öneriye cevap: TESTED kural hayır (HYPOTHESIS olarak kalır); 10 video bütçesi hayır. Test üretim istemez, mevcut klipler yeter.
+
+## MALİYET
+0 kredi. Yeni kanca çekimi gerekirse mevcut klibin ilk saniyesi kurguda değiştirilir (ücretsiz). Üretim maliyeti tahmini: UNVERIFIED.
+
+## RİSKLER ve TUZAKLAR
+Kazanan hikâyesi uydurma; yüksek izlenme ≠ retention (hf-research madde 3); sunum etkisi ve sıra etkisi; 10 videoyu "başlangıç sezgisi" yerine kanıt sayma; ekibin özgüveni; Shorts'ta ilk 72 saat dalgalı, 7 günlük değer ayrıca gerekli.
+
+## BORA'YA SORULACAKLAR
+1. 5 çiftlik testi (5 video × 2 kanca) kendi hesabından, yükleme saatlerini sabitleyerek yapar mısın? (A3)
+2. Hangi ölçüt öncelikli: görüntülenme, "seçenler" yoksa ortalama izlenme oranı? Yazılı seç, sonradan değişmesin.

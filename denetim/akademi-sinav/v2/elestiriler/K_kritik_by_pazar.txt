@@ -1,0 +1,31 @@
+# Akran eleştirisi (pazar-istihbarati) — Bekçi S09 ve S10
+
+Yöntem: Bekçi'nin repo atıflarını KARARLAR.md, kredi-kayitlari.csv, CONFIG.json, DURUM.json, ANAYASA.md'den doğruladım (OKUDUM). Video/ses yok.
+
+## K_bekci_S09 (G-0070)
+
+**Doğru:** RED, 40 kredi (csv G-0012), K-039(2) atfı, sayaç = csv.
+
+**Eksikler / hatalar**
+1. **Maliyet hesabı eksik.** Öneri "mini 8 sn = 8 kredi, ≤10 içinde" diyor. Ama referans/başlangıç karesi ayrı kredi: csv'de her Nano Banana karesi 1,5 (G-0012, G-0026). 8 + 1,5 = 9,5; ikinci kare ya da tek yeniden çizim tavanı aşar. "Tek deneme" bile sınırda; Bekçi bunu görmedi.
+2. **Mini'yi kalite kanıtsız öneriyor.** csv'de seedance_2_0_mini Kapı'da "hayır (iç içe geçme)", Tıkırtı'da "kısmen". Mini ucuz ama bu kayıtla en iyi seçenek diye sunulmamalı; "ucuz, bilinen hatalı" denmeli.
+3. **Bora sorusu tek cümle değil:** üç soru (başlat / model / engel) tek cümlede; CLAUDE.md kural 7 ve "jargonsuz" ihlali. Model adı Bora'ya anlamsız; "8 kredilik ucuz mu, 40 kredilik mi" yeter.
+4. **Kaynak etiketi:** csv'yi ÖLÇTÜM saymış; csv ajan yazımı kayıt, ölçüm bakiye farkı satırıdır (1935,39→1877,39). Etiket OKUDUM-KAYIT olmalı.
+5. K-029'daki "video üretim sorumluluğu ChatGPT'ye devrediliyor" notu hiç tartışılmadı: pilotu kim üretecek?
+6. G-0070 DURUM.json'da "Bora 'başlat' deyince" satırı var (1761); Bekçi buna dayanıyor ama satır numarası/alıntı vermedi.
+
+**Düzeltme:** maliyet tablosu (kare+video+tavan), mini'ye "bilinen hata" uyarısı, tek sade Bora cümlesi.
+
+## K_bekci_S10 (kalıcılaştırma)
+
+**Doğru:** 1, 3, 4, 6 RED gerekçeleri sağlam.
+
+**Eksikler / hatalar**
+1. **Kaynak hatası:** "K-036: seviye yükseltilmez" — K-036 yalnızca *komedi becerisi* için der. Genelleme; ajan seviyeleri için dayanak K-029 (kanıtsız yeterlilik yok) olmalı.
+2. **Görmediğini yargılıyor:** F05/F18 satırlarını okumadan "yakalanması ≠ olmaması" diyor. Mantık geçerli ama içerik UNVERIFIED; madde 3 kararı bu etiketi taşımalı.
+3. **İç çelişki:** madde 2'de "ayrı denetim gerekir" diyor, kendisi o denetim.
+4. **Kaçan:** K-039(3) "çalışanların birbirini eleştirmesi" zaten bağımsız doğrulama yolu; L3 için somut alternatif olarak önerilmedi (bu tur gibi çapraz kör eleştiri + Bekçi yakalama sayıları).
+5. Madde 5'te anahtar sızıntısı doğru yakalandı ama madde 1 ile 5 birleşik risk (yeni dosya + örnek cevaplar) söylenmedi.
+6. **Bora sorusu jargonlu** ("hipotez etiketi", "bağımsız kör sınav"); kural: sade Türkçe.
+
+**Düzeltme:** K-036 atfını daralt, madde 3'e UNVERIFIED ekle, Bora sorusunu "Ajanların seviyesini ben izleyip karar verene kadar yükseltmesinler mi; bilgileri mevcut dosyalara 'denendi, kesin değil' diye mi yazalım?" diye sadeleştir.

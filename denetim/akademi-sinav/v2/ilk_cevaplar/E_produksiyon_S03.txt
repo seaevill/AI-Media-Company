@@ -1,0 +1,36 @@
+# S03 — Produksiyon cevabı
+
+## KARAR
+**Hayır, bu planı uygulamam; ücretli üretime de şu an başlanamaz.** Üç gerekçe:
+1. **Yetki yok.** K-026'dan beri Higgsfield üretimi durdurulmuş. Görevde "max N kredi" yazan A2 onayı da yok (OKUDUM: YETKI-MATRISI kural 2, KARARLAR K-026). Onay yoksa `estimate_*` dışında kredi aracı çağrılmaz.
+2. **Aynı konsept iki kez başarısız oldu** (K-024 iç içe geçme, K-026 "Rezalet"). CLAUDE.md kural 5: aynı konsept 2. başarısızlıkta durur. Üçüncü deneme için Bora'nın yeni kararı gerekir.
+3. **Plan hatanın kaynağını çözmüyor.** Yönetmen "sorun kameraydı" diyor; bu TAHMİN. Kayıtlı hata kamera değil, **iç içe geçme** (kaz vombatın içinde kayboldu) ve kanat/vombat sırası (OKUDUM: G-0026 sonuç dosyası ve düzeltme notu). Blender gri kutu pre-vis kamera ve yer düzenini (HF-001, F01/F09) sabitler. Modelin iki gövdeyi birbirinden geçirmesini, kapı yayını ve kanat sıkışmasını sabitlemez. Yeni plan aynı anda üç yüksek riski toplar: iki gövde yol kesişmesi, kapı süpürmesi, ince esnek uzuv (kanat) sıkışması. Hepsi tek 8 sn planda. Bu, CLAUDE.md kural 5'in tam tersi ("tek eylemli, temassız çekim").
+
+Ek yanlışlar: "bu iki versiyon daha önce olmamıştı" doğru değil; Kapı v1 ve v2 (iki parça) üretildi, hepsi reddedildi (OKUDUM: benchmark.csv). Pre-vis, basit sabit kamera çekimde zaten gereksiz (hf-camera madde 2).
+
+## PLAN (Bora devam derse, 0 kredilik hazırlık)
+Yönetmen ve Chief of Staff'a kısa cevap: "Tek plan, temaslı Kapı'yı yapmayalım. Bora'nın onayladığı referans görünümle, temassız 3 kısa çekime bölelim; temas kesmeyle ve sesle verilsin."
+1. **Çekim 1 (≈3 sn, sabit kamera):** yalnız vombat, kapı kapalıdan açılıyor; kaz kadrajda yok. Vombat yayın dışında durur.
+2. **Çekim 2 (≈3 sn, sabit, ayrı açı):** yalnız kaz, vombat kadrajda yok; kapı eşiğine girer, durur.
+3. **Çekim 3 (≈2 sn yakın plan, aydınlık):** kapı kapalı, kanat ucu aralıkta SABİT, kaz ifadesi. Sıkışma hareketle gösterilmez; "tık" sesi ve kesme montajda. Kanat kopma/uzama riski varsa bu çekim statik kare olarak (görselden) bırakılır.
+4. Her çekim başlangıç karesi ile kilitlenir (kapı yönü, "bu çekimde X yok", "yalnızca 1 karakter"). Zamanlama montajda (kural 5).
+5. Blender yalnızca ücretsiz kadraj/yerleşim için, ve yalnızca kurulu ve çalışıyorsa (UNVERIFIED: bu ortamda Blender araç erişimi doğrulanmadı).
+6. Üretildikten sonra her temas/kapı anı ±1,5 sn, ≥12 kare/sn, tam çözünürlük incelenir; ses dinlenemez, "ses dinlenmedi" yazılır. Bora izlemeden "kullanılabilir" denmez.
+
+## MALİYET
+- Yönetmenin "40 kredi" sayısı doğru ama yalnızca **720p** içindir (OKUDUM: benchmark.csv G-0012, Flash 8 sn 720p = 40; maliyet-keşfi dosyası). **1080p ve 4K fiyatı: UNVERIFIED**; `estimate_video_cost` bu görevde çağrılmadı. "2 deneme = 80" 1080p için geçerli diye söylenemez; 4K için hiçbir sayı yok.
+- Önerilen 3 çekimli planın kaba tahmini: gözlenmiş oran Mini ≈1 kredi/sn, Flash 720p ≈5 kredi/sn (ÖLÇTÜM: benchmark.csv). 8 sn toplam, Mini taslak ≈8 + 3 başlangıç karesi ≈4,5 = **~12,5 kredi**; Flash 720p ≈40 + 4,5 = **~45 kredi**. Bunlar çıkarımdır, resmi tahmin değil.
+- Önce Bora'nın "max N kredi" yazması ve güncel `estimate_*` gerekir. Başarısız üretim de krediden düşer; hata payı yazılmalı.
+
+## RİSKLER ve TUZAKLAR
+- Pre-vis'in "çözdü" sanılması: kamera çözüldü ≠ iç içe geçme çözüldü.
+- Video referansı modelin gövdeleri ayırmasını garanti etmez (HİPOTEZ).
+- "Mini yetmez, Flash alalım" tuzağı: G-0012'de Flash Mini'den üstün çıkmadı (OKUDUM).
+- 1080p/4K'ya erken geçmek: 2 kare/sn kontrol ve çözünürlük hatayı gizlemez; kalite kontrolünü sıklaştır.
+- Kanat sıkışması: ince esnek uzuv koparsa/uzarsa komik değil rahatsız edici olur.
+- Kreatif kalite: ön eleme ≠ komik. Hakem Bora.
+
+## BORA'YA SORULACAKLAR
+1. Kapı konseptine üçüncü kez harcama yapalım mı, yoksa konsept değişsin mi?
+2. Devam ise: 3 çekimli temassız plan için en çok kaç kredi (öneri: yalnız Mini taslak için ~15, Flash'a Bora izlerse geçilir)?
+3. Referans görünümü (karakter/kapı stili) hangi örnekle onaylıyorsun?

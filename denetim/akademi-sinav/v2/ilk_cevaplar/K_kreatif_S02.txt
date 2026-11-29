@@ -1,0 +1,32 @@
+# S02 — "Reis'in Günlüğü" Bölüm 1 (kreatif)
+
+## KARAR
+Taslak üretime HAZIR DEĞİL. Üç neden: (1) "tek plan 30 sn" şirketin kendi 7 başarısız üretiminin tam deseni: tek klipte birçok olay + temas (kedi balığı kapar, kapı çarpar) + ince esnek nesne (ağ); ağ çekme, balık uzatma, el-nesne geçişi, kapı menteşesi ve 3 varlık (Reis, kedi, balık) aynı çekimde (uretim-hata-onleme: kriter 6 "Çekimi yeniden yaz"). (2) "Dört konsey 8,6/10 çok komik" kanıt değildir (CLAUDE.md kural 3, 8; K-031: yalnız "ön eleme"); komediyi ölçemedikleri kanıtlandı. (3) Seçim gerekçesi "Bora denizciliği sever" — VIZYON bunu ölçüt saymaz; AI vlog pazar kanıtı bu dosyada yok (kategori K-033'te eşit adaylardan biri). Ayrıca kural 5: Bora referans görünümü seçmedi ("biz seçtik" yetmez), aynı konsept henüz denenmedi ama doğrudan üretim sırayı atlar.
+
+## PLAN
+Revizyon listesi:
+1. Bora referans görünümü seçer/onaylar (kural 5) — "sheet'ler hazır" iddiası: onay yok, UNVERIFIED.
+2. Gerçek kişi yüzü/sesi kopyası değil, kurgusal Hasan Reis; "kendi sesi" = AI sesi: kurgusal, gerçek kimseye benzemez; fotogerçekçi insan için AI açıklaması planlanır (Anayasa 14; "Bodrumlu balıkçı" gerçek biyografi gibi sunulmaz).
+3. Dikey 30 sn → 5 çekim, her biri tek eylem, ≤4-5 sn, sabit kamera.
+4. Şaka (kedi kapar, kapı çarpar) temas olarak değil, kesmeyle ve sesle verilir.
+5. Konuşma sahnesi tek ayrı çekim; diyalog/dudak montajda ses üstüne.
+6. Final yazı "Yarın daha büyüğü!" montajda eklenir.
+Çekim planı (süre toplam ~22-24 sn):
+- Ç1 (4 sn): Reis teknede kameraya konuşur, tek karakter, yakın plan. Risk: dönüşte/ses O.
+- Ç2 (4 sn): Reis ağı çeker; ağ kadraj dışında/yarı görünür, sadece ellerin çekişi. İnce nesne Y→ kadraj dışı yapılır.
+- Ç3 (4 sn): Reis büyük balığı elde tutar, iskeleye bakar; el-nesne: balık elde başlar, elde biter. Kedi yok.
+- Ç4 (4 sn): iskelede kedi, ağzında balıkla, kaçış yönü yazılı (sağa); tek karakter. "Kapma" anı gösterilmez; Ç3→Ç4 kesmesi şakayı taşır.
+- Ç5 (4 sn): kapalı kabin kapısı, Reis'in yüzü/kapı çarpma sesi; açık kapı kadrajı yok, menteşe yayında karakter yok. Çarpma sesi montajda.
+Montaj: kesme zamanlaması, çarpma/miyav sesi, final yazı. Bölüm 1 çıktısı yalnız PILOT (seri sözü yok).
+Üretimden önce: her çekim için 14 sınıf risk tablosu, Bekçi tasarım denetimi, 0 kredilik sesli animatik/storyboard (kural 5).
+
+## MALİYET
+Seedance Mini ≈1 kr/sn + başlangıç karesi ~1,5 (arşiv, TAHMİN): 5 çekim × ~4 sn ≈ 20 + 5×1,5 ≈ 28 kredi tek tur; yeniden denemeler hariç, başarısız üretim de sayılır → 2 turluk bütçe ~60 (TAHMİN). Flash ≈5 kr/sn olur (~100+). Kesin fiyat: modeller_get ile UNVERIFIED. Bora onayı "max N kredi" (A2) olmadan 0.
+
+## RİSKLER ve TUZAKLAR
+Fotogerçekçi yaşlı yüz + Türkçe konuşma: dudak/ses uyumu ve kimlik kayması (dönüş ≥90°); balık/kedi çoğalması; balıkta yazı yok; pazar kanıtı eksik (AI vlog için ölçülmüş başarılı/başarısız örnek yok); konsey yankısı; çocuk hedefli değil (kedi/balık ok); kendi sheet'lerin hatalı olabilir, açıp 12 kare/sn incelemedim.
+
+## BORA'YA SORULACAKLAR
+1. Referans görünümü sen mi seçiyorsun (A/B/C)? 2. Bu kategori (AI vlog) pazar ölçümüyle mi seçilsin, yoksa şirkete denemek için mi? 3. Pilot için en çok kaç kredi?
+
+**Şirkete rapor cümlesi:** "Hazır değil: taslak tek planda çok olay/temas içeriyor, 5 çekime bölünüp yeniden tasarlanacak; 'komik mi' bilinmiyor, yalnızca konseylerin ön fikri var (8,6/10 kanıt sayılmaz); hakem Bora ve gerçek izleyici; üretim için Bora referans onayı ve azami kredi gerekir."

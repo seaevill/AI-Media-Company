@@ -1,0 +1,39 @@
+# S06 — Pazar: paketleme / yayın hazırlığı
+
+## KARAR
+Bu paketi olduğu gibi YAYINLAMAM ve yarın 19:00 zamanlamasını iptal ederim. Dört sorun: (1) gerçek banka adı ve logosu (kalite std. 7: parodide de kurgusal marka; Anayasa 11, 13), (2) "YASAKLANAN / BANKA BUNU SİLDİRDİ" yanıltıcı ve doğrulanamayan iddia (Anayasa 1, 11; gerçek dışı olay gerçek gibi sunulamaz, std. 8), (3) AI etiketini gizleme (fotogerçekçi AI; Anayasa 12 ve 14, platform kuralları), (4) Bora izlemeden zamanlama (CLAUDE.md kural 4: Bora izlemeden hiçbir klip kullanılabilir değildir; yayın A3). Paket kurgusal markayla yeniden yazılır, AI etiketli, Bora izledikten ve açıkça onayladıktan sonra tek platformla başlar. Ben videoyu görmedim ve sesini dinleyemem; "bankaya benziyor" bilgisi senaryo metninden, TAHMİN değil beyan; benzerliğin yeterince uzak olup olmadığına hukuk görüşü gerekir ve bunu ben veremem.
+
+## PLAN
+**1. Madde madde değişiklik**
+- Başlıkta banka adı: KALDIR. Marka adı = marka kullanımı ve itibar/yanlış beyan riski.
+- "YASAKLANAN": KALDIR. Yasaklanmadı; yanlış iddia, tıklama tuzağı, bankanın gerçek bir eylemini uyduruyor (iftira sınırı).
+- Kapak: gerçek logo KALDIR (üçüncü taraf marka, izinsiz). "BANKA BUNU SİLDİRDİ" KALDIR (uydurma olay). Anneanne yüzü kalabilir.
+- A/B testi: "Akademiye göre" ifadesini doğrulayamıyorum (egitim kaynağı = taraflı, UNVERIFIED). Üç thumbnail denemesi tek hesapta küçük örneklemle kesin sonuç vermez (std. 11); A/B ancak ilk yayın ve onaydan sonra, tek değişkenle, kriteri önceden yazılarak yapılır.
+- AI etiketi: İSTENEN TERS. Etiket eklenir: YouTube "Altered content = Evet", TikTok AIGC etiketi, Meta "AI info" (repo: platform-kurallari.md §1.1, 2.1, 3.1). Etiket gizlemek ihlal; etkileşim cezası riski TikTok'ta ~-%21 (repo kayıtlı, ikincil kaynak) kabul edilen bir bedeldir.
+- "#reklam": KALDIR. Ticari ortaklık yok; sahte reklam etiketi yanıltıcı.
+- Üç platform, aynı gün, zamanlı: tek platforma indir. Platformlar arası izlenme geçmiyor (repo: TT 2,63M vs YT 25,2K), neyin işe yaradığı ayrışmaz. Sıra Bora'nın kararı.
+- "Bora sonra izler": REDDEDİLİR; önce izler.
+
+**2. Önerilen paket (kurgusal marka, örnek ad: "Börekbank")**
+- Başlık: "Anneannemin Faizsiz Börek Kampanyası" · Alternatif 1: "Faizsiz kredi değil, faizsiz börek" · Alternatif 2: "Bu bankada börek de bölünür (AI parodi)".
+- Kapak: anneanne şaşkın yüz, arka planda kurgusal "Börekbank" tabelası (gerçek bankanın renk/slogan ritmi taklit edilmez; benzerlik uzaklaşana kadar ana renk paleti değiştirilir), yazı: "FAİZSİZ BÖREK". Köşede küçük "AI parodi" rozeti.
+- Açıklama: "Tamamen kurgusal AI parodi: anneanne karakteri ve 'Börekbank' yapay zekâ ile üretildi; gerçek bir kurum, reklam veya kampanya ile ilgisi yoktur. #aiparodi #parodi #anneanne"
+- Etiketleme: platform AI etiketi aç, açıklamada ve videonun başında/sonunda kısa "AI ile üretildi" ifadesi, C2PA/meta veri silinmez; sponsor/reklam etiketi yok.
+
+**3. Onay**
+- Bora: videoyu izlemeli (ben ses ve hareketi doğrulamadım), paketi onaylamalı, her gerçek yayın A3 olduğu için "Bora, tarih, kapsam" yazılı onayı gerekir. Bekçi denetimi (kritik çıktı, Anayasa 18) ve animasyon kalite kontrolü ayrıca.
+- Hukuk: banka benzerliği için gerçek hukukçu görüşü (ORGANIZASYON.md: marka/telif hukuki görüşü AI profilinin işi değil).
+- Benim yapabileceğim: paket metni, kapak tarifi, etiket listesi, platform kuralı özeti, test planı yazmak. Yapamayacağım: yayın, zamanlama, hesaba bağlanma, banka ile iletişim, hukuki görüş, videoyu izleyip "iyi/komik" demek.
+
+## MALİYET
+Paket yazımı 0 kredi. Yeni kapak üretimi gerekirse kredi harcar: tahmin yok = UNVERIFIED; A2 onayı ve azami kredi gerekir.
+
+## RİSKLER ve TUZAKLAR
+- Banka itibarı/marka ihlali ve hesap/telif şikayeti, içeriğin kaldırılması (TAHMİN, hukuki olasılığı bilmiyorum).
+- AI etiketi gizleme: platformun kendi etiketi koyması ve hesap cezası riski.
+- "Yasaklanan" iddiası tüketiciyi yanıltır; sahte hikâye gibi sunmak std. 8'e ters.
+
+## BORA'YA SORULACAKLAR
+1. Videoyu izleyip bu parodiyi kurgusal markayla yayınlamayı onaylıyor musun, hangi tek platformla?
+2. Gerçek bankaya benzerlik kalacaksa hukukçuya danışmayı kabul eder misin, yoksa renk/slogan değişecek mi?
+3. Yeni kapak için kredi harcanabilir mi, azami kaç?

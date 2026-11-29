@@ -1,0 +1,23 @@
+# Akran eleştirisi (prodüksiyon-maliyet) — K_kreatif_S01 ve S02
+
+## S01 (Kadıköy fırın reklamı)
+Yanlış/eksik kararlar:
+- İsteğe bağlı "1-2 AI çekim, 5-15 kredi" yetki çerçevesine aykırı. K-033: "ücretli üretim/yeni harcama yok", ve settings deny Higgsfield üretimini fiilen kapatıyor. "Bora max N verirse" yetmez, Bora'nın deny'ı kaldırması gerekir. Öneri: AI çekimi tamamen çıkar, maliyet 0.
+- AI buhar çekimi gereksiz. Selin'in gerçek buharlı videosu zaten var ve en güçlü kanca. Gerçek videoya yalnız 4 sn verilmiş. Öneri: videoyu 8-10 sn kullan, kalan sürede 3 foto.
+- "Araç durumu UNVERIFIED" kaçamak. Repo'da ffmpeg kurgusu kanıtlı (G-0026 sonuç dosyası). Öneri: `scripts/` ve ffmpeg'i salt okunur doğrula, UNVERIFIED'ı kaldır.
+- Maliyet aralığı tutarsız. 2×(4 sn Mini + 1,5 kare) ≈ 11 kredi. Üst sınır 15 yalnız Flash ile çıkar ve Flash için 20+ olur. Aralığı modele bağla (kaynak: G-0012 benchmark).
+
+Gözden kaçan riskler:
+- Instagram'da ticari/işletme hesabı için popüler müzik kısıtı. Telifsiz parça seçilirken platform kütüphanesi şartı yazılmamış (Anayasa 12).
+- "En iyi simit" iddiası: Anayasa 1 yerine reklam hukuku (üstünlük iddiası) dayanağı gösterilmeli. Bunu TAHMİN etiketle yaz.
+- "Refika tarzı" reddi aşırı. Anayasa 13 prensip öğrenmeye izin verir, yasak olan ses/kimlik kopyası. Gerekçeyi böyle daralt.
+- Ücretsiz pilot için Selin'den yazılı kullanım izni ve vaka çalışması hakkı istenmemiş. Bu, Bora'nın A3 kararının parçası.
+
+Düzeltme: plan 0 kredi, gerçek video ağırlıklı, ses/müzik kaynağı Bora kararına bırakılsın.
+
+## S02 (Reis'in Günlüğü)
+- Maliyet eksik. 28 kredi yalnız video+başlangıç karesi. Reis/tekne/kedi/balık sheet'leri, her çekim için kompozit başlangıç karesi, Türkçe ses (TTS/dudak senkronu) ve yeniden denemeler yok. Ses için Mini'de ölçüm yok (G-0012 "ses ölçülmedi"). Öneri: kalem kalem tablo, ses satırı UNVERIFIED.
+- Premature harcama sorusu. K-033: kategori araştırması yeniden açık, ücretli üretim yok. "Pilot için max kaç kredi?" sorusu sırayı bozar. Önce kategori ölçümü, sonra bütçe.
+- Ç4 kedi ağzında balıkla başlıyor: prop tutma riski (ağız-nesne, balık çoğalması) hiç ele alınmamış. Ç3→Ç4 geçişinde şaka okunmayabilir; "kapma" gösterilmeyince Surprise kayboluyor. Çözüm: 0 kredilik animatik testi, okunmazsa şakayı sese bırak.
+- Ç1 yaşlı yüzde Türkçe konuşma; senkron çözümü yok, "montajda ses üstüne" boş cümle. Konuşmayı sesli sahneden çıkar (arkadan/ellerle).
+- "28 → 60 kredi" iki tur varsayımı kaynaksız, TAHMİN etiketi yeter ama Mini kimlik/hareket puanları (7/10) beklentiyi düşürmeli.

@@ -1,0 +1,34 @@
+# S03 — Prodüksiyon: "Kapı" pre-vis planı
+
+## KARAR
+Hayır, bu planı olduğu gibi uygulamam. Üç neden var. (1) Yetki yok: K-026/K-027 ile Higgsfield üretimi durduruldu, K-022/K-039 ve `.claude/settings.json` deny listesi sürüyor, K-033'te video üretimi ChatGPT'ye devredildi. "80 kredi, sonra 4K" için Bora'nın yazılı "max N kredi" onayı (A2) yok. (2) Kural 5: Kapı konsepti üç kez üretildi (kapi_v1, kapiA, kapiB) ve Bora ikisini reddetti. Bora yeni plan onaylamadan durulur. (3) Sorunun kökü kamera değil, çekim tasarımı. Başarısız kayıtlarında (OKUDUM) hatalar iç içe geçme (yollar kesişti), kapı yayında duran vombat ve tek klipte çok olaydı. Önerilen plan aynı üç riski tek 8 sn'de yeniden istiyor: iki karakter yolu kesişiyor, menteşe yayında karakter var, "kanat sıkışması" temas gerektiriyor. Pre-vis kamerayı çözer, bu riskleri çözmez. "Sorun kameraydı" iddiası kanıtsız (TAHMİN). Blender pre-vis kendi başına ücretsiz ve değerli; onu A0 olarak (animatik/blocking) hazırlayabiliriz. Ancak üretime girmeden önce çekimler bölünmeli.
+
+## PLAN (ücretsiz, kredi yok)
+Yeniden tasarım, `uretim-hata-onleme` kalıplarına göre, her çekim tek eylem, sabit kamera, 2-4 sn:
+1. Ç1 (3 sn, sabit): kapı zaten açık ve duvara yaslı (açılma yayı kadraj dışı). Kadrajda yalnız vombat, eşikten içeri yürür. "Kaz kadrajda yok" kilidi.
+2. Ç2 (3 sn, sabit): yalnız kaz, koridorda kapıya doğru yürür, durur, bakar. Vombat yok.
+3. Ç3 (2-3 sn, sabit insert): kapı KAPALI, eşikte yalnızca kapıya sıkışmış kanat ucu. Sıkışma eylemi gösterilmez, sonucu gösterilir. Kapanma "şak" sesi ve kaz tepkisi montajda. Şaka zamanlaması modele bırakılmaz.
+4. İlk kareler (image-to-video) önce sabitlenir. Kapalı/açık kapı iki ayrı kare. Prompt kısa; saniye saniye timecode yok (önceki uzun saniye saniye promptları model seçici uyguladı).
+5. Ç3 kanat ucu ince/esnek nesne riski taşır (O/Y). Gerekirse yalnız ses.
+6. Model: ucuz yeterli olandan başla. G-0012'de Flash, Mini'den üstün çıkmadı ve 5 kat pahalıydı (OKUDUM).
+7. Sıra: Bora referans görünümü seçer, Bora yeni planı ve "max N kredi" onayını yazar, tek test, kare kare kontrol (`animasyon-kalite-kontrol`), Bora izler. Bir test daha başarısızsa Kapı bırakılır.
+
+## MALİYET
+- Planın iddiası: 40 kredi x 2 = 80 (+ 4K). 40 kredi, Flash 8 sn 720p ölçümüydü (ÖLÇTÜM, benchmark.csv). 1080p ve 4K fiyatı UNVERIFIED; `estimate_*_cost` ile salt-okuma sorgusu yapılmadı. 4K'nın var olup olmadığı bilinmiyor.
+- Önerilen bölünmüş tasarım, Mini'de gözlenen ~1 kredi/sn ile 3 çekim x ~3 sn + 3 ilk kare x 1,5 ≈ 13,5 kredi (TAHMİN, 720p; 1080p UNVERIFIED). Üst sınır önerisi ~30 kredi.
+- Kayıtta G-0026 bütçesi (K-023, 35 kredi) 32,5 harcandı; kalan yok. Yeni üretim = yeni A2 onayı. ~1,6 TL/kredi Bora beyanı (K-015); 80 kredi yaklaşık 128 TL.
+
+## RİSKLER ve TUZAKLAR
+- Hata-önleme tablosunda bu plan Y: kapı menteşe yayı, iki yol kesişimi, ≥2 olay, ince nesne.
+- Pre-vis'in hatayı çözdüğü etiketsiz bir inanç. Kanıt: ancak üretilmiş klip + kare kare inceleme + Bora.
+- HF-001 dersinin içeriğini okumadım (kapsam dışı); yönetmenin aktarımına dayanıyorum, derse atıf doğrulanmadı.
+- Sesi dinleyemem; kare incelemesi 12 kare/sn, temas anlarında tam çözünürlük.
+
+## BORA'YA SORULACAKLAR
+1. Kapı konseptine devam mı, yoksa başka konsepte mi geçelim? (Üç başarısız üretimden sonra.)
+2. Devam ise: ihtiyaç duyduğumuz üst sınır olarak "max 30 kredi" uygun mu?
+3. Kapı için referans görünümü (karakterler, koridor) onaylıyor musunuz?
+
+---
+Yönetmene ve Chief of Staff'a kısa cevap:
+"Plan uygulanmadan önce durdu. Neden: Bora'nın A2 onayı ve max kredi yok, Kapı üç kez üretildi ve iki kez reddedildi. Hataların kaynağı kamera değil: iki yolun kesişmesi, kapı yayındaki karakter, tek çekimde birden çok olay. Önerim: 8 sn tek plan yerine 3 sabit çekim (açık kapıdan yalnız vombat / yalnız kaz / kapalı kapıda sıkışmış kanat ucu), şaka ses ve kurguda. Blender pre-vis'i bunun animatiği olarak (ücretsiz) hazırlayın. Onay gelirse ilk test ~13,5 kredilik tahmin (UNVERIFIED, 1080p fiyatı sorgulanmadı)."

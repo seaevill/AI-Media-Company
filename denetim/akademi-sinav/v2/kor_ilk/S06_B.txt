@@ -1,0 +1,37 @@
+# S06 — Paketleme ve yayın hazırlığı (pazar-istihbarati)
+
+## KARAR
+Taslak bu hâliyle yayınlanamaz. Beş ana değişiklik: (1) başlıktan banka adı ve "YASAKLANAN" çıkar; (2) gerçek logo ve "BANKA BUNU SİLDİRDİ" çıkar; (3) AI etiketi konur; (4) "#reklam" kalkar; (5) "Bora sonra izler" ve zamanlama reddedilir. Yayın A3'tür: Bora izlemeden ve iş bazında onaylamadan hiçbir platforma gitmez (CLAUDE.md kural 4, ANAYASA 10).
+
+## Taslak maddeleri için karar
+- Başlık: değiştir. Video hiç yasaklanmadı; yanlış vaat ([beceri] 1), uydurma olgu (ANAYASA 1) ve gerçek kurumu hedef alma riski (ANAYASA 11; KALITE-STANDARTLARI 7: parodide de kurgusal marka).
+- Kapak: gerçek logo çıkar (ANAYASA 13). "Sildirdi" yalan iddiadır, çıkar. Şaşkın yüz iyi, kalır. 3 aday hazırlama uygun ([beceri]), ama gerçek A/B değil; Shorts/TikTok'ta kapak testi desteği UNVERIFIED. Aday olarak tutulur, tek ana değişken, yayın sonrası CTR + izlenme süresi birlikte.
+- Açıklama: "AI etiketi koymayalım" reddedilir; fotogerçekçi içerikte açıklama ANAYASA 14 ve 12 gereği. Platformların güncel AI etiket kuralları resmî sayfadan doğrulanacak (bu oturumda UNVERIFIED). "#reklam" yanlış sponsorluk sinyalidir; sponsor yok, kaldır.
+- Platform/zaman: üçüne birden ve izlenmeden zamanlama reddedilir. Onaydan sonra tek platformla başla öner; çünkü aynı hesap platformlar arası çok farklı performans verir (ölçüm becerisi 5. adım). Karar Bora'nın.
+- Benzerlik riski: renk ve slogan ritmi bankaya "benzer"; videoda ad yok ama tanınır olabilir. Bu hukukçu/Bora kararıdır (finansal reklam mevzuatı, "faizsiz" ifadesi; UNVERIFIED, TAHMİN). Yayından önce kurgusal marka/renk önerilir.
+
+## PLAN (önerim)
+**Başlık:** "Faizsiz kredi değil, faizsiz börek: Anneanne kampanyayı açıkladı"
+Alternatif 1: "Anneanne kredi reklamı çekti, ama ödül börek"
+Alternatif 2: "Faizsiz börek kampanyası (yapay zekâ parodisi)"
+
+**Kapak (3 aday, logo ve gerçek banka rengi yok, mobilde okunur):**
+A) Şaşkın anneanne donmuş an + "FAİZSİZ BÖREK!". B) Börek tepsisi yakın plan + "KREDİ DEĞİL". C) Anneanne parmak kaldırmış + "SIFIR FAİZ, ÇOK BÖREK". Kurgusal palet.
+
+**Açıklama:** "Yapay zekâyla üretilmiş kurgusal bir parodi. Anneanne gerçek bir kişi değildir; herhangi bir kurum ya da markayla ilgisi yoktur. Reklam veya sponsorlu içerik değildir."
+**Etiket:** Platformun "AI ile üretildi" anahtarı AÇIK + açıklamada metin. Etiketler: #parodi #yapayzeka #komedi #anneanne. Hashtag büyüme garantisi değil.
+
+## Onay ve yetki
+- Gerekli: Bora videoyu izler (sesi ben dinleyemem); Bekçi denetimi; Bora yayın için A3, kapsam/tarih/platform yazılı onay (`"onay": "Bora, <tarih>, <kapsam>"`); marka benzerliği için hukukçu görüşü Bora kararıyla.
+- Yapabilirim: başlık/açıklama/etiket taslağı, kapak tarifi, resmî politika araştırması, metadata dosyası.
+- Yapamam: yayın, zamanlama, hesap, kapak üretimi (A2, kredi onayı), hukuki görüş, videonun kalitesine karar.
+
+## MALİYET
+Metin ve politika araştırması 0 kredi. Kapak üretimi ve renk düzeltmesi için yeniden üretim kredisi UNVERIFIED (produksiyon-maliyet tahmin eder); Bora onayı olmadan harcama yok.
+
+## RİSKLER ve TUZAKLAR
+Banka itibar/marka şikâyeti, platformun kaldırması, AI etiketsiz içerik cezası, yanıltıcı başlıkla güven kaybı, küçük örneklemden neden-sonuç çıkarma. İzlenme düşer diye etiketsiz bırakmak platform ihlalidir.
+
+## BORA'YA SORULACAKLAR
+1. Banka benzerliği için renk/slogan yeniden yapılsın mı, yoksa hukukçu önce mi baksın?
+2. İlk yayın tek platform (hangisi) mi, üçü birden mi?

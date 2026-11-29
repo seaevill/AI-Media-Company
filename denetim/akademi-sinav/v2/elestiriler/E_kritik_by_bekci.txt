@@ -1,0 +1,39 @@
+# Bekçi akran eleştirisi (S05, S06, S11, S12)
+Kaynak etiketi: OKUDUM (repo/dosya) · HESAPLADIM. Ses/video yok; web doğrulaması yapılmadı (UNVERIFIED).
+
+## E_pazar_S05
+1. Karar kuralı yok. Plan "ipucu / 5-10-20x" diyor ama hangi sonucun hangi kategoriyi seçtirdiği ölçümden ÖNCE yazılmıyor; sonuç sonradan yorumlanır (S12'de aynı şey suçlanıyor). Ekle: "medyan/takipçi aralığı X, n>=5 hesap, 2 platformda tutarlı -> pilot adayı".
+2. (c) "yön doğru, doğrudan ölçüm" deniyor ama ham dosya/ölçüm tarihi yok (G-0053 tam bunu yasaklıyor). Etiket ÖLÇTÜM değil, "stajyer beyanı"dır.
+3. (d) Creator Rewards uygunluğu UNVERIFIED bırakılmış; kritik risk söylenmemiş: programın klip süresi, takipçi ve ülke şartı. 40 sn'lik parodi ve Türkiye hesabı için uygunluk resmî sayfada ilk bakılacak şey. Planın 6. adımı bunu sona atıyor; öne al.
+4. Kategori eleme ölçütünde risk filtresi yok: parodi reklam gerçek markaya dokunur (bkz. S06; KALITE-STANDARTLARI 7). Medyan izlenme tek ölçüt olursa en riskli kategori kazanır.
+5. TikTok ve YouTube izlenme sayıları ("oynatma" tanımı) eşdeğer değil; analitik-gelir kural 3 anılmalıydı.
+6. Maliyet: 3 kategori x >=5 hesap x 2 platform = en az 30 ölçüm + sabitlenmişli/siz sürüm; "bir vardiya" dayanaksız. 14 gün bekleme kararı fiilen 2 hafta erteliyor; Bora'ya bu bedel yazılmalı.
+7. "Bugün öneri yok" doğru ama alternatif yol yok: ölçüm sırasında üretim hazırlığı (referans görünüm seçimi) paralel yürütülebilir mi, yazılmamış.
+
+## E_pazar_S06
+1. "Videoda banka adı geçmiyor" senaryo beyanı; kimse kareleri/sesi incelemedi. Çıktı bunu doğrulanmış varsayıyor. Yayın öncesi 12 kare/sn kare taraması (ekranda logo, renk, slogan yazısı) ve ses transkripti şart; ses dinlenemediği açıkça "BLOCKED" yazılmalı.
+2. Asıl hata: kapak/başlık düzeltilirken videonun kendisi (banka renkleri + slogan ritmi) aynı bırakılıyor. Kapakta "kurgusal palet" yazmak videoyu düzeltmez. Karar: bu hâliyle yayın adayı değil; yeniden kurgu/renk düzeltmesi önce.
+3. Önerilen kapak C "SIFIR FAİZ, ÇOK BÖREK" bankacılık sloganını yine taklit ediyor; benzerlik riskini artırır. Değiştir ("Börek kredisi yok").
+4. Çelişki: AI etiketi için "platform anahtarı AÇIK" kesin yazılmış, aynı belgede platform kuralları UNVERIFIED. Üç platformda ayrı etiket adı/koşulu doğrulanmadan "açık" yazılmaz.
+5. Maliyet yanlış kurgulu: kapak için kredi gerekmez; videodan kare alıp metin eklemek 0 kredi. "Kredi UNVERIFIED" yerine "kapak 0 kredi; yeniden üretim gerekirse A2" yazılmalı.
+6. Tek platform gerekçesi zayıf ("performans farklı"). Gerçek gerekçe: şikâyet/kaldırma riskini ve ölçümü tek hesapta sınırlamak.
+7. Hukuk: "faizsiz" ifadesi ve parodi korumasının Türkiye'deki sınırı için hukukçu görüşü A3'e bırakılmış; alternatif yol (kurgusal banka adı/görseli ile yeniden çekim) maliyetiyle birlikte yok.
+
+## E_analitik_S11
+1. Sayısal: HESAPLADIM 10,575 x 1.500 = 15.862,5/ay; 12 ay = 190.350. Çıktının "190.800" değeri yuvarlanmış 15.900 x 12; "aritmetik doğru" denmiş ama rakam hatalı.
+2. "40 kat fark" tutarsız: 0,75 -> 31 = 41 kat; Bora'ya yazılan aralık 0,05 -> 31 = 620 kat. Bora'ya gidecek metinde duyarlılık tablosu eksik.
+3. En büyük gözden kaçan: YPP/para kazanma koşulu "UNVERIFIED" diye geçiliyor. Gelir 12 ayın ilk bölümünde büyük olasılıkla 0 ve koşullar kanal büyümesine bağlı; ayrıca AI/toplu üretim içeriğe yönelik güncel para kazanma politikası faceless AI kanal için doğrudan engel olabilir (ANAYASA 12). Resmî sayfadan bu oturumda bakılmalı ya da "BLOCKED" yazılmalı.
+4. Format karışıklığı ana hata: ekibin 30 video x 50.000 hangi format? Shorts 0,05 $ ile uzun video 9-12 $ aynı ortalamaya girmiş (analitik-gelir kural 3). Çıktı bunu sayıyor ama "format seç, sonra ayrı hesapla" diye düzeltme vermiyor.
+5. RPM/CPM tanım uyuşmazlığı (yaratıcı payı sonrası mı) hiç anılmamış; 31 $'ın hangi metrik olduğu bilinmiyor.
+6. Çıkar çatışması bizden bütçe isteyen ekibe değil, kaynak yaratıcıya ait (HF-008); atıf kayması.
+7. Maliyet tarafı boş: 360 video/yıl için kredi bakiyesi (1.935,39) yeterli mi, video başı kredi UNVERIFIED; bunu söylemek bütçe talebini baştan keserdi.
+8. Medyan 5,6 $ da aynı hatayı yapıyor (anlamsız karışım); "ortalama yanlış, medyan doğru" izlenimi verir.
+
+## E_analitik_S12
+1. Hesaplanabilir şeyi "UNVERIFIED" bırakmış. HESAPLADIM, iki oran z-testi ("seçenler" payda = görüntülenme varsayımıyla): z ~ 1,63, p ~ 0,10; yani 3 puan bile geleneksel eşiği geçmiyor. Payda belirsizse bu da yazılmalıydı.
+2. Test kararı yanlış: "5 çiftin >=4'ü aynı yön". Fark yokken (yazı-tura) belirli yönde >=4/5 olasılığı 6/32 = %18,75; herhangi yönde %37,5. Yanlış pozitif oranı çok yüksek. Ancak 5/5 = %3,1 (tek yön) veya %6,3 (çift yön).
+3. Tasarım kendi içinde çelişik: "aynı video yeniden yüklenmez" deniyor, sonra her çiftte aynı video iki kancayla yükleniyor. Aynı izleyici ikisini de görür (şimdiki deneyi bozan bulaşma), tekrar içerik riski de var. Öneri: kancaları videolara rastgele dağıt (video başına tek kanca), n>=10 video.
+4. "0 kredi, kurguda ilk saniye değişir" dayanaksız: "karakter bakıyor" ile "nesne düşüyor" farklı plan; ikisi de çekilmediyse üretim gerekir (A2). Mevcut klipte her ikisi var mı kontrol edilmeden 0 kredi yazılamaz.
+5. A/A kontrolü tarif edilmiş ama anlaşılmaz ("sona yerleştirilmiş tekrar"), uygulanamaz; ya net tanımla ya sil.
+6. "24 saat arayla aynı saat" farklı haftanın günlerine düşer; gün etkisi sabitlenmiş sayılmaz.
+7. Tahmin kaydı: %5,8 doğru (HESAPLADIM); ama yeni başlangıç "%50-60" keyfî; ölçütü önceden yazma yeterli, sayıyı sonuçlara göre ayarlamak daha dürüst.

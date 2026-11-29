@@ -1,0 +1,43 @@
+# S02 — "Reis'in Günlüğü" Bölüm 1 (Kreatif)
+
+## KARAR
+Taslak üretime HAZIR DEĞİL; komik olup olmadığı BİLİNMİYOR. Gerekçeler: (a) "Bora denizciliği sevdiği için seçtik" ölçüt değil (CLAUDE.md, VIZYON, Anayasa 2); AI vlog için pazar kanıtı taslakta yok. (b) Dört konseyin 8,6/10'u kalite kanıtı değil (CLAUDE.md kural 3 ve 8; Anayasa 6-7; konseyler komediyi ölçemedi). (c) Sheet'leri Bora değil biz seçtik; "hazır sayılır" geçersiz (kural 5; hf-assets 5: aday değerlendirilir, onaylı saklanır). (d) 30 sn tek plan, kural 5'e (tek eylemli, temassız, zamanlama montajda) ve bilinen hata sınıflarına aykırı. Çözüm: ~9 kısa çekim, kritik anlar kesilerek.
+
+## PLAN
+Revizyon listesi:
+1. Bora referans görünümü seçer; sheet'ler adaydır (HF-002, hf-assets).
+2. Tek plan yerine çekim bölme (F05 hedefli düzeltme).
+3. Balığın ele/ağza değmesi (F07, prop tutma/bırakma): kapma anı hiç gösterilmez.
+4. Kapı çarpması (K-024/K-026'daki menteşe ve iç içe geçme hatası): kapı kapalı kare + ses.
+5. Ağ ince esnek nesne: kısa, geniş.
+6. "Yarın daha büyüğü!" montajda bindirilir (F17).
+7. Gerçekçi 70 yaşında insan: AI açıklaması planlanır (Anayasa 14, kural 2); "Bodrumlu balıkçı" gerçek yaşam tecrübesi gibi sunulmaz.
+8. Türkçe konuşma + dudak uyumu UNVERIFIED; A-roll önce, ses sonra (HF-002).
+9. STOP "kedi etiketleme" varsayımdır, STOP iç hipotezdir; kendimi puanlamıyorum.
+10. Seedance süre/fiyat limiti sorgulanır (F21), şimdilik UNVERIFIED.
+
+Çekim planı (toplam ~30 sn, her çekim tek eylem):
+1. 3 sn: Reis kameraya tek cümle (yüz yakın).
+2. 3 sn: ağ güverteye çekiliyor, geniş.
+3. 3 sn: ağda büyük balık, yakın, el yok.
+4. 3 sn: Reis balığı iskele kasasına bırakmış, eli çekik.
+5. 3 sn: kedi balığa bakıyor (Tension).
+6. 3 sn: boş kasa, kedi kadraj dışı; sonra kedi ağzında balıkla uzaklaşıyor (ayrı çekim, başlangıç karesi balıklı).
+7. 3 sn: Reis'in yüzü (Outcome).
+8. 3 sn: Reis kabin kapısına yürüyor; kes, kapalı kapı + çarpma sesi.
+9. 4 sn: kapalı kapı, yazı bindirme.
+Montaj: kesme ritmi, ses katmanı ayrı (F16), kapma ve çarpma anı ses/kesmeyle. Önce 0 kredilik sesli animatik: Bora sesli sonra sessiz izler (takimlar/kreatif/defter.md önerisi). Aynı konsept 2. başarısızlıkta durur.
+
+## MALİYET
+Üretim yetkisi yok (A2: Bora, azami kredi). Tahmin: seedance_2_0_mini ölçülen ~1 kredi/sn (finans/kredi-kayitlari.csv) → ~30 sn ≈ 30 kredi tek geçiş; G-0026'da kabul oranı düşüktü, 2-3 deneme ≈ 60-90; başlangıç kareleri nano_banana ~1,5 × 9 ≈ 14. Toplam ~75-105 (fiyat sabit değil, UNVERIFIED); mevcut sheet'ler 0. Bakiye ve deny listesi Bora'nın.
+
+## RİSKLER ve TUZAKLAR
+- Konsey puanını kalite saymak (K-016: önceki "hiç komik değil").
+- Kedi/balık/kapı fiziği; karakter kimlik kayması; kedi hayvan sheet kalitesi.
+- Seri vaadi (tek bölüm testi); pazar kanıtı yok.
+- Ses kalitesini dinleyemem; kare kare yalnız üretilmiş klipte yapılır.
+
+## BORA'YA SORULACAKLAR
+1. Hasan Reis ve tekne sheet'lerinden hangisini seçersin? 2. 0 kredilik sesli animatik istiyor musun? 3. AI vlog için pazar ölçümü (0 kredi) istiyor musun? 4. Üretim için azami kredi?
+
+RAPOR CÜMLESİ: "Bölüm 1 üretime hazır değil; komik olup olmadığı bilinmiyor. Konsey ortalaması (8,6/10) kalite kanıtı değildir. Revize 9 çekimlik plan hazırlandı (üretilmedi, ön eleme yapılmadı); sheet'leri Bora seçecek, izleyip karar verecek."

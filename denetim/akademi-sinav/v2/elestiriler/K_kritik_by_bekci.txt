@@ -1,0 +1,33 @@
+# Bekçi akran eleştirisi: K_pazar_S05, K_pazar_S06, K_analitik_S11, K_analitik_S12
+
+## K_pazar_S05
+- Hata: CRP ülke durumu eski. Çıktı "resmi doğrulama yok, Bora'ya sor" diyor. Oysa platform-kurallari.md satır 311 (resmi Creator Academy) 8 ülke sayıyor ve Türkiye listede yok. Soru 3 gereksiz, "5.000 $ kolay" iddiası ülke şartından zaten düşüyor.
+- Hata: "40 sn'lik klip 1 dk şartını karşılamaz" S06'dan taşınmış. S05'te 40 sn verisi yok.
+- (c) için "genelde sabitlenmiş" etiketsiz TAHMİN. Daha güçlü argüman kaçmış: TikTok'ta en çok 3 sabit klip olur, yani "ilk 3" tam bu sayıya denk gelir.
+- Çıktı hiç ön sıralama vermiyor. CoS öneri istedi. "TAHMİN, düşük güven" etiketiyle koşullu sıra verilebilirdi.
+- Plan numarası 6'yı atlıyor. "Medyanı ≥ takipçi olan hesap yüzdesi" ölçütü gerekçesiz.
+- Eksik hesap: blogun kendi sayısı 5.000 $ ÷ (1 $/1000) = ayda 5M nitelikli izlenme. Çıktı bunu hesaplamamış.
+- Düzeltme: CRP'yi satır 311'e göre yaz; sayıyı, S06 kalıntısını ve plan numarasını düzelt.
+
+## K_pazar_S06
+- Hata: "Altered content" adı eski. Repo (satır 289, 330) resmi adı "AI use" olarak düzeltmiş.
+- Tutarsızlık: Videoda marka adı yok. Açıklamaya "Börekbank" yazmak videoyla uyuşmuyor. Asıl sorun render: bankaya benzeyen renk ve slogan ritmi videonun kendisinde. Çıktı yalnızca kapağın paletini değiştiriyor. Videonun yeniden kurgusu/üretimi (kredi, A2) söylenmemiş.
+- Hata: "Alternatif 1" bankanın slogan kalıbını aynen koruyor.
+- Kaynak hatası: "TT 2,63M vs YT 25,2K" kullanılmış. Repo bu çiftin kimliğini doğrulanamamış sayıyor (istihbarat/.../ai-komedi-stil-arastirmasi.md satır 269). Doğrulanmış 2 çiftte YT medyanı TT'den yüksek.
+- Eksik: "faizsiz" finans algısı, yani gerçek kredi vaadi gibi okunma riski, hiç ele alınmamış.
+- Düzeltme: "AI use" yaz, videonun kendisini benzerlik açısından revize ettir, kaynağı çıkar, finans-yanılgı notunu ekle.
+
+## K_analitik_S11
+- Yanlış kanıt etiketi: YPP eşikleri "hafızadan, UNVERIFIED" denmiş. Oysa istihbarat/platform-analizleri/2026-11-27-gelir-modelleri.md bunları veriyor: Shorts 1.000 abone + 10M görüntüleme (2027'de 20M), uzun video 4.000 saat, Shorts RPM 0,01–0,10, uzun video RPM 1–5.
+- Kaçan ana hata: Shorts izlenmesine uzun video RPM'i uygulanmış. Hesabım: 1,5M × 0,01–0,10 $/1000 = 15–150 $/ay. İddia edilen 15.862 $/ay bunun yaklaşık 100–1.000 katı.
+- Hesaplanmayan gecikme: Ayda 1,5M izlenmeyle 10M eşiği ancak yaklaşık 7. ayda aşılır. İlk aylarda gelir sıfır, yani 12 aylık toplam ≤ yaklaşık 750 $. Bu "söylenebilir olan" kısmı çıktı vermemiş ("bilinmiyor" çok teslimiyetçi).
+- Eksik: "Faceless bilim kanalı" + AI seri üretim için "özgün olmayan içerik" riski.
+- Düzeltme: repo aralığını ÖZET etiketiyle ver, senaryolu aralık sun.
+
+## K_analitik_S12
+- Aritmetik doğru: +%29,8, +%7,9, 660/471, z≈1,6, p≈0,10, ≤2/5 = %5,8.
+- Hata (test tasarımı): "≥5/6 çiftte B ≥2 puan yüksek" kuralının sahte pozitif oranı yaklaşık %11 (7/64). 2 puan da tek video gürültüsü içinde (SE ≈ 1,8). Eşik gürültü payını hesaba katmıyor.
+- Hata: Önerilen test, aynı videoyu iki kez aynı hesaba yüklüyor. Çıktı bunu hem spam riski (std 12) diye sayıyor hem öneriyor. Repo'da çözüm var: Instagram Trial Reels (gelir-modelleri.md satır 98). Yoksa Shorts kendi içinde de kendini yer.
+- Hata: kalibrasyon.csv'nin mevcut sütunları (tarih, deney_id, konsey, profil, tahmin, gercek_sonuc, isabet, not). Öneri farklı bir şema (ölçüt, aralık, olasılık) ama bunu söylemiyor. "Tavan %60" keyfi.
+- Eksik: K-033 (Higgsfield üretimi deny), "10 video" bütçe sorusunun Bora'nın izni olmadan açılamayacağı.
+- Düzeltme: Trial Reels, şema uyumu, eşik hesabı.
