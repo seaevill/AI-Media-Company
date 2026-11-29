@@ -10,7 +10,7 @@
   },
   "simdi": null,
   "sayac": {
-    "son_gorev_no": 66,
+    "son_gorev_no": 67,
     "son_deney_no": 0
   },
   "gorevler": [
@@ -1817,6 +1817,34 @@
       "bekci_karari": null,
       "son_calisma": "2026-11-29T19:00:00Z",
       "sonraki_guvenli_adim": "Bekçi review; sonra gerçek görevlerde Hafıza satırı izlenir",
+      "surum": 1
+    },
+    {
+      "id": "G-0067",
+      "baslik": "INTERNATIONAL CONTENT: 2004 Gym Bro in 2026 (25–40 sn, 9:16, PS2 low-poly)",
+      "kaynak": "Bora sohbet 2026-11-29",
+      "olusturma": "2026-11-29T19:10:00Z",
+      "oncelik": "P1",
+      "departman": "kreatif+produksiyon",
+      "sorumlu_ajan": "chief-of-staff",
+      "onay_seviyesi": "A0 (0 kredi yerel üretim); ücretli kısım A2 — tek bütçe teklifi Bora onayına",
+      "onay": "A0",
+      "onay_kaynagi": "Bora mesajı: \"Daha önce onaylanan harcama yetkisinin kapsamı dışına çıkma. Yeni bütçe gerekiyorsa tek gerekçeli bütçe teklifi sun.\" K-040 yetkisi yalnız pilot-001 için → bu iş 0 kredi",
+      "bagimliliklar": [],
+      "beklenen_cikti": "Tamamlanmış video (25–40 sn 9:16), yeniden kullanılabilir karakter (.blend + sheet), promptlar/kurgu, EN başlık/açıklama/hashtag, maliyet, hafızanın değiştirdiği kararlar, bağımsız QA",
+      "basari_kriteri": "Bora izler ve karar verir (kural 3/4); teknik QA 12 kare/sn; yayın yok",
+      "azami_maliyet": "0 kredi (onaysız)",
+      "gercek_maliyet": "0",
+      "deneme": 1,
+      "durum": "in_progress",
+      "en_erken": null,
+      "ilgili_dosyalar": [
+        "produksiyon/gymbro-001/"
+      ],
+      "ilgili_pr": null,
+      "bekci_karari": null,
+      "son_calisma": "2026-11-29T19:10:00Z",
+      "sonraki_guvenli_adim": "kreatif konsept + pazar nedeni; Blender pipeline testi",
       "surum": 1
     }
   ],

@@ -1,0 +1,64 @@
+Hafıza: HF-003 (outlier = izlenme/abone, yorum/yan veri okuma) + HF-004 (başarılı formattan öğren, kopyalama) + G-0048/G-0053 (sabitlenmiş/ham ölçüm dersi) + G-0030 (haber sayısına güvenme). Gym/PS2 için hafiza/*.md ve istihbarat/ içinde yalnız dolaylı kayıt (2026-11-27 AI komedi stil araştırması); doğrudan ilgili kayıt yok.
+
+PAZAR NOTU — gymbro-001 · "2004 gym bro 2026 gym'de" + PS2 low-poly · G-0067 · 2026-11-29
+Etiketler: ÖLÇTÜM (hesap_olc.py, ham: istihbarat/olcumler/2026-11-29-gymbro-g0067.json) · OKUDUM-ÖZET (arama özeti, veri değil) · HİPOTEZ/TAHMİN
+
+0) EN ÖNEMLİ SONUÇ
+- Birebir "2004 gym bro 2026'da" formatına ait bir hesap/video BULUNAMADI (3 farklı sorgu, OKUDUM-ÖZET). Ne başarılı ne başarısız örnek ölçülebildi. Bu "format yok" demek değil, "arama aracıyla görünmüyor" demek. Boşluk lehine zayıf ipucu, kanıt değil. Güven: düşük.
+- Komşu formatlar ölçülebildi (aşağıda). Ölçülen tek yakın format "gym komedisi POV skeçi".
+
+1) ÖLÇÜLEN HESAPLAR (gym komedisi — komşu format)
+Hesap | Platform | Takipçi | Son klip medyanı (n) | Min–Maks | Maks/medyan | Medyan/abone | Etiket
+@lukeelsman | YouTube Shorts | ~775K | 122.000 (48) | 23.000–9.900.000 | 81,1x | 0,157 | ÖLÇTÜM 2026-11-29T19:05Z
+@lukeelsman | TikTok | ~1,47M (tam) | 186.100 (10, embed) | 19.500–2.000.000 | 10,7x | 0,127 (hesap) | ÖLÇTÜM 2026-11-29T19:05Z
+@colinmcintyre | TikTok | ~2,5M | 52.100 (10, embed) | 9.304–1.700.000 | 32,6x | 0,021 | ÖLÇTÜM; YouTube'da bu adla aynı kişi doğrulanamadı
+@sarasaffari | YouTube Shorts | ~2,77M | 40.000 (48) | 13.000–325.000 | 8,1x | 0,014 | ÖLÇTÜM; arama özeti "9M+ toplam takipçi" diyor (OKUDUM-ÖZET, ölçmedim); TikTok'ta bu adla 45 takipçili farklı/yanlış hesap çıktı -> TikTok ölçülemedi
+- Joey Swoll: handle'lar (TT 13 takipçi, YT 99) aynı kişi değil -> ÖLÇÜLEMEDİ. OKUDUM-ÖZET: TikTok'ta 6-8M (kaynaklar çelişiyor).
+- Bu üç hesap "gym içinde karakter/POV" yapıyor; zaman farkı (2004 vs 2026) YOK. Yani doğrudan rakip değil.
+- Tek viral bağımlılığı: Elsman YT 81x, Colin TT 33x. Medyan abone oranı 0,02–0,16 (<1): izlenme çoğunlukla takipçi içinde kalıyor, çoğu klip "virale" çıkmıyor. Format başına değil, klip başına şans.
+- Elsman en iyi YT klibi 9,9M; en çok izlenen başlıklar (ölçülen): "That one gym employee vs. Sam Sulek" 1,3M, "POV: you miss the gym for 1 week" 1,0M, "going to the gym with a Guy vs. Girl" 678K. "Gymbro vs. Science based lifter" 40K (düşük). Yani "X vs Y" tek başına garanti değil; tanınır bir kişi/durum (Sulek, hafta kaçırma) taşıyanlar yüksek. Kaynak: ham JSON.
+- Başarısız/küçük örnek: Elsman son 48 klibin en düşük 23.000 (GTA 6 takıntılı adam); en zayıflar güncel-kültür gönderme klipleri (Diamond Gym 29K, GTA 6 23K). Küçük/kapanmış gym-komedi HESABI ölçülmedi (aday yok) -> hayatta kalma yanlılığı açık.
+
+2) PS2 / LOW-POLY (hepsi OKUDUM-ÖZET; ağ izni olmayan siteler yüzünden KYM/Sabukaru sayfaları açılamadı)
+- "AI PS2 filter": ilk viral slayt 18 Mart 2024 TikTok (@hurtabdu1 diye geçiyor), Replicate uygulamasıyla; kendi fotoğrafını ve albüm kapaklarını PS2 grafiğine çevirme; TikTok/Instagram. Yani trend "kendini PS2 karakteri yap" (filtre/kimlik), skeç değil.
+- "Eğer X PS2 oyunu olsaydı" tipi: haber örnekleri Kotaku (The Pitt parodisi), TimeExtension ("PS2 2024'te çıksaydı fragman"), PC Gamer (PS1 demake kanalı). Yani format var, ama bulduklarım yazı/fragman demake, komedi skeç değil. Hesap adı yok -> ölçülemedi.
+- Gamingbible 2026-03: PS2 estetiğinin "ürpertici dönüşü" haberi (başlıktan; içerik açılmadı).
+- Güven: düşük. 2024 trendi 2026'da muhtemelen olgunlaşmış/yorulmuş olabilir (HİPOTEZ; tarihsel artış/düşüş ölçülmedi, Trends erişimi denenmedi).
+
+3) ORTAK MEKANİZMALAR (HİPOTEZ, ölçüm değil; yorum okunmadı — HF-003 "yorum oku" adımı yapılamadı, kısıt)
+- Kanca: ilk saniyede tanınan durum ("POV: ..." = ölçülen Elsman başlıklarının büyük çoğunluğu).
+- Tanınma: herkesin gym'de tanıdığı tip (adam, çalışan, baba). Elsman'ın tüm yüksek klipleri tip/kişi içeriyor.
+- Nostalji: "retro fitness videoları" ilgisi var (AOL "I can't stop watching retro fitness videos", OKUDUM-ÖZET); 2000'ler "antik tarih gibi" yazıları (Substack). İlgi var, ama komedi formatı kanıtı değil.
+- Paylaşılma nedeni (HİPOTEZ): "bu sensin/bu bizim sporcu arkadaş" etiketleme. 2004 gym bro için ek neden: Y/Z kuşağı arkadaşına "baban" şakası; 30-40 yaş için kendi gençliği. İki ayrı kitle -> hangisine yazıldığı belirsizse tıkanır.
+- Yorum şakaları: OKUDUM-ÖZET yok, ölçülmedi. Bilinmiyor.
+
+4) DOYGUNLUK (OKUDUM-ÖZET + ölçüm)
+- Tükenmiş sayılabilecek: gym'de çekim yapan influencer (2024'te "gyms should ban filming" Reddit 26K+ oy, PetaPixel), Joey Swoll "gym positivity" kalıbı (yorum/tepki videosu), ego lift/Sam Sulek (Elsman 1,3M klibi bile onu kullanıyor -> hâlâ çalışıyor ama başkaları da yapıyor). Yani şaka konusu: çok kişi kullanıyor, medyan yine de 40K–120K = tavan değil ama kalabalık.
+- Doygunluk kanıtı ölçülmedi (zaman serisi yok); "tükenmiş" yerine "kalabalık" daha doğru.
+- Yeni açı HİPOTEZLERİ (test edilmedi):
+  a) Zaman farkı: 2004 bro'nun şaşkınlığı (Bluetooth yok, çekim yok, pre-workout yok, iPod, Nokia, "tabla kafa"), modern gym'i anlamaya çalışması. Şakanın öznesi 2004 adam olur, modern gym değil -> "gym influencer çeken telefon" klişesinden uzak durur.
+  b) Estetik farkı: PS2 = 2004 görünümü, 2026 = gerçekçi AI; tek kliple iki çağ (görsel şaka). Boşluk: ölçülen yakın hesaplar gerçek insan çekimi, PS2 hesapları karakter filtresi; ikisinin birleşimi bulunamadı (bu bulunamama = zayıf ipucu).
+  c) Karakter süreklilik: yorumda "devam" talebi (erken sinyal 5) için tek karakterli seri; ölçülen rakiplerde tek karakter yok (tip çeşitliliği), seri kimliği boş olabilir. HİPOTEZ.
+- Risk: gerçek marka/kişi adı kullanma (Sulek vb.) yok; kurgusal kal (KALITE-STANDARTLARI 7).
+
+5) PAKETLEME (ölçülen/okunan)
+- Başlık kalıpları (ÖLÇTÜM, Elsman ham başlıkları): "POV: <durum>", "POV: that guy/one <tip>", "<A> vs. <B>", "Different types of <X> in the gym", "That one gym employee vs. <ünlü isim>".
+- Kullanılan hashtag (ÖLÇTÜM, Elsman YT başlıklarından): #shorts #fitness #gym #comedy / #funny #viral / #trending. Hepsi geniş etiket; hacim büyüme garantisi değil (hf-packaging 2). Etiket rolü: kategori sinyali, ayırıcı değil.
+- Bizim için ADAY (TAHMİN, test edilmemiş): "POV: gym bro from 2004 walks into a 2026 gym", "2004 gym bro vs 2026 gym", #gymtok yerine #2000s #nostalgia #ps2 + #gym. Hiçbiri veriyle doğrulanmadı.
+- Süre/ses/thumbnail: kaynak yok.
+
+6) NEDEN İLGİ / NEREDE TIKANIYOR (sentez)
+- İlgi: tanınma + kişi/tip kancası (ölçülen yüksek klipler). Nostalji ilgisi ayrı doğrulanmış (2024 PS2 filtre, retro fitness) ama komediye çevrilişi kanıtlı değil.
+- Tıkanma (HİPOTEZ + ölçülen veri): (1) viral tek klip, medyan düşük (10-80x); (2) güncel-kültür gönderme klipleri küçük kalıyor (GTA 6/Diamond Gym 23-29K); (3) gym-filming, ego lift, Swoll tepki kalıpları kalabalık; (4) PS2 tarafında trend 2024 çıkışlı, 2026 gücü bilinmiyor.
+- Boşluk adayı: 2004 karakter + PS2 görünümü + 2026 gym tek çerçevede. Doğrudan rakip bulunamadı, ama bulunamamak = aramanın ağ/araç kısıtı olabilir.
+
+7) KISITLAR (Araştırma kısıtları)
+- WebSearch snippet'leri çoğu kez yetersiz; birebir format örneği çıkmadı. Hesap adı uydurmadım; Elsman, Colin McIntyre, Sara Saffari, Joey Swoll arama özetinde isim olarak geçti, handle'ı aracın doğruladığı yerde ölçtüm, diğerlerinde "aynı kişi doğrulanamadı".
+- knowyourmeme.com ve sabukaru.online bu oturumda açılamadı (ağ izni yok) -> PS2 filtre bilgisi arama özetinden, ikinci el.
+- Yorum okuma, Google Trends, Instagram: yapılmadı (yorumlar toplu okunamadı; Trends bu görevde denenmedi; Instagram kapalı).
+- Elsman TikTok n=10 (embed), sabitlenmiş tespit: yok. Medyan/abone ölçüm anının takipçisiyle.
+- Retention, paylaşım, kaydetme, gelir: bilinmiyor.
+
+8) BİR SONRAKİ ADIM (karar Bora'da, 0 kredi)
+- Hesap listesi için Bora'dan 3-5 gerçek örnek video/hesap linki (özellikle "then vs now gym" ve "PS2 skeç") veya YouTube'da elle arama; sonra hesap_olc.py ve yorum okuma.
+SKILL: pazar-istihbarati-olcum v1
