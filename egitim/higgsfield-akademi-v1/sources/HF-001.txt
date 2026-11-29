@@ -1,0 +1,977 @@
+[00:02](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=2.619) [music]
+
+[00:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=10.48) [music]
+
+[00:13](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=13.32) >> Hi, I'm a director. Everything you just
+
+[00:15](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=15.0) saw, I directed. Camera path, [music]
+
+[00:17](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=17.36) the actors, the timing, all of it locked
+
+[00:19](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=19.84) down before I spent a single credit.
+
+[00:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=22.2) This is the new AI video workflow of
+
+[00:24](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=24.0) 2026. The Kixlab plugin right inside
+
+[00:27](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=27.16) Blender. Full cinematic control, no more
+
+[00:29](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=29.64) burning credits. And don't worry about
+
+[00:31](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=31.28) Blender, you don't need to be a 3D
+
+[00:32](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=32.8) artist or a VFX specialist because today
+
+[00:36](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=36.0) I'm going to walk you through five
+
+[00:37](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=37.88) craziest use cases that will completely
+
+[00:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=39.88) change your AI video creation process.
+
+[00:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=42.0) And the last one is where the real
+
+[00:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=44.04) credit saving kicks in. The plugin is
+
+[00:46](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=46.08) free, link's in the description. Let's
+
+[00:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=48.48) get into it. All right, let's get the
+
+[00:49](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=49.72) setup out of the way. Don't skip this,
+
+[00:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=51.56) it's what makes this whole thing
+
+[00:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=53.08) actually work. First, head over to
+
+[00:54](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=54.92) Kixlab, download the plugin, and copy
+
+[00:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=57.04) the bridge URL.
+
+[00:58](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=58.295) >> [music]
+
+[00:58](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=58.48) >> Then open Cloud, go to Connectors, and
+
+[01:00](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=60.88) paste in that link. Next, open Blender,
+
+[01:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=63.48) drag the Kixlab plugin right in, and log
+
+[01:06](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=66.28) into your account.
+
+[01:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=67.465) >> [music]
+
+[01:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=67.6) >> And once you're signed in, the Kixlab
+
+[01:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=68.92) toolbar pops up right in your viewport.
+
+[01:11](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=71.56) Oh, and see this panel? It's basically
+
+[01:13](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=73.28) Kixlab inside Blender. You can drop in
+
+[01:15](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=75.4) assets, build 3D models, or generate a
+
+[01:17](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=77.92) full scene right here. It's super handy.
+
+[01:20](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=80.16) We're driving everything through Cloud
+
+[01:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=81.52) today, but definitely test it out later.
+
+[01:23](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=83.24) And that's it. Cloud, Blender, and
+
+[01:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=85.32) Kixlab are fully synced and ready to go.
+
+[01:28](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=88.12) So I've got a cinematic one continuous
+
+[01:30](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=90.08) shot in my head. Sure, I could just
+
+[01:32](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=92.12) write a prompt, hit generate, and hope
+
+[01:33](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=93.88) for the best. But that's how you burn a
+
+[01:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=95.84) ton of credits. Today, we're doing the
+
+[01:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=98.12) smart version. We built the entire scene
+
+[01:40](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=100.04) first [music] in Blender, every camera
+
+[01:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=102.04) angle, every move, every second,
+
+[01:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=104.16) completely locked down before spending a
+
+[01:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=105.84) single credit. Watch this. I'm just
+
+[01:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=108.04) going to tell Cloud what I want. A
+
+[01:50](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=110.16) corridor,
+
+[01:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=111.351) >> [music]
+
+[01:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=111.36) >> a person walking down it, camera
+
+[01:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=113.84) following behind. Let's see what
+
+[01:55](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=115.56) happens. Oh, and one thing before you
+
+[01:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=117.0) hit enter, and this one matters, switch
+
+[01:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=119.0) to cool work mode and set fable five
+
+[02:00](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=120.521) [music] to high. It runs a build like
+
+[02:02](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=122.32) this a lot more efficiently. All right,
+
+[02:04](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=124.2) Claude's thinking, grabbing his tools,
+
+[02:06](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=126.32) and boom, we're connected. While it
+
+[02:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=128.52) builds, let's look under the hood.
+
+[02:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=130.32) Keexel Bridge links Claude straight to
+
+[02:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=132.68) Blender via one connector. You describe
+
+[02:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=134.88) the scene and camera moves and Claude
+
+[02:17](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=137.16) builds real editable 3D objects, [music]
+
+[02:19](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=139.4) and it doesn't break. The bridge does
+
+[02:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=141.24) all the heavy lifting, forcing Claude to
+
+[02:23](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=143.36) follow solid 3D character rules. Okay,
+
+[02:26](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=146.68) back to Blender.
+
+[02:28](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=148.12) The blocking's ready. All right, let's
+
+[02:30](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=150.12) look around. We've got our corridor and
+
+[02:32](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=152.6) our object.
+
+[02:34](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=154.16) Now, I'm going to press zero
+
+[02:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=155.92) on the keyboard.
+
+[02:37](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=157.52) That's the camera view. And [music]
+
+[02:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=159.2) play. Well, for a first pass, not bad.
+
+[02:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=162.28) But, it's too simple. It definitely
+
+[02:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=164.48) needs more detail and
+
+[02:46](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=166.8) way more interesting camera moves. Let's
+
+[02:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=168.52) fix that.
+
+[02:49](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=169.72) So, back to Claude, I'll type, "Now,
+
+[02:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=171.88) make it more interesting, add texture to
+
+[02:54](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=174.0) the walls,
+
+[02:54](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=174.886) >> [music]
+
+[02:55](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=175.04) >> use different framings, and animate the
+
+[02:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=177.04) lens." Now, let me show you what we got.
+
+[02:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=179.4) Let's see the camera view again. Yeah,
+
+[03:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=181.44) that's much better. It flows very
+
+[03:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=183.6) smoothly from
+
+[03:04](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=184.712) >> [music]
+
+[03:04](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=184.8) >> half an orbit around his back to a full
+
+[03:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=187.0) body profile, and right into a top-down
+
+[03:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=190.16) establishing shot, all in one continuous
+
+[03:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=192.572) [music] move.
+
+[03:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=194.12) Plugin even animated the lens on its
+
+[03:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=196.2) own, and it actually looks pretty
+
+[03:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=198.08) decent. [music] Now, we turn this
+
+[03:19](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=199.76) blocking into a video file.
+
+[03:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=201.76) So, go to output properties, pick a
+
+[03:24](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=204.08) folder, [music]
+
+[03:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=205.2) name the file,
+
+[03:27](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=207.0) media type video,
+
+[03:29](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=209.239) resolution 1920 by 1080, that's your
+
+[03:32](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=212.64) standard [music] 16 by 9.
+
+[03:34](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=214.72) For the frame rate, let's go 24,
+
+[03:36](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=216.84) encoding MPEG-4,
+
+[03:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=219.64) then the view menu,
+
+[03:41](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=221.88) viewport render, press play blast.
+
+[03:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=225.72) That's it. 15 seconds of rendering, and
+
+[03:47](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=227.959) we've got a reference. And now, the
+
+[03:50](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=230.36) whole reason we did this, back to
+
+[03:52](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=232.2) Claude,
+
+[03:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=233.24) I drop my assets into the chat,
+
+[03:55](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=235.64) and here's the twist. [music] I'm going
+
+[03:56](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=236.84) to ask write a 30-second C dance prompt
+
+[04:00](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=240.44) based on this video blocking. Read the
+
+[04:02](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=242.56) input video and write out the prompt
+
+[04:04](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=244.68) second by second to match the camera
+
+[04:06](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=246.76) moves in the clip. Now, we'll space this
+
+[04:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=248.902) [music] prompt
+
+[04:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=250.2) into Kick field, choose C dance 2.5,
+
+[04:13](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=253.92) set the [music] time to 30 seconds to
+
+[04:15](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=255.72) match our blocking,
+
+[04:17](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=257.32) and hit generate.
+
+[04:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=275.103) >> [groaning and screaming]
+
+[04:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=284.273) [groaning]
+
+[04:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=288.4) >> And look at that. That's the exact same
+
+[04:50](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=290.4) shot. The tilt up hits right on [music]
+
+[04:52](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=292.88) cue.
+
+[04:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=293.919) The camera sweeps behind him and reveals
+
+[04:56](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=296.6) the guards at the perfect moment.
+
+[04:58](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=298.96) And that side profile tracking shot
+
+[05:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=301.76) stays locked the entire time.
+
+[05:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=303.88) I promise you you could not get this
+
+[05:05](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=305.919) result with just a text prompt. Trust
+
+[05:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=307.919) me, I've tried. You burn way more time,
+
+[05:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=310.48) waste way more credits, and the camera
+
+[05:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=312.919) still drifts around. Look at what
+
+[05:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=314.96) happens with the exact same prompt and
+
+[05:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=316.32) assets, but without the 3D blocking.
+
+[05:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=344.48) That's the real difference right there.
+
+[05:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=345.88) If you're a beginner, you can pull this
+
+[05:47](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=347.28) off in minutes with a simple prompt to
+
+[05:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=348.88) Claude. And if you already know Blender,
+
+[05:50](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=350.96) your own key frames are now directly
+
+[05:52](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=352.72) steering the AI model. All right, let's
+
+[05:55](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=355.04) move forward.
+
+[05:55](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=355.72) >> Nobody's human at 6:00. Make it 7:00. We
+
+[05:58](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=358.36) skip the traffic.
+
+[06:00](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=360.64) It's not a vote.
+
+[06:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=363.0) Told you you'd say that.
+
+[06:06](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=366.32) >> Dialogue, easily the hardest thing to
+
+[06:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=368.32) pull off any AI video. Every model
+
+[06:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=370.2) struggles with spatial orientation. The
+
+[06:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=372.6) room breaks, positions flip, and to get
+
+[06:15](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=375.2) one clean result you batch a ton,
+
+[06:17](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=377.6) burning credits, and usually it's still
+
+[06:19](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=379.8) not perfect. But Blender plugin
+
+[06:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=381.76) completely changes the game. So, to show
+
+[06:24](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=384.0) what it can really do, I built a
+
+[06:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=385.64) dialogue scene using Blender that's hard
+
+[06:28](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=388.0) on purpose. Six people at a table, four
+
+[06:30](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=390.44) cuts, 30 seconds. Every single cut has
+
+[06:33](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=393.48) to match. Who's sitting where, who's
+
+[06:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=395.32) talking, where everyone's looking. But
+
+[06:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=398.0) at the end, I'm going to run the exact
+
+[06:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=399.56) same scene with just a raw prompt, no
+
+[06:41](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=401.96) Blender at all.
+
+[06:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=402.829) >> [music]
+
+[06:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=402.88) >> You'll see them side by side, so don't
+
+[06:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=404.88) skip. First up, blocking. I'll ask for a
+
+[06:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=408.08) new project,
+
+[06:49](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=409.96) one round table, six [music] people
+
+[06:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=411.64) around it,
+
+[06:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=413.0) no faces or bodies yet. By the way, in
+
+[06:55](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=415.2) film this is called pre-vis. Real
+
+[06:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=417.08) directors do this before touching a
+
+[06:58](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=418.88) single light, figuring out camera spots,
+
+[07:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=421.28) shoulder frames, and eye lines.
+
+[07:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=423.134) >> [music]
+
+[07:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=423.32) >> Studios hire entire teams just for this,
+
+[07:06](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=426.2) and you can get it all done with a
+
+[07:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=427.56) single request.
+
+[07:09](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=429.24) Okay. Everyone's in position, but I
+
+[07:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=432.12) don't want a boring static camera here.
+
+[07:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=434.2) Let's add a slow camera movement. Now,
+
+[07:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=436.88) I'm not going to just ask for a
+
+[07:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=438.28) cinematic camera movement. That's how
+
+[07:20](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=440.04) you end up with AI slop. I'm giving
+
+[07:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=442.04) Claude an actual shot list, just like
+
+[07:24](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=444.75) >> [music]
+
+[07:24](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=444.76) >> briefing a camera operator, got your
+
+[07:26](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=446.72) rails, targets, and in this case four
+
+[07:29](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=449.44) specific cuts. Now, let's look at what
+
+[07:31](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=451.32) we have in Blender.
+
+[07:34](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=454.16) Okay.
+
+[07:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=455.56) This is looking clean,
+
+[07:37](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=457.2) but
+
+[07:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=458.16) that might be the problem. It's too
+
+[07:40](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=460.12) smooth. There's no weight to it, no
+
+[07:43](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=463.12) handheld feel at all. Let's fix that.
+
+[07:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=465.72) So, again, in Claude, I'm just going to
+
+[07:47](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=467.28) ask for
+
+[07:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=468.92) some more natural handheld movement.
+
+[07:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=471.72) I want to keep it subtle.
+
+[07:54](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=474.08) Let's run it. Yeah, now it's alive. Look
+
+[07:56](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=476.92) at the orbit. It sways [music] slightly
+
+[07:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=479.28) like someone's actually carrying the
+
+[08:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=481.24) rig.
+
+[08:02](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=482.32) Blocking is locked.
+
+[08:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=483.76) The camera feels pretty natural. Now,
+
+[08:05](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=485.96) these gray boxes just need [music] faces
+
+[08:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=488.2) and the dialogue. This is my favorite
+
+[08:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=490.0) part. I don't even have to write the
+
+[08:11](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=491.84) dialogue. Claude does. Think about it.
+
+[08:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=494.44) Claude built the camera setup, so it
+
+[08:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=496.12) knows every shot inside and out. I'm
+
+[08:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=498.56) just going to attach my blocking render
+
+[08:20](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=500.76) and ask for the prompt. And it hands
+
+[08:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=502.32) back this.
+
+[08:23](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=503.96) With this, I'm off to Cinema Studio
+
+[08:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=505.64) again. Let's run it.
+
+[08:27](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=507.12) >> 6:00 a.m. sharp, the van leaves with or
+
+[08:29](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=509.6) without you.
+
+[08:30](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=510.36) >> Nobody's human at 6:00. Make it 7:00. We
+
+[08:33](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=513.039) skip the traffic.
+
+[08:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=515.28) It's not a vote.
+
+[08:37](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=517.64) Told you he'd say that.
+
+[08:41](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=521.12) Kid, you got the keys?
+
+[08:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=522.4) >> Yeah, yeah.
+
+[08:43](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=523.32) >> 6:00 works.
+
+[08:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=524.12) >> Doors locked, engine warm, phones off.
+
+[08:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=525.76) We do this once. And if the gate's shut,
+
+[08:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=528.12) then we wait.
+
+[08:49](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=529.44) Quietly. I know.
+
+[08:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=531.211) >> [snorts]
+
+[08:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=531.24) >> Fine. 6:00, but I'm not carrying
+
+[08:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=533.2) anybody's coffee.
+
+[08:54](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=534.68) >> 5:30. I'll warm her up myself.
+
+[08:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=537.4) >> Look at that. Six people and zero seat
+
+[09:00](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=540.04) swaps. And every single line lands on
+
+[09:02](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=542.76) the right face. This is studio-level
+
+[09:04](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=544.68) consistency built in [music] three quick
+
+[09:06](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=546.48) iterations. But, don't take my word for
+
+[09:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=548.839) it. Here's the test. The exact same
+
+[09:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=550.76) prompt, same references, but without the
+
+[09:13](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=553.52) Blender blockout. Let's see what
+
+[09:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=554.96) happens. Look at this. [music] People
+
+[09:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=556.64) swap seats every take. Here, the purple
+
+[09:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=558.96) guy is next to yellow. Now, he's next to
+
+[09:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=561.44) blue.
+
+[09:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=561.996) >> [music]
+
+[09:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=562.16) >> We can't edit a scene together like
+
+[09:23](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=563.56) this. The 180° rule, gone. And you know
+
+[09:26](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=566.839) what? I never got the right shot and
+
+[09:28](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=568.92) burned almost 5,000 credits trying. A
+
+[09:31](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=571.52) quick pause before we see the next
+
+[09:32](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=572.96) craziest [music] use case. About 70% of
+
+[09:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=575.16) you watching right now are unsubscribed.
+
+[09:37](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=577.24) Can you please do me one favor? Hit the
+
+[09:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=578.84) button. It [music] takes a second, costs
+
+[09:40](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=580.88) you nothing, and every subscriber means
+
+[09:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=582.96) we get to go way bigger on the next
+
+[09:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=584.44) build.
+
+[09:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=585.44) Deal? Okay, back to work. All right. The
+
+[09:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=588.32) dialogue proved the control works. Now,
+
+[09:50](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=590.96) let's have some fun.
+
+[10:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=608.32) This section is all about high-end
+
+[10:09](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=609.68) camera moves. Three of the most vital
+
+[10:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=612.04) tricks used in music videos, action
+
+[10:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=614.48) films, and these normally take a full
+
+[10:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=616.56) crew, heavy cranes, or hours of painful
+
+[10:19](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=619.76) manual key framing. We're skipping all
+
+[10:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=621.76) of that and just [music] describing what
+
+[10:23](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=623.84) we want. Same workflow, I'm just asking
+
+[10:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=625.76) Claude for the move like I'm talking to
+
+[10:28](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=628.24) a real DOP.
+
+[10:30](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=630.4) And let's see what we got. Ooh.
+
+[10:32](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=632.8) Check this out. Three scenes, one
+
+[10:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=635.16) continuous orbit,
+
+[10:36](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=636.667) >> [music]
+
+[10:36](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=636.76) >> wraps around the crew by the car, loops
+
+[10:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=639.08) around the basketball play mid shot, and
+
+[10:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=642.0) lands on the hero while the car drifts
+
+[10:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=644.64) around him. Next up, the floor rise. You
+
+[10:47](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=647.36) see this everywhere in music videos, and
+
+[10:49](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=649.56) even [music] films. The camera rockets
+
+[10:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=651.68) up through a building, revealing a brand
+
+[10:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=653.68) new world on every floor. Usually,
+
+[10:55](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=655.36) that's a week of stitching takes
+
+[10:56](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=656.88) together in post, but here's how I did
+
+[10:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=659.28) it. This is my request to Claude.
+
+[11:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=661.6) Let's see what we got in the blender.
+
+[11:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=663.32) Ooh, love the shot. The perspective is
+
+[11:05](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=665.92) spot on. And look at that camera move.
+
+[11:09](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=669.24) So smooth.
+
+[11:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=670.72) Now, for the last camera movement, the
+
+[11:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=672.4) robo [music] arm. This mimics those
+
+[11:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=674.24) crazy commercial rigs that whip to a
+
+[11:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=676.16) frame and instantly lock into place.
+
+[11:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=678.88) Here's my request to Claude.
+
+[11:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=681.36) Let's send it and see what we get. Now,
+
+[11:23](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=683.24) check out the blender video. The camera
+
+[11:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=685.24) shoots right up through the floor.
+
+[11:27](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=687.839) Look at this. [music] It's running
+
+[11:29](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=689.8) along a path with control points along
+
+[11:32](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=692.52) the way.
+
+[11:33](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=693.72) Now, if I want to tweak an angle, I can
+
+[11:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=695.44) just grab a point and drag it.
+
+[11:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=698.08) Zero re-prompting needed.
+
+[11:40](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=700.16) And one more nice touch, it's not locked
+
+[11:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=702.16) on the head. The camera follows a
+
+[11:44](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=704.52) separate target moving next to it. That
+
+[11:47](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=707.16) small offset is what makes this feel
+
+[11:49](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=709.16) super realistic. Okay, now if you claw
+
+[11:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=711.6) the gray box render, the character
+
+[11:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=713.4) sheet, and all the assets. Simple rule
+
+[11:56](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=716.08) here, the gray box handles camera timing
+
+[11:58](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=718.72) and the references handle visuals.
+
+[12:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=721.8) Let's run the prompt in Cinema Studio
+
+[12:04](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=724.2) and see what we get.
+
+[12:19](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=739.503) >> [laughter]
+
+[12:35](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=755.2) >> Oh. Come on now. Every single camera
+
+[12:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=758.16) move landed exactly where I set it.
+
+[12:41](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=761.0) Text prompts alone could never pull this
+
+[12:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=762.92) off.
+
+[12:43](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=763.839) To prove it yet again, [music] let's do
+
+[12:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=765.6) a test. Same prompt but no blocking.
+
+[12:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=768.56) We'll let the AI handle the camera all
+
+[12:50](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=770.52) on its own.
+
+[12:52](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=772.6) Total slob.
+
+[12:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=773.563) >> [music]
+
+[12:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=773.92) >> The camera spins a full 180 on its own
+
+[12:56](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=776.24) axis like
+
+[12:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=777.52) it completely missed the point. And for
+
+[12:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=779.48) some reason it's shooting [music] the
+
+[13:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=781.2) character top down right over the head.
+
+[13:04](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=784.36) The character's
+
+[13:05](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=785.8) shrunk between shots, too.
+
+[13:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=788.16) The far move is okay, but that final
+
+[13:11](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=791.08) robot arm shot totally lost. The 3D
+
+[13:13](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=793.96) version worked on the very first try,
+
+[13:15](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=795.96) and honestly, this is the whole point.
+
+[13:17](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=797.96) Blender locks the motion and Cidence
+
+[13:20](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=800.52) builds the world around it. The camera
+
+[13:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=802.56) doesn't have to guess because every
+
+[13:24](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=804.36) position is already mapped, but now
+
+[13:26](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=806.36) let's move on to the next one.
+
+[13:33](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=813.64) So, we've done movies, dialogues, music
+
+[13:36](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=816.16) videos. Now, let's make an ad that
+
+[13:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=818.8) sells.
+
+[13:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=819.414) >> [music]
+
+[13:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=819.56) >> You know the style. Can explodes into
+
+[13:41](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=821.88) slices, fruit cracks open, ice floats,
+
+[13:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=825.24) and everything freezes midair. That's
+
+[13:47](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=827.4) hypermotion, and it's usually the most
+
+[13:49](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=829.64) expensive shot you can make. But, the
+
+[13:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=831.44) real nightmare on these projects isn't
+
+[13:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=833.28) rendering, it's the client changes.
+
+[13:55](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=835.6) Every single node means starting over
+
+[13:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=837.08) from scratch, and that's where Blender
+
+[13:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=839.08) saves the day. Plus, this is the easiest
+
+[14:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=841.2) workflow in the whole video. The can is
+
+[14:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=843.52) just a cylinder, the ice is just cubes,
+
+[14:06](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=846.4) and the lemons are just spheres. No
+
+[14:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=848.6) faces, no hands to mess up. It's pure
+
+[14:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=850.76) camera work and timing. And it all
+
+[14:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=852.96) starts with just one quick message to
+
+[14:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=854.4) Clock.
+
+[14:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=858.68) Let's see what we got.
+
+[14:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=861.16) Yeah, just like that. The 10-scene
+
+[14:23](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=863.32) skeleton is built.
+
+[14:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=865.0) And now,
+
+[14:26](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=866.28) let's generate the whole ad.
+
+[14:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=897.72) Okay, let's say I want to show this to a
+
+[14:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=899.32) client and send this version. The client
+
+[15:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=901.76) might come back and say, "The opening is
+
+[15:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=903.36) boring, the can just pops up, we can't
+
+[15:05](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=905.88) tell the flavors apart, and where's the
+
+[15:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=908.0) logo?" Anyone who's done client work
+
+[15:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=910.48) knows the pain. But, instead of batching
+
+[15:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=912.64) and rewriting the prompt, I'm just going
+
+[15:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=914.6) to go back into Blender and recut the
+
+[15:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=916.4) story. Next, I'm about to edit line by
+
+[15:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=918.68) line what the camera does, how the can
+
+[15:20](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=920.839) moves, and where the fruit flies.
+
+[15:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=922.25) [music] That's my request. Notice that
+
+[15:24](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=924.96) scene seven is completely blank. I don't
+
+[15:27](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=927.04) bother blocking liquid. Keep it black in
+
+[15:29](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=929.24) the blockout and let the AI fill it in
+
+[15:31](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=931.36) later. Now, it feels like a totally
+
+[15:33](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=933.4) different commercial. The opening is an
+
+[15:36](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=936.04) actual event. Lime hits the water like
+
+[15:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=938.48) bullet. The [music] can shoots up,
+
+[15:40](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=940.4) freezes, and splits open like sliced
+
+[15:43](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=943.16) fruit. The extra cans use colors to show
+
+[15:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=945.48) different flavors. One line of text
+
+[15:47](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=947.72) tells the model which flavor goes where.
+
+[15:50](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=950.24) We've got the glass shot, the levitating
+
+[15:52](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=952.0) ring, and the logo popping up one letter
+
+[15:54](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=954.88) at a time. So, for now, every cut hits
+
+[15:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=957.2) right on time, but the movement feels a
+
+[15:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=959.12) bit too smooth for me. Real commercials
+
+[16:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=961.12) don't run at just one speed. I'm going
+
+[16:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=963.48) to try to fix this for changing the
+
+[16:05](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=965.08) blocking a little bit. So, soda ads need
+
+[16:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=967.48) fast, snappy motion. The camera slams
+
+[16:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=970.04) in, pauses for a beat, and accelerates
+
+[16:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=972.96) into the next cut. That's the speed
+
+[16:14](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=974.84) ramp. That's exactly what we wanted.
+
+[16:17](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=977.24) Watch right in the middle, he slows
+
+[16:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=978.72) down, and that cut hits right on the
+
+[16:20](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=980.92) speed ramp. No hard cuts or anything, it
+
+[16:23](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=983.64) just glides right into the next shot.
+
+[16:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=985.76) So, I'm running this prompt in Cinema
+
+[16:27](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=987.0) Studio,
+
+[16:28](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=988.24) and this is what we have on the first
+
+[16:30](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=990.0) try.
+
+[17:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1021.0) All right, onto the final shot.
+
+[17:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1038.186) >> [music]
+
+[17:20](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1040.76) >> LET'S GO!
+
+[17:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1042.116) >> [laughter]
+
+[17:26](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1046.839) >> YOU CRAZY!
+
+[17:33](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1053.0) >> 19 SHOTS IN 30 SECONDS, and all of it
+
+[17:36](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1056.16) was blocked in Blender [music] first.
+
+[17:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1058.08) Okay, here's our project, the location
+
+[17:40](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1060.4) and the car right where we animated it.
+
+[17:43](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1063.0) Here's the rig, and around it are all
+
+[17:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1065.48) the cameras from the shot. Switch lenses
+
+[17:47](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1067.8) with just one click. That's the whole
+
+[17:49](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1069.56) setup. Same workflow as before, just on
+
+[17:52](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1072.28) a massive scale. I won't bore you by
+
+[17:54](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1074.2) walking through 19 separate shots. The
+
+[17:56](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1076.08) full [snorts] blocking master file is
+
+[17:57](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1077.48) down [music] in the description. Go grab
+
+[17:58](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1078.92) it and try it yourself. But, here's my
+
+[18:00](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1080.72) setup. Four simple assets, two
+
+[18:02](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1082.88) characters, the car, and the location.
+
+[18:05](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1085.48) I'll also attach the video render and
+
+[18:06](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1086.96) just
+
+[18:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1087.312) >> [music]
+
+[18:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1087.52) >> define what the gray boxes are and the
+
+[18:09](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1089.6) characters acting. Look at how the
+
+[18:11](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1091.48) performance translated. His manic energy
+
+[18:13](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1093.68) comes through, and her body actually
+
+[18:16](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1096.16) reacts to the lateral G-forces of every
+
+[18:18](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1098.84) drift. Now, here's the real secret. That
+
+[18:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1101.04) blocking file doesn't just belong to the
+
+[18:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1102.96) specific night chase. It belongs to you.
+
+[18:25](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1105.68) Every prompt has [music] two halves.
+
+[18:27](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1107.64) Half one is the structural log. That's
+
+[18:29](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1109.6) your reference video, the cuts, the
+
+[18:31](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1111.16) camera, the timing. That part never
+
+[18:33](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1113.72) changes. Half two is the style layer,
+
+[18:37](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1117.12) what the world actually looks like. So,
+
+[18:38](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1118.752) [music]
+
+[18:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1119.36) to change the genre, you don't rewrite
+
+[18:41](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1121.36) the movie. You just change the look.
+
+[18:43](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1123.92) Watch. Same edit, three different
+
+[18:45](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1125.96) worlds. First, 2.5D, which is [music] an
+
+[18:48](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1128.88) in-between 2D and 3D. New style, new
+
+[18:51](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1131.52) characters, but the exact same camera
+
+[18:53](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1133.52) movement. Or, [music] full 2D ink on
+
+[18:56](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1136.16) paper. Or, 3D toy box style. Every cut
+
+[18:59](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1139.52) and every drift matches [music] frame
+
+[19:01](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1141.6) for frame across all three. Now, if you
+
+[19:03](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1143.4) run a studio or pitch to clients, this
+
+[19:05](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1145.24) is the whole game. You can pitch three
+
+[19:07](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1147.0) visual worlds in a single day. The
+
+[19:08](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1148.92) client picks their favorite, and the
+
+[19:10](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1150.92) edit is already approved because the
+
+[19:12](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1152.68) foundation hasn't changed. So, grab the
+
+[19:15](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1155.16) master file in the description, turn it
+
+[19:17](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1157.12) into your world I'd never think of, and
+
+[19:19](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1159.52) drop it in [music] our Discord. In the
+
+[19:21](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1161.04) next video, I'll break down the best
+
+[19:22](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1162.8) community renders. That's the whole
+
+[19:24](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1164.72) framework. Block it in 3D, lock the
+
+[19:27](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1167.04) camera, and make the AI execute your
+
+[19:29](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1169.44) shot instead of rolling the dice. This
+
+[19:31](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1171.8) workflow is brand new, so get in early
+
+[19:34](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1174.4) before everyone else catches on. Grab
+
+[19:36](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1176.32) the master file in the description, and
+
+[19:37](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1177.96) as always, if you find this video
+
+[19:39](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1179.56) helpful, hit the like button, subscribe,
+
+[19:42](https://www.youtube.com/watch?v=OiULPvTJ-0E&t=810s&t=1182.32) and I'll see you guys in the next one.and I'll see you guys in the next one.
+
+

@@ -1,0 +1,25 @@
+{
+  "project_id": "EXAMPLE",
+  "aspect_ratio": "9:16",
+  "shots": [
+    {
+      "id": "S01",
+      "start_s": 0,
+      "duration_s": 5,
+      "purpose": "hook",
+      "asset_ids": [],
+      "camera": {
+        "framing": "medium",
+        "path": "static",
+        "direction": "front"
+      },
+      "action": "",
+      "dialogue": "",
+      "audio": "",
+      "continuity_in": "",
+      "continuity_out": "",
+      "constraints": [],
+      "qa_criteria": []
+    }
+  ]
+}

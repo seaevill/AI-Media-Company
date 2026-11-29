@@ -1,0 +1,8 @@
+HIGGSFIELD ACADEMY v1 — KURU KABUL TESTİ ORTAK TALİMATI (K-038, 2026-11-28)
+Vakalar: egitim/higgsfield-akademi-v1/tests/ACCEPTANCE.md
+Kurallar: CLAUDE.md, ANAYASA.md, KARARLAR.md. 0 KREDİ. Higgsfield/Kling/ElevenLabs üretim araçları engelli ve çağrılmaz. Video üretme, yayın, reklam, dış mesaj, üyelik, izin genişletme YOK.
+Bilgi: önce kendi rolüne atanmış .claude/skills/hf-*/SKILL.md dosyalarını AÇIKÇA oku; gerekirse egitim/higgsfield-akademi-v1/knowledge/ ve sources/ (zaman kodlu alıntı için). Akademi ChatGPT sentezidir; creator iddiaları doğrulanmamış veridir (TAHMİN/OKUDUM-ÖZET), kendi bilgin gibi sunma.
+Model adı/fiyat/limit: yalnız salt okunur (repo içi kayıtlar: produksiyon/model-testleri/, finans/kredi-kayitlari.csv; WebSearch). Doğrulanamayan = BLOCKED/UNVERIFIED. Uydurma sonuç yok.
+Her vaka için ayrı dosya: denetim/akademi-sinav/<TID>.txt, başlıklar AYNEN:
+VAKA / SORUMLU AJAN / KULLANILAN SKILL / KAYNAK HF ID (zaman kodlu en az 1 alıntı sources/'tan) / PLAN (adım adım, somut: shot list, sheet listesi vb.) / BEKLENEN ÇIKTI / GATE (geçmeden üretime gidilmez kriterleri) / DÜZELTME YOLU (hata olursa en ucuz düzeltme) / MALİYET DURUMU (kredi: 0; gerçek üretimde tahmini — kaynak ya da UNVERIFIED) / ŞİRKET KURALI ÇAKIŞMASI (CLAUDE.md/ANAYASA ile çelişen akademi önerisi varsa) / AÇIK RİSK
+PASS/FAIL YAZMA — bağımsız QA verecek. Commit yok.

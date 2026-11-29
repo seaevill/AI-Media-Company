@@ -1,0 +1,1 @@
+job_id,scene_id,take_id,model,model_version,reference_ids,prompt_path,settings_path,estimated_credits,actual_credits,actual_duration_seconds,output_path,qa_status,error_code,evidence_timecode,correction,retest_result,selected,notes

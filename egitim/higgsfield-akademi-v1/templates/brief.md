@@ -1,0 +1,11 @@
+# Production brief
+- Proje / amaç / kitle / dil / platform:
+- Tür / süre / aspect / stil:
+- Orijinal girdi ve kullanım hakları:
+- Karakter / mekân / prop / ürün bilgisi:
+- Hikâye ve izleyici sonucu:
+- Zorunlu içerik / korunacak özellik / yasaklar:
+- Kredi bütçesi / retry limiti / yetki:
+- Araç ve model desteği (gerçek kontrol):
+- Teslimatlar (video, kaynak, kısa varyantlar, metadata):
+- QA onay kriteri / yayın yetkisi:

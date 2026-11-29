@@ -1,0 +1,445 @@
+[00:00](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=0.0) In this video, [music] I will show you a
+
+[00:01](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=1.32) full three-step tutorial on how to
+
+[00:03](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=3.16) monetize faceless YouTube videos from
+
+[00:04](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=4.76) scratch using the newest GPT-6, which is
+
+[00:07](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=7.56) better [music] and faster than ever. Two
+
+[00:09](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=9.48) months ago, I showed you one of the
+
+[00:10](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=10.88) possible ways to build a faceless
+
+[00:12](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=12.48) channel. Since then, [music] everything
+
+[00:14](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=14.56) got an upgrade. Faceless channels are
+
+[00:16](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=16.32) exploding right now, and a lot of the
+
+[00:18](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=18.08) creators who started back then [music]
+
+[00:19](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=19.8) are already getting paid. Today, I'll
+
+[00:21](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=21.68) show you how to ride this wave, not just
+
+[00:23](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=23.52) for a quick trend, but to [music] turn
+
+[00:25](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=25.16) it into a long-term passive income
+
+[00:27](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=27.0) stream. And I'm giving you everything
+
+[00:29](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=29.0) from my AI converting thumbnails guide
+
+[00:31](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=31.36) to the special skills I use [music] to
+
+[00:33](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=33.16) write engaging scripts and to find ideas
+
+[00:35](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=35.28) that pull thousands of subscribers from
+
+[00:37](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=37.4) scratch. Hi, I'm Adil. [music] Today,
+
+[00:39](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=39.84) we're making a full faceless video using
+
+[00:41](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=41.76) GPT-6 and Hixle MCP with three steps.
+
+[00:45](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=45.04) Let's get into it. So, step one is to do
+
+[00:46](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=46.96) a quick setup. Go to Hixle AI, open MCP
+
+[00:49](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=49.72) and CLI, and copy the install command.
+
+[00:52](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=52.36) It automatically redirects you to
+
+[00:53](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=53.84) ChatGPT. Click install plugin, hit
+
+[00:56](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=56.32) allow, and that's it. ChatGPT and Hixle
+
+[00:59](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=59.04) now work together. The link to the
+
+[01:00](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=60.56) connector, along with all the skills and
+
+[01:02](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=62.2) prompts we'll be using today, are down
+
+[01:03](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=63.84) below. And Hixle MCP basically gives it
+
+[01:06](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=66.44) hands, creating images, videos, voice,
+
+[01:09](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=69.6) everything in one place. Now, step two
+
+[01:12](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=72.72) is picking the niche. And before you
+
+[01:14](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=74.24) start your channel, you need to know one
+
+[01:16](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=76.08) metric. It's called RPM. RPM is how much
+
+[01:19](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=79.44) YouTube pays you per thousand views, and
+
+[01:21](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=81.72) it's wildly different depending on the
+
+[01:23](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=83.24) niche. A quick pro tip to know which
+
+[01:25](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=85.4) faceless niches actually get monetized
+
+[01:27](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=87.64) is [music] using VidIQ. Just look up
+
+[01:29](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=89.48) channels that perform the best and check
+
+[01:31](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=91.8) how much money they make on
+
+[01:32](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=92.96) monetization. But, the three niches that
+
+[01:35](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=95.08) pay the most right now are finance,
+
+[01:36](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=96.96) tech, and education. I'm going to go
+
+[01:38](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=98.96) with edutainment again, same as last
+
+[01:40](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=100.76) time, and I have [music] two reasons.
+
+[01:42](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=102.72) First, it works for everyone, and people
+
+[01:45](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=105.32) actually watch to the end. And second,
+
+[01:47](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=107.28) it's evergreen. An educational video
+
+[01:49](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=109.48) works the same [music] two years from
+
+[01:51](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=111.12) now as it does this week. Trends die,
+
+[01:53](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=113.52) this one doesn't. And remember, faceless
+
+[01:56](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=116.0) channels started five years ago are
+
+[01:57](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=117.68) still pulling in millions of views and
+
+[01:59](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=119.88) generating passive income today. You're
+
+[02:01](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=121.76) basically building an investment
+
+[02:02](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=122.96) portfolio for your future and your
+
+[02:04](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=124.8) channel is the asset. Okay, niche
+
+[02:06](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=126.92) picked. Now I'm going to the last and
+
+[02:08](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=128.96) the most interesting step, generating
+
+[02:10](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=130.92) the video itself. For this, I upload my
+
+[02:13](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=133.16) custom prompt skill, which automatically
+
+[02:15](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=135.0) writes in all the key details so you
+
+[02:16](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=136.72) avoid [music] generic ad x law, keeping
+
+[02:18](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=138.88) the video dynamic and maximizing viewer
+
+[02:21](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=141.08) retention. Steal the skill in the
+
+[02:22](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=142.76) description for free and to be clear
+
+[02:24](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=144.4) about what's happening we're borrowing
+
+[02:26](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=146.48) format, not the videos. That's the
+
+[02:28](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=148.04) difference between inspiration and a
+
+[02:29](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=149.6) reused content strike. Chat GPT studies
+
+[02:32](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=152.2) why those videos work and then rewrites
+
+[02:34](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=154.24) everything in its own words. And one
+
+[02:36](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=156.0) more thing, see how I wrote original
+
+[02:38](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=158.28) research, real insights, no template.
+
+[02:40](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=160.72) Keep that phrase [music] in mind cuz it
+
+[02:42](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=162.32) matters more than it looks. Now, look at
+
+[02:44](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=164.6) what GPT-6 is doing. [music] It's
+
+[02:46](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=166.44) researching every single claim, checking
+
+[02:48](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=168.6) facts against real sources. I didn't ask
+
+[02:50](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=170.76) for any of this, it just does it. And
+
+[02:53](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=173.4) this research is exactly what a lazy
+
+[02:55](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=175.48) template channel cannot fake.
+
+[02:57](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=177.76) Okay, script is done. Now the [music]
+
+[02:59](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=179.48) part that used to require a full-time
+
+[03:01](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=181.0) editor, the video itself. To make it,
+
+[03:03](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=183.48) I'm just typing in my prompt for the
+
+[03:05](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=185.36) video
+
+[03:07](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=187.2) and off it goes. The MCP splits the
+
+[03:09](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=189.239) script into clips, generates every
+
+[03:11](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=191.0) single shot from scratch, matches the
+
+[03:12](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=192.84) voiceover and the music automatically.
+
+[03:14](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=194.537) [music] And look at this, it's editing
+
+[03:16](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=196.28) itself. The cuts land on the voiceover,
+
+[03:18](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=198.76) the music [music] sits underneath, the
+
+[03:20](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=200.4) picture changes every few seconds. I
+
+[03:22](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=202.56) haven't opened an editing app once.
+
+[03:24](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=204.84) While the surrender, let's talk about
+
+[03:26](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=206.36) the part you actually clicked for, the
+
+[03:28](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=208.08) money. [music]
+
+[03:28](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=208.88) So the channel that started this whole
+
+[03:30](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=210.04) experiment makes 39,500 a month from
+
+[03:33](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=213.16) AdSense alone with this exact type of
+
+[03:35](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=215.08) content. And if you're thinking, "Sure,
+
+[03:36](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=216.88) but they have millions of [music]
+
+[03:38](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=218.12) subscribers." I have good news. Views
+
+[03:40](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=220.959) don't depend on your subscriber count.
+
+[03:42](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=222.959) If people watch a video, YouTube pushes
+
+[03:45](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=225.0) it to non-subscribers [music]
+
+[03:46](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=226.6) and the bar to start earning hasn't
+
+[03:48](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=228.56) changed. A thousand subscribers, 4,000
+
+[03:51](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=231.2) watch hours and you're in partner
+
+[03:52](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=232.88) program. At three videos a week, at this
+
+[03:55](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=235.4) speed, those numbers stop being scary,
+
+[03:57](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=237.767) >> [music]
+
+[03:57](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=237.96) >> which leaves us one question. The one I
+
+[04:00](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=240.32) already know is in the comments. Okay,
+
+[04:02](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=242.04) but won't YouTube just demonetize all of
+
+[04:04](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=244.4) this? AI channels are monetizing right
+
+[04:06](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=246.6) now. What YouTube kills is lazy content.
+
+[04:09](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=249.84) Mass-produced templates, videos designed
+
+[04:12](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=252.16) to upset [music] people for clicks. Now,
+
+[04:15](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=255.04) think about what we just made. Research
+
+[04:17](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=257.12) script, every visual generated from
+
+[04:19](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=259.12) scratch, real edit. And remember the
+
+[04:21](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=261.56) phrase from our first prompt? Original
+
+[04:23](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=263.48) research, real insights, [music] no
+
+[04:25](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=265.24) template. That's why it was there. If
+
+[04:27](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=267.52) your content is actually worth watching,
+
+[04:29](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=269.32) this policy is the best thing that ever
+
+[04:31](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=271.04) happened to you, because it just wiped
+
+[04:32](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=272.84) out everyone who was doing it lazy.
+
+[04:34](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=274.88) Okay, the video's done. Let's watch it.
+
+[04:37](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=277.32) >> You have never really seen the Great
+
+[04:39](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=279.0) Pyramid.
+
+[04:40](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=280.36) Its smooth, white shell was stripped
+
+[04:42](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=282.36) long ago.
+
+[04:43](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=283.68) What we stare at is the raw stone
+
+[04:45](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=285.56) beneath.
+
+[04:47](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=287.76) 4,000 years of records keep their wages
+
+[04:50](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=290.44) and their daily bread.
+
+[04:52](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=292.08) And yet, not one drawing of the building
+
+[04:53](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=293.8) itself survives.
+
+[04:58](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=298.0) Now, cosmic [music] ray scans expose a
+
+[05:00](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=300.24) void hidden in the core, the first new
+
+[05:02](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=302.72) chamber found inside since medieval
+
+[05:04](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=304.76) time.
+
+[05:06](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=306.08) >> I only showed you a piece so I wouldn't
+
+[05:07](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=307.32) waste time. The full version is in the
+
+[05:09](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=309.04) description.
+
+[05:09](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=309.818) >> [music]
+
+[05:10](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=310.08) >> And one video is nice, but one video
+
+[05:12](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=312.16) isn't a channel. Now, watch this.
+
+[05:15](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=315.058) >> [music]
+
+[05:15](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=315.24) >> I'm going to type in a super simple
+
+[05:16](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=316.6) prompt for the next video
+
+[05:19](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=319.32) and hit enter.
+
+[05:20](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=320.919) And now it's making thumbnails for AB
+
+[05:22](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=322.56) testing, titles, descriptions, and two
+
+[05:25](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=325.36) more full videos. But not just any
+
+[05:27](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=327.44) random thumbnails. You need high CTR
+
+[05:29](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=329.52) thumbnails that force people to click.
+
+[05:31](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=331.52) They're already built in to the 6-old
+
+[05:33](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=333.0) MCP, but I'm also giving you a PDF
+
+[05:35](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=335.2) guide, so you know exactly which styles
+
+[05:37](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=337.48) pull in millions of views. Once
+
+[05:39](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=339.32) generated, everything is just right
+
+[05:40](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=340.64) there, and I can download it onto my
+
+[05:42](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=342.48) laptop. Do this once a week, and you
+
+[05:44](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=344.64) have a channel. And now you can easily
+
+[05:46](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=346.36) scale this whole process. We've already
+
+[05:48](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=348.24) analyzed the niche and confirmed it gets
+
+[05:50](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=350.0) monetized. [music] So, your only job is
+
+[05:51](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=351.84) letting ChatGPT and Pictory generate
+
+[05:54](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=354.08) high-performing videos and posting them.
+
+[05:56](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=356.68) And here's my favorite part. The last
+
+[05:58](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=358.36) trick, and [music] it's the easiest one.
+
+[06:00](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=360.36) I'm saving this whole workflow as a
+
+[06:02](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=362.2) custom skill, the niche logic, the
+
+[06:04](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=364.36) script rules, the generation settings,
+
+[06:06](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=366.4) the packaging, all of it in one file.
+
+[06:09](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=369.08) So, next video, I don't have to repeat
+
+[06:11](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=371.0) any of it. I type in one command and the
+
+[06:13](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=373.28) whole thing runs. That's it. [music]
+
+[06:15](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=375.2) That's my whole job now. Let's count
+
+[06:17](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=377.08) actual money. Remember the channel from
+
+[06:19](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=379.12) the beginning, the one making $39,500 a
+
+[06:21](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=381.919) month? RPM is $31 [music]
+
+[06:24](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=384.28) for every thousand views.
+
+[06:26](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=386.04) Say you post three videos a week, and
+
+[06:27](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=387.88) together they pull 100,000 views in a
+
+[06:29](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=389.88) month. At that RPM, that's over $3,000.
+
+[06:33](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=393.04) And even if your RPM starts three times
+
+[06:35](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=395.24) lower, which it might while the channel
+
+[06:37](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=397.4) is young, that's still about $1,000 a
+
+[06:39](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=399.44) month for a niche where ChatGPT and
+
+[06:42](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=402.16) Pictory did all the work. That's not a
+
+[06:44](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=404.6) bad salary. I already did this exact
+
+[06:46](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=406.4) same thing for script writing, three
+
+[06:48](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=408.16) ready-made script skills, one for
+
+[06:50](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=410.034) [music] each of the best faceless
+
+[06:51](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=411.04) niches, educational explainers,
+
+[06:53](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=413.32) documentary storytelling, and true
+
+[06:55](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=415.274) [music] crime. They have all the best
+
+[06:56](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=416.64) script writing techniques built into
+
+[06:57](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=417.96) them, and they will improve your
+
+[06:59](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=419.4) retention and views by a mile. They're
+
+[07:01](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=421.52) in the description, too, free to use.
+
+[07:03](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=423.134) >> [music]
+
+[07:03](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=423.32) >> Drop them into ChatGPT and start your
+
+[07:05](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=425.48) faceless channel today. And before you
+
+[07:07](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=427.4) leave, I want to know which niche you're
+
+[07:09](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=429.48) taking, finance, tech, or education.
+
+[07:12](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=432.304) >> [music]
+
+[07:12](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=432.44) >> Leave in the comments, and as always, if
+
+[07:14](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=434.68) you found this video helpful, hit the
+
+[07:16](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=436.36) like button, subscribe, and I'll see you
+
+[07:18](https://www.youtube.com/watch?v=7SZ76s-nqpQ&t=438.6) guys in the next one.guys in the next one.
+
+

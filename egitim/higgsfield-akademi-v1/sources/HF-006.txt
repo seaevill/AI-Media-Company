@@ -1,0 +1,1681 @@
+[00:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=4.88) Food's almost ready, sweetie.
+
+[00:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=6.88) >> Okay, Mom. Coming soon.
+
+[00:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=13.1) >> [screaming]
+
+[00:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=17.0) >> High above the world, where the air
+
+[00:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=19.04) grows thin and the wind never sleeps.
+
+[00:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=21.36) >> Honey, dinner's ready. Come eat.
+
+[00:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=24.24) >> Yeah, one sec, Mom.
+
+[00:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=39.52) >> Runway ML's 4K is unreal.
+
+[00:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=56.0) >> What are you watching over there?
+
+[00:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=58.4) Come eat. Now.
+
+[01:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=62.16) Wait, is that 4K?
+
+[01:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=65.239) >> Hi, I'm Adil. Runway ML 2.0 in 4K just
+
+[01:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=68.12) came out and I decided to use it to
+
+[01:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=69.76) create a hyperrealistic 1-minute short
+
+[01:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=71.96) film. And today, I'm giving you the full
+
+[01:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=74.04) breakdown. I'm going to show you how to
+
+[01:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=75.64) make cinematic shots so convincing that
+
+[01:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=78.04) people won't even question whether it's
+
+[01:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=79.96) AI. They'll just assume it's real. And
+
+[01:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=82.32) that's exactly the level you're going to
+
+[01:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=83.92) learn to generate, even if you're a
+
+[01:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=85.08) complete beginner. Using this workflow
+
+[01:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=87.56) and the pro tips from me, you can
+
+[01:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=89.24) generate literally anything with it.
+
+[01:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=91.32) Your own personal projects, commercial
+
+[01:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=93.32) ads, and so much more. And I'm giving
+
+[01:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=95.52) you the exact prompts for all of it,
+
+[01:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=97.52) breaking down the whole thing from
+
+[01:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=99.36) character assets to the final render.
+
+[01:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=101.76) Let's get into it.
+
+[01:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=103.08) First, let's break down the exact idea
+
+[01:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=104.96) behind the short film. So, my character
+
+[01:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=107.04) is sitting on the couch and switching
+
+[01:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=108.56) channels. He's completely glued to the
+
+[01:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=110.68) hyperrealistic 4K videos on the screen
+
+[01:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=112.76) and can't look away, while his mom keeps
+
+[01:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=114.92) calling him for dinner. We'll build it
+
+[01:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=116.64) scene by scene with the simplest
+
+[01:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=117.8) workflow.
+
+[01:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=118.556) >> [music]
+
+[01:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=118.64) >> Claude writes the prompts and Hexel
+
+[02:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=120.8) generates the content. And yes, I'm
+
+[02:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=122.76) going to share the Claude skill I use
+
+[02:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=124.24) for everything. So, stay around for
+
+[02:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=126.12) that. Now, for every scene we need three
+
+[02:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=128.64) main ingredients. The characters, the
+
+[02:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=130.64) location, and the props. For our first
+
+[02:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=132.72) scene, I need a few assets. My
+
+[02:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=134.32) character, the mom, the living room, and
+
+[02:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=137.12) the TV remote as a prop. I already have
+
+[02:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=139.24) my character sheet, but I need to put
+
+[02:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=140.88) him in a new outfit. So, let's start
+
+[02:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=142.959) with that. Step one is to open Claude.
+
+[02:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=145.32) Now, here I upload my original character
+
+[02:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=147.52) sheet into the chat and ask for a prompt
+
+[02:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=150.32) to change the outfit.
+
+[02:32](https://www.youtube.com/watch?v=HSON-SoFz7s&t=152.16) And I'm looking for my character sheet
+
+[02:34](https://www.youtube.com/watch?v=HSON-SoFz7s&t=154.6) on a gray background.
+
+[02:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=157.16) Now, we copy this prompt and open Hexel.
+
+[02:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=159.8) We jump straight into Cinema Studio and
+
+[02:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=161.72) start a new project.
+
+[02:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=163.36) Let's call it 4K TV and click the create
+
+[02:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=166.6) button. Now, asset management is very
+
+[02:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=168.8) important, so make this a habit early
+
+[02:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=170.84) on. Creating new folders for each
+
+[02:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=172.959) project so that finding it 3 months from
+
+[02:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=175.08) now is going to be a piece of cake. Then
+
+[02:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=176.84) I paste in the prompt, pick GPT image
+
+[02:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=178.88) 2.0 at 4K quality because we'll use this
+
+[03:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=181.84) as the reference for the video, and the
+
+[03:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=184.08) better the input image, the sharper the
+
+[03:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=186.08) final result.
+
+[03:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=187.6) Now, I'm going to hit generate a few
+
+[03:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=188.8) times and let's see what we get.
+
+[03:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=195.2) Two things are very important here.
+
+[03:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=197.0) First, the gray background. After tons
+
+[03:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=199.28) of testing, we've discovered that
+
+[03:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=200.88) character sheets on a gray background
+
+[03:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=202.08) just perform way better than those on
+
+[03:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=204.28) white or black backgrounds. And second,
+
+[03:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=207.04) we have one image where we can clearly
+
+[03:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=209.04) see the face and one full body for the
+
+[03:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=211.16) outfit. That way, Cidence doesn't have
+
+[03:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=213.12) to guess anything.
+
+[03:34](https://www.youtube.com/watch?v=HSON-SoFz7s&t=214.84) Now, all of these look pretty much the
+
+[03:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=216.72) same, so I'm just going to go with this
+
+[03:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=218.56) one. Now, I click here, pick create
+
+[03:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=221.36) element, name it Adil,
+
+[03:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=224.28) and hit create. Okay, our character
+
+[03:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=226.48) sheet's ready. Now, let's create the
+
+[03:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=228.56) mom. Head back to Claude,
+
+[03:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=231.28) attach a screenshot of my character
+
+[03:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=232.96) sheet,
+
+[03:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=234.2) and I'm looking
+
+[03:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=235.92) for a character sheet of a woman aged 40
+
+[03:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=237.8) to 45. Now, I also want her to have a
+
+[04:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=241.56) mustache just like me, and I'm looking
+
+[04:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=244.0) for a three-view character sheet. Now,
+
+[04:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=247.04) I'm copying this prompt, heading back to
+
+[04:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=249.12) Cinema Studio, pasting it in,
+
+[04:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=251.92) and running a few batches in Jupiter
+
+[04:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=254.08) Image 2.0.
+
+[04:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=260.0) Okay, the mustache looks really good on
+
+[04:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=262.0) the mom.
+
+[04:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=263.2) Uh let's take a closer look at what we
+
+[04:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=264.72) got.
+
+[04:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=266.64) Okay, I think this one fits best.
+
+[04:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=269.16) The wrinkles look more natural here.
+
+[04:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=271.96) Now, every time you create a new
+
+[04:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=273.4) character, location, or prop, you need
+
+[04:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=275.96) to save it as an element, so Claude can
+
+[04:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=278.16) automatically reference those images in
+
+[04:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=279.8) the prompt. So, right here, again, I'm
+
+[04:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=282.28) going to click
+
+[04:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=284.0) create element,
+
+[04:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=284.928) >> [music]
+
+[04:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=285.32) >> name it mom,
+
+[04:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=287.28) and hit create.
+
+[04:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=288.88) Okay, nice. Second asset done. Now,
+
+[04:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=291.8) let's build the location. Now, for that,
+
+[04:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=293.64) again, in Claude, I'm looking for a
+
+[04:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=295.28) location of a modern living room with a
+
+[04:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=297.32) smart TV.
+
+[04:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=299.76) Now, the keyword here is the
+
+[05:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=301.28) three-quarter angles. That way, we can
+
+[05:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=303.24) see more of the room, and Scene Dance
+
+[05:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=305.36) will have better depth perception and
+
+[05:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=307.56) render it without breaking anything.
+
+[05:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=309.36) Now, let's copy that prompt and test it.
+
+[05:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=311.84) Now, for locations, I always use Soul
+
+[05:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=313.68) Cinema because it's built for a
+
+[05:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=315.4) cinematic shots and puts out the highest
+
+[05:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=317.36) quality images.
+
+[05:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=319.12) Now, the first one's a bit too bright
+
+[05:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=320.64) for me, and
+
+[05:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=323.08) the bottle in the background looks
+
+[05:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=324.24) weird.
+
+[05:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=325.44) Also,
+
+[05:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=326.72) a bunch of the objects came out a little
+
+[05:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=328.64) sloppy.
+
+[05:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=329.84) The sneakers are levitating, and
+
+[05:32](https://www.youtube.com/watch?v=HSON-SoFz7s&t=332.44) the headphones are
+
+[05:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=333.88) attached to absolutely nothing.
+
+[05:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=336.12) It's really important to pick the
+
+[05:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=337.68) correct location because your video
+
+[05:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=339.64) quality depends mostly on this one
+
+[05:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=341.52) image, so make sure to examine each
+
+[05:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=343.64) image, and if something looks off,
+
+[05:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=345.84) regenerate.
+
+[05:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=347.36) I've look at some more options.
+
+[05:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=350.4) I think this room looks the best. The
+
+[05:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=353.24) atmosphere just
+
+[05:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=354.84) fits. The TV isn't too big,
+
+[05:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=357.2) and it's got that messy teenager's room
+
+[05:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=359.64) vibe. Let's lock this one.
+
+[06:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=361.96) Again, naming the element, Adele's room,
+
+[06:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=365.52) and move on to the remote.
+
+[06:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=367.56) For that, again in Claude,
+
+[06:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=369.44) I'm looking for this time a prop sheet
+
+[06:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=371.8) for a TV remote with a label "Higgs 4K".
+
+[06:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=375.92) And I'm describing all the elements that
+
+[06:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=378.0) I want on the prop sheet. As you can
+
+[06:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=379.84) see, we're treating the prop sheet the
+
+[06:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=381.36) same way we do the character sheets.
+
+[06:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=383.2) Gray background and multiple views for
+
+[06:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=385.68) she has to hold on to. This is very
+
+[06:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=387.0) important.
+
+[06:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=387.764) >> [music]
+
+[06:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=388.16) >> Now, let's make the remote in GPT Image
+
+[06:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=389.88) 2.0. Pasting in the prompt, and
+
+[06:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=393.72) let's see what we get.
+
+[06:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=395.16) Okay, these don't work for us. At first
+
+[06:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=397.6) glance, they might look okay, but if you
+
+[06:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=399.64) pay attention, the front view looks
+
+[06:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=401.6) really flat. There's no depth to the
+
+[06:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=403.64) image, so C this might render it almost
+
+[06:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=405.72) like a a 2D object.
+
+[06:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=408.08) Same here. No shadows, no realism at
+
+[06:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=411.4) all.
+
+[06:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=412.56) Honestly,
+
+[06:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=413.88) same problem across all of these. Let's
+
+[06:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=416.0) try switching the model to Nana Banana
+
+[06:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=417.76) Pro and use the same prompt.
+
+[07:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=420.84) Okay, there we go. Much better now.
+
+[07:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=423.28) There's
+
+[07:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=424.32) depth, there are highlights,
+
+[07:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=426.32) and it looks way more realistic. Again,
+
+[07:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=428.52) to the naked eye, it might look like a
+
+[07:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=430.56) subtle difference, but it's going to
+
+[07:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=432.04) matter a lot when we animate these.
+
+[07:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=434.16) There's no one best model that does
+
+[07:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=435.84) everything perfectly. You try GPT Image,
+
+[07:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=438.48) if the result isn't what you wanted, you
+
+[07:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=440.16) try a different model or tweak your
+
+[07:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=442.08) prompt. Okay, I'll take this remote. It
+
+[07:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=444.72) actually tapers at the edges now. That
+
+[07:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=447.36) gives it that realistic ergonomic shape,
+
+[07:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=450.24) and the textures, you can actually see
+
+[07:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=453.24) the soft studio reflections.
+
+[07:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=456.12) This shows uh physical volume. And now,
+
+[07:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=459.76) we're fully ready for the most exciting
+
+[07:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=461.56) part, video generation.
+
+[07:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=463.64) For that, I'm uploading all the assets
+
+[07:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=465.2) I've created into Claude and I'm going
+
+[07:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=467.44) to say, "Write me a prompt for a video."
+
+[07:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=470.08) I'm describing all the assets that I
+
+[07:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=471.64) have and also the first scene. As you
+
+[07:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=474.52) can see, I'm very specific about what I
+
+[07:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=476.56) want in terms of the camera movement,
+
+[07:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=479.16) the actions of the characters, the
+
+[08:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=481.6) layout of the room. The more details you
+
+[08:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=483.48) give it, the better. Now, Claude gives
+
+[08:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=485.64) us the full prompt with the assets
+
+[08:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=487.52) already locked in and that's because
+
+[08:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=489.16) I've got the special prompt skill built
+
+[08:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=491.0) in, which you can download for free in
+
+[08:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=492.64) the description. The skill is built for
+
+[08:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=495.04) writing pro-level prompts tailored
+
+[08:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=496.76) specifically for C Dance.
+
+[08:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=498.72) Now, we'll copy this prompt and drop it
+
+[08:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=500.96) into Cinema Studio. And here, I'm
+
+[08:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=502.919) switching from image to video,
+
+[08:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=505.44) picking C Dance 2.0 at 4K quality,
+
+[08:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=508.24) and generating.
+
+[08:34](https://www.youtube.com/watch?v=HSON-SoFz7s&t=514.18) >> [sighs and gasps]
+
+[08:34](https://www.youtube.com/watch?v=HSON-SoFz7s&t=514.56) >> Food's almost ready, sweetie.
+
+[08:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=516.479) >> Okay, Mom. Coming soon.
+
+[08:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=520.8) >> All right. Now, in 4K, you can clearly
+
+[08:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=523.919) see every detail, the wrinkled t-shirt,
+
+[08:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=527.0) the skin texture, even the veins on his
+
+[08:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=529.24) hands. I feel like I just made it way
+
+[08:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=531.6) harder for anyone trying to guess
+
+[08:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=533.64) whether I'm AI or not.
+
+[08:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=535.8) Look at the eye movement, how real the
+
+[08:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=538.16) hands are, even the glint of light on
+
+[09:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=541.04) the TV remote.
+
+[09:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=542.68) Seriously, pause the video, zoom in and
+
+[09:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=545.12) you can see every single texture and
+
+[09:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=547.08) every tiny detail. All right. Now, let's
+
+[09:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=549.76) move on to the second scene. Here, we
+
+[09:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=551.88) jump straight into generating the 4K
+
+[09:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=553.72) shot that's going to be playing on the
+
+[09:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=555.16) TV. I want it in a fantasy style, like a
+
+[09:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=558.88) girl flying on some kind of mythical
+
+[09:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=561.24) dragon. I'm super curious to see how a
+
+[09:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=563.839) hyper bright dynamic shot turns out, so
+
+[09:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=566.8) let's not waste any time. I'm going to
+
+[09:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=568.48) open Claude
+
+[09:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=569.96) and describe the video that I'm looking
+
+[09:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=571.72) for. So, I'm starting with I need a
+
+[09:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=573.36) prompt and then a super detailed
+
+[09:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=575.16) description of, again, the action, the
+
+[09:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=577.52) camera movement, uh who I want in the
+
+[09:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=580.28) video.
+
+[09:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=581.56) And Claude, using the skill that I've
+
+[09:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=582.84) uploaded, is giving me this super
+
+[09:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=585.08) detailed long prompt.
+
+[09:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=587.12) Let's test it and see what we get. All
+
+[09:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=589.16) right, it already looks good. The camera
+
+[09:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=591.84) movement, the details, the variety of
+
+[09:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=594.28) colors, all great, but I don't like the
+
+[09:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=596.8) dragon and the girl. They look too
+
+[09:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=599.04) plain. So, I'm going to generate
+
+[10:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=601.56) separate assets for them. Going back to
+
+[10:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=603.56) Claude, and first, I'm going for
+
+[10:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=606.44) character sheet for the mythical jungle
+
+[10:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=608.96) creature. So, I'm giving it the full
+
+[10:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=610.56) description of the creature, the colors
+
+[10:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=612.44) that I'm looking for, and the details
+
+[10:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=614.76) for the prop sheet. All right, the
+
+[10:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=616.68) prompt's ready. Let's run it through
+
+[10:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=617.92) GPT- 2.
+
+[10:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=620.72) Hmm.
+
+[10:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=621.64) I don't really like this one.
+
+[10:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=624.84) This is just
+
+[10:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=626.04) a total mess. You can't really make
+
+[10:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=627.52) anything out.
+
+[10:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=629.04) Let's generate some more options.
+
+[10:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=631.8) Okay, this shot is super crisp, exactly
+
+[10:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=633.96) what I asked for.
+
+[10:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=635.44) The colors are absolutely fire. Let's
+
+[10:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=637.64) save it and name the element fantasy
+
+[10:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=640.4) dragon.
+
+[10:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=641.839) Now, let's make the girl.
+
+[10:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=643.48) So, here I'm looking for a forest nymph
+
+[10:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=646.0) spirit with wavy golden hair.
+
+[10:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=648.96) Um again, I'm looking for character
+
+[10:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=650.839) sheet on a gray background.
+
+[10:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=653.52) Okay, now let's copy the prompt and try
+
+[10:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=656.44) making the character sheet in Soul
+
+[10:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=657.68) Cinema, because it's the best one right
+
+[10:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=659.76) now at generating characters from
+
+[11:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=660.96) scratch. It's also way cheaper. Here,
+
+[11:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=663.72) you're only paying one credit for eight
+
+[11:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=665.8) images. All right, I think this option
+
+[11:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=667.64) is perfect. Her eyes look alive. The
+
+[11:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=671.04) skin texture is super natural and
+
+[11:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=673.08) realistic.
+
+[11:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=674.68) And most importantly, the light falls
+
+[11:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=676.56) right.
+
+[11:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=677.72) Okay, the assets are ready, but before
+
+[11:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=679.64) we jump into videos, I want to add more
+
+[11:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=681.4) details. I think it'd be cool to mix up
+
+[11:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=683.52) the visuals with some new locations, and
+
+[11:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=685.56) since C Dance 4K handles details so
+
+[11:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=687.72) well, let's make it harder for it and
+
+[11:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=689.8) ask it to add tiny colorful butterflies.
+
+[11:32](https://www.youtube.com/watch?v=HSON-SoFz7s&t=692.96) I'm really curious to see how it turns
+
+[11:34](https://www.youtube.com/watch?v=HSON-SoFz7s&t=694.68) out. So,
+
+[11:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=696.04) I'm going to attach the assets that we
+
+[11:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=697.76) just made to Claude
+
+[11:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=699.68) and ask for a new prompt, but this time
+
+[11:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=702.88) I'm being even more specific on what I'm
+
+[11:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=704.56) looking for.
+
+[11:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=705.92) And I really want to add the butterflies
+
+[11:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=708.64) and some monkeys leaping from tree to
+
+[11:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=711.04) tree. Okay, these new videos are not
+
+[11:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=713.0) bad, but I'm not a fan of the camera
+
+[11:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=715.48) sometimes shooting them from the front.
+
+[11:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=717.48) I want it always following behind them.
+
+[11:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=719.853) >> [music]
+
+[12:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=720.08) >> And
+
+[12:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=721.72) I feel like over here we could also add
+
+[12:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=723.6) a slow-mo when they fly past the
+
+[12:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=725.96) butterflies. So, again, in Claude,
+
+[12:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=728.32) editing the prompt,
+
+[12:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=730.0) I'm adding those tiny details, so the
+
+[12:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=732.24) camera always follows behind.
+
+[12:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=734.64) Uh and
+
+[12:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=736.2) when the bird flies between the trees, I
+
+[12:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=738.56) need it to glide, not flap the wings.
+
+[12:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=741.24) Um and I'm also adding the slow-mo
+
+[12:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=743.4) effect.
+
+[12:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=744.76) Now, let's copy that new prompt and try
+
+[12:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=748.24) a new batch.
+
+[12:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=764.52) Oh, okay.
+
+[12:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=765.76) This shot is much better, but I feel
+
+[12:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=767.64) like it's a little boring on the
+
+[12:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=769.52) movement and not as dynamic as I'd like
+
+[12:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=772.76) to be.
+
+[12:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=773.88) Overall, it's cool. We'll use it if we
+
+[12:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=776.24) have to, but let's see what else we got.
+
+[13:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=780.113) >> [screaming]
+
+[13:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=793.4) >> Okay, I have no words to describe how
+
+[13:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=796.04) fire the shot is. Look at how perfect
+
+[13:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=798.36) the waterfall spray turned out. Look at
+
+[13:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=800.88) the position of the wings when the bird
+
+[13:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=802.44) touches the water. I'm even pause it and
+
+[13:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=804.72) show you closer. This is just super
+
+[13:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=806.76) realistic and I'm
+
+[13:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=808.279) >> [music]
+
+[13:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=808.52) >> absolutely loving how colorful the
+
+[13:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=810.64) picture is. All right. Now, let's make
+
+[13:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=813.08) the next scene the exact same way. Okay,
+
+[13:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=815.64) now we head back to our earlier
+
+[13:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=817.44) location, the room where my character's
+
+[13:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=819.32) sitting. All our assets are ready here,
+
+[13:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=821.44) so we'll just describe the core idea to
+
+[13:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=823.04) Claude.
+
+[13:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=824.08) So, here I'm looking for a video prompt
+
+[13:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=826.84) where my main character is glued to the
+
+[13:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=828.52) TV and [music] I want to add a slight
+
+[13:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=831.32) interaction with the mom off screen.
+
+[13:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=834.56) I'm taking that prompt.
+
+[13:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=836.68) Same work as earlier, generating in CNS
+
+[13:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=838.88) 2.0 and see what we get.
+
+[14:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=842.2) >> Honey, dinner's ready. Come eat.
+
+[14:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=844.08) >> Mhm.
+
+[14:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=845.08) >> Did you hear me? Come on, it's getting
+
+[14:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=846.88) cold.
+
+[14:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=847.84) >> Yeah, one sec, Mom.
+
+[14:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=851.48) Okay, not bad, but I feel like that
+
+[14:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=853.96) smile at the beginning is a little
+
+[14:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=855.64) weird, so let's do another variation.
+
+[14:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=858.6) >> Honey, dinner's ready. Come eat.
+
+[14:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=860.88) >> Mhm.
+
+[14:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=861.32) >> Did you hear me? Come on, it's getting
+
+[14:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=863.32) cold.
+
+[14:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=864.48) >> Yeah, one sec, Mom.
+
+[14:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=868.28) Okay, now
+
+[14:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=869.6) this one is much better and I really
+
+[14:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=871.76) have to talk about the skin texture. If
+
+[14:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=873.88) you look closely here, you can see the
+
+[14:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=875.8) pores in detail, every single eyelash,
+
+[14:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=878.88) how natural the hair turned out, and
+
+[14:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=880.88) even the wrinkles on the forehead.
+
+[14:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=883.16) Am I that old? Anyways, it looks like it
+
+[14:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=885.8) wasn't made by AI at all, but like I was
+
+[14:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=888.24) filmed on an expensive professional
+
+[14:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=889.839) camera in absolutely insane quality.
+
+[14:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=893.0) I've been generating almost every day
+
+[14:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=894.68) for months now, but I've never seen this
+
+[14:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=897.56) level of detail. Okay, my expectations
+
+[14:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=899.8) were totally met. [music] Scene three
+
+[15:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=901.6) was easy. Now, let's do scene four and I
+
+[15:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=904.6) can already predict the comment saying
+
+[15:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=906.72) this is real footage, not a generation.
+
+[15:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=909.24) In this scene, I want to create a super
+
+[15:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=911.12) detailed wildlife documentary style
+
+[15:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=912.96) shot, just like the ones you see on
+
+[15:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=915.0) Animal TV channels. And for this, I need
+
+[15:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=917.4) to generate the location in Soul Cinema.
+
+[15:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=919.76) But first, let's ask Claude for the
+
+[15:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=921.32) prompt.
+
+[15:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=922.25) >> [snorts]
+
+[15:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=922.56) >> So, I'm just looking for a wide
+
+[15:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=924.36) establishing shot of a snowy mountain
+
+[15:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=926.92) from the distance.
+
+[15:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=928.8) Taking that prompt, let's do a couple
+
+[15:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=930.72) batches.
+
+[15:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=933.64) And here it is. Let's go with this one.
+
+[15:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=936.52) And now we need a prompt for the video.
+
+[15:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=938.52) So, we're dropping our location into
+
+[15:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=940.44) Claude.
+
+[15:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=941.84) And
+
+[15:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=943.44) pretty simple prompt, just a documentary
+
+[15:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=945.2) style video with a snow leopard
+
+[15:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=947.32) descending the mountain.
+
+[15:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=949.08) Oh, okay.
+
+[15:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=950.88) These all look ultra realistic. Look at
+
+[15:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=953.24) the fur, the movement of the paws and
+
+[15:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=955.68) steps.
+
+[15:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=957.16) Every detail is moving, even the ears,
+
+[15:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=959.64) and that breath fogging in the air.
+
+[16:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=962.52) It all makes the shot like this feel
+
+[16:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=964.52) like it was filmed for a wildlife
+
+[16:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=966.84) documentary.
+
+[16:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=968.16) Even if I zoom in on the leopard,
+
+[16:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=970.28) instead of seeing pixels, you can
+
+[16:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=972.68) clearly see the fur, just like in a
+
+[16:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=974.6) macro shot.
+
+[16:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=975.96) So,
+
+[16:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=976.92) let's just make this a little harder and
+
+[16:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=979.16) more interesting by zooming in on the
+
+[16:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=981.32) leopard from far away.
+
+[16:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=983.08) So, again, Claude,
+
+[16:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=984.56) saying give me another version of the
+
+[16:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=985.92) same prompt. And here I'm starting from
+
+[16:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=988.48) a super wide shot on the mountains,
+
+[16:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=991.16) zooming in close-up on the animal.
+
+[16:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1005.56) All right. This is exactly what I'm
+
+[16:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1007.0) talking about. Now, if you guys are
+
+[16:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1009.12) wondering why I always try to make the
+
+[16:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1011.44) shots more interesting and add more
+
+[16:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1012.92) details, I do it for a reason. First, I
+
+[16:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1016.0) do this to see how much better C Dance
+
+[16:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1017.88) 4K is over regular 1080p, and exactly
+
+[17:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1022.0) where that difference shows up. And it's
+
+[17:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1024.04) the wide shots that prove it. Now, C
+
+[17:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1026.0) Dance 4K keeps the details all the way
+
+[17:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1028.72) into the distance, where 1080p usually
+
+[17:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1031.079) falls apart. Second, for me, every
+
+[17:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1033.8) single shot needs to be a hook. Nobody
+
+[17:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1036.079) would watch that, even myself. So, I
+
+[17:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1038.04) always try to generate something fun.
+
+[17:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1040.04) Now, let me show you another tip. Since
+
+[17:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1042.16) this is supposed to be a documentary
+
+[17:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1043.8) show, let's add a voice-over on top.
+
+[17:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1046.36) With that, I'm opening our
+
+[17:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1048.48) supercomputer, uploading our video, and
+
+[17:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1050.88) typing,
+
+[17:32](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1052.2) "Analyze the video and create a
+
+[17:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1053.48) voice-over for it in the style of a
+
+[17:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1056.16) wildlife documentary."
+
+[17:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1058.72) Then, I select a voice. Let's go with
+
+[17:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1061.2) Arthur.
+
+[17:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1063.0) Supercomputer analyzes the video and
+
+[17:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1065.64) writes the script. I didn't even have to
+
+[17:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1067.48) stress over coming up with that. Now,
+
+[17:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1069.72) let's overlay this voice onto the video
+
+[17:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1073.48) and see what we got.
+
+[17:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1074.56) >> High above the world, where the air
+
+[17:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1076.64) grows thin and the wind never sleeps, a
+
+[17:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1079.08) phantom walks the roof of the planet,
+
+[18:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1081.48) the ghost of the mountains, the snow
+
+[18:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1083.72) leopard.
+
+[18:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1084.76) >> Perfect. Scene four is done. Now, let's
+
+[18:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1087.6) move to the next one.
+
+[18:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1089.08) For scene five, I've got a killer tip
+
+[18:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1090.72) from pro AI creators that seriously cut
+
+[18:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1093.12) down the work. You won't even have to
+
+[18:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1094.56) mess with editing or VFX. I'll show it
+
+[18:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1097.04) to you in a second, but first, let's
+
+[18:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1098.6) clear the idea. I want a big, epic wide
+
+[18:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1101.2) shot, a truck trying to outrun a
+
+[18:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1103.36) snowstorm and a monster. Now, we've
+
+[18:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1105.68) already learned that if you have a
+
+[18:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1106.84) specific vision in mind, it's better not
+
+[18:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1108.96) to wing it without assets. The only
+
+[18:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1111.0) character we need is the snow monster,
+
+[18:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1113.16) and for props, we'll build the truck.
+
+[18:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1115.08) I'm not going to generate the location.
+
+[18:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1116.68) It's simple enough, and 4K has gotten
+
+[18:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1118.96) really good at building locations on its
+
+[18:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1120.96) own. So, if you're only doing one video
+
+[18:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1123.24) in that spot, you don't even need an
+
+[18:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1125.24) asset for it. So, I'm just going to
+
+[18:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1127.16) describe in the prompt. Let's start with
+
+[18:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1130.0) a monster.
+
+[18:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1131.44) I'm looking for a character sheet of a
+
+[18:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1133.12) big, scary, realistic snow monster from
+
+[18:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1136.36) a blizzard.
+
+[18:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1137.68) I also want detailed ice and snow
+
+[18:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1139.4) texture.
+
+[19:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1141.12) Now, I'm taking that prompt. For the
+
+[19:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1143.0) prop sheets, we usually go with GPT
+
+[19:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1144.88) image 2, so we'll try it here, too, and
+
+[19:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1147.64) see what comes out.
+
+[19:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1149.04) Okay, not bad,
+
+[19:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1150.84) but
+
+[19:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1151.92) there's no sharp ice textures here.
+
+[19:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1155.0) This one isn't scary enough.
+
+[19:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1157.8) Now, this one looks more like what I
+
+[19:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1159.32) want. Let's keep it.
+
+[19:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1161.4) Now, we need the truck. I'm looking for
+
+[19:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1163.56) a prop sheet this time, and I want a
+
+[19:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1165.68) four-view sheet.
+
+[19:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1167.84) Let's test it and see what comes out.
+
+[19:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1171.88) Mhm, this one looks
+
+[19:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1173.76) plasticky, almost like a toy.
+
+[19:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1176.36) All right.
+
+[19:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1177.32) This one's
+
+[19:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1178.64) it's weird that the front looks cut off
+
+[19:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1180.56) here.
+
+[19:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1181.64) It doesn't look like a truck. Let's
+
+[19:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1183.08) check another option.
+
+[19:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1185.44) Okay.
+
+[19:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1186.4) This one's exactly what I need, super
+
+[19:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1188.36) realistic and perfect for the snowstorm.
+
+[19:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1191.92) Now, let's make the prompt for the video
+
+[19:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1193.6) itself.
+
+[19:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1194.8) We're loading the assets that we just
+
+[19:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1196.4) created
+
+[19:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1197.64) um and describing the idea to Claude.
+
+[19:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1199.84) Here, I'm being super detailed and
+
+[20:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1201.72) specific on what I want. So, I'm
+
+[20:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1203.64) describing the setting, uh the clothing
+
+[20:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1205.92) for the cactus that it has to come up
+
+[20:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1207.52) with, and also describing what the props
+
+[20:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1210.2) are that I'm uploading.
+
+[20:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1212.64) Again, the more detailed you are here,
+
+[20:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1214.04) the better.
+
+[20:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1215.16) Let's take this new prompt and run it in
+
+[20:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1218.44) C Dance 4K.
+
+[20:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1235.24) Okay, overall, it's not bad, but it's
+
+[20:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1237.8) missing that extra layer of detail. I
+
+[20:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1240.08) want to add abandoned cars and ice
+
+[20:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1242.4) barricades, and honestly, the way the
+
+[20:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1244.68) monster shows up right now feels a bit
+
+[20:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1246.68) weird. I'm going to rewrite it so it
+
+[20:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1248.44) comes up from under the snow like a
+
+[20:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1250.56) shark. And let's also add some tension
+
+[20:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1252.92) and fear on the characters' faces.
+
+[20:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1255.6) So, I'm describing all those changes in
+
+[20:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1258.28) Claude and asking it to update our first
+
+[21:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1260.76) prompt.
+
+[21:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1262.68) Now, let's take the new prompt and run
+
+[21:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1265.08) it in C Dance, and let's see what we
+
+[21:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1266.72) get.
+
+[21:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1282.6) All right. Now that shot is way more
+
+[21:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1284.92) epic. Just watching it makes you feel
+
+[21:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1286.6) like you're standing right there in the
+
+[21:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1288.44) middle of the blizzard. It's all because
+
+[21:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1290.44) of the impressive wide shot at the
+
+[21:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1291.76) beginning.
+
+[21:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1293.04) Look at the impact physics when the
+
+[21:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1295.4) truck smashes through everything in its
+
+[21:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1297.48) path, the slow mo, the snow spray,
+
+[21:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1301.52) and the way the debris actually fade
+
+[21:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1303.96) into the distance
+
+[21:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1305.68) instead of just melting. The hardest
+
+[21:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1307.56) part of this entire shot is the exact
+
+[21:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1309.76) moment the truck flips over. Normally in
+
+[21:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1312.44) standard 1080p, this is where the whole
+
+[21:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1314.6) generation would just glitch out. But
+
+[21:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1316.52) here, the dynamics are insane. This
+
+[21:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1319.52) looks like a massive post-apocalyptic
+
+[22:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1321.52) action film, and all it took was just
+
+[22:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1323.68) generating a monster, a truck, and one
+
+[22:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1326.04) video prompt. Okay, scene five is cooked
+
+[22:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1328.64) up, and now it's time to show you one
+
+[22:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1330.96) more pro tip. Let's place the snow scene
+
+[22:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1333.28) inside the TV that our main character's
+
+[22:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1334.76) watching. To do this, we'll split the
+
+[22:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1336.68) shot and take the first 6 seconds.
+
+[22:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1338.96) That's going to be our video reference
+
+[22:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1340.16) that plays on the TV before you need VFX
+
+[22:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1342.96) to pull off an effect like this, but
+
+[22:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1344.6) we'll do it all with AI.
+
+[22:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1346.76) Next, I'll load my assets back into
+
+[22:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1348.92) Claude,
+
+[22:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1350.12) and I'll ask it to write a prompt where
+
+[22:32](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1352.48) the hero is sitting in the room holding
+
+[22:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1355.12) the remote
+
+[22:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1356.36) while my video reference plays on the
+
+[22:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1358.28) screen.
+
+[22:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1360.24) Let's take that new prompt,
+
+[22:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1362.32) attach our 6-second video, and
+
+[22:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1365.72) make sure to select the exact same
+
+[22:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1367.6) duration of our video.
+
+[22:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1369.88) Otherwise, C dance will just start
+
+[22:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1371.36) making things up, and let's hit generate
+
+[22:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1374.4) and see what we get.
+
+[23:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1381.76) Okay, we got the effect that we're
+
+[23:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1383.16) looking for, but the TV size changed
+
+[23:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1385.52) here.
+
+[23:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1386.6) Uh let's lock that down in the prompt.
+
+[23:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1389.28) And also add some glare on the screen
+
+[23:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1391.88) for realism.
+
+[23:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1393.48) And try it again.
+
+[23:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1401.061) >> [groaning]
+
+[23:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1401.68) >> Perfect. Now, let's stitch it all
+
+[23:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1403.64) together and see how scene five played
+
+[23:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1405.64) out.
+
+[23:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1418.08) Okay, now let's make scene six. It's
+
+[23:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1420.24) super short. We just need to show the
+
+[23:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1422.12) close-up shot of a remote and me
+
+[23:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1424.12) changing the channel. So, in Claude,
+
+[23:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1427.76) I'm describing exactly that.
+
+[23:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1430.16) Let's take that prompt
+
+[23:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1431.96) and again run it in 4K.
+
+[23:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1437.88) Okay, the shot itself, the angle, is
+
+[23:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1439.88) pretty good, but he's pressing the wrong
+
+[24:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1442.04) button.
+
+[24:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1443.24) Uh let's watch a couple more.
+
+[24:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1449.0) Yeah, in every take he's clicking the
+
+[24:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1450.64) wrong button. So, I'm going to show you
+
+[24:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1452.88) a new pro tip here. So, I'm going to add
+
+[24:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1455.92) a red arrow directly onto the prop sheet
+
+[24:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1458.8) pointing to the right button. Drop it
+
+[24:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1460.88) into Claude and
+
+[24:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1463.04) make sure it presses the exact button
+
+[24:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1464.72) that I'm looking for.
+
+[24:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1466.6) Now, let's copy that new prompt. It
+
+[24:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1468.28) should turn out perfect this time.
+
+[24:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1473.92) All right, the tip worked. Make sure to
+
+[24:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1475.48) steal it. Uh the shot's good. We'll lock
+
+[24:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1478.0) it and move on to scene seven. For this,
+
+[24:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1480.4) I need to be sitting there flipping
+
+[24:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1482.08) through the TV channels. The main trick
+
+[24:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1484.04) here is that the TV needs to be playing
+
+[24:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1486.16) 4K footage, but C Dance has to generate
+
+[24:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1488.68) that on screen all by itself.
+
+[24:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1491.6) Let's generate the prompt. So, in
+
+[24:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1493.8) Claude,
+
+[24:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1495.04) I'm describing the setting
+
+[24:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1496.72) and what I want to be playing on the TV.
+
+[24:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1499.88) I copy it and paste it into C Dance and
+
+[25:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1502.64) let's see what we get. C Dance 4K is
+
+[25:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1505.04) unreal.
+
+[25:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1510.76) Wow. Okay, the channels came out kind of
+
+[25:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1513.56) weird here
+
+[25:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1514.96) and the text just turned into slop.
+
+[25:17](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1517.68) Let's check one more option. C Dance 4K
+
+[25:21](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1521.52) is unreal.
+
+[25:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1528.12) Wow.
+
+[25:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1529.44) The broadcaster's voice is perfect here,
+
+[25:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1531.4) but it's the same problem again. We gave
+
+[25:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1533.36) C Dance way too much freedom. Let's fix
+
+[25:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1535.6) this by specifying exactly what needs to
+
+[25:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1537.68) be playing on the TV in the prompt, so
+
+[25:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1540.04) we don't get this kind of slop. And to
+
+[25:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1541.76) make the transition logical, let's have
+
+[25:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1543.92) the final channel be the opening shot of
+
+[25:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1546.04) our next scene. We're not going to jump
+
+[25:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1547.64) ahead to generating the whole scene.
+
+[25:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1549.44) I'll just make the location with the
+
+[25:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1550.72) same workflow and drop it into Claude as
+
+[25:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1552.8) an asset to save time.
+
+[25:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1554.68) I wanted the next scene to be a super
+
+[25:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1556.44) epic battle with again a wide shot, so I
+
+[26:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1560.0) need a dark fantasy location.
+
+[26:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1562.96) I'm copying the prompt from Claude,
+
+[26:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1564.92) hitting generate,
+
+[26:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1567.04) and
+
+[26:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1568.52) this one's too dark,
+
+[26:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1570.88) but this one looks pretty cool.
+
+[26:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1573.52) Okay, let's run with this one.
+
+[26:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1575.8) Now, I'm attaching this location
+
+[26:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1578.64) uh so that it becomes the final shot uh
+
+[26:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1580.68) playing on the TV,
+
+[26:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1582.2) and I'm updating the prompt from our
+
+[26:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1584.16) previous generation.
+
+[26:27](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1587.64) Now, let's hit generate and take a look
+
+[26:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1589.48) at the result. C Dance 4K is unreal.
+
+[26:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1597.6) Wow. Okay, now everything is exactly how
+
+[26:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1600.92) it should be. The shots play perfectly
+
+[26:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1603.64) inside the TV. The image looks deep and
+
+[26:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1606.84) realistic, and our last frame landed
+
+[26:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1609.52) perfectly, so the transition will be
+
+[26:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1611.6) smooth now. What blows my mind the most
+
+[26:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1613.92) is how realistic I turned out. Honestly,
+
+[26:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1616.64) it feels like there's almost no distance
+
+[26:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1618.48) now between the generated Adele and the
+
+[27:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1620.88) one sitting right here in front of you
+
+[27:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1622.64) talking to the camera. Okay, scene seven
+
+[27:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1624.56) is done. Only two left. Let's move to
+
+[27:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1626.92) scene eight.
+
+[27:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1628.04) All right, we've already made a location
+
+[27:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1629.44) in the previous scene, so now we just
+
+[27:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1631.12) need a character. Since the vibe is dark
+
+[27:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1633.4) fantasy, let's create an elf and some
+
+[27:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1635.8) monsters. So, in Claude, I'm asking for
+
+[27:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1638.28) a character sheet for an elf with long
+
+[27:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1640.52) white hair. Let's run that prompt in
+
+[27:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1642.84) Soul Cinema.
+
+[27:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1645.32) Okay, this one is the winner. Let's lock
+
+[27:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1646.92) it in.
+
+[27:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1648.16) Now, let's create the monsters. I'm
+
+[27:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1650.08) looking for some orcs.
+
+[27:32](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1652.0) Uh I want a main character and
+
+[27:34](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1654.32) two little ones that will fight each
+
+[27:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1655.84) other.
+
+[27:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1659.52) Woah. Okay, this one looks terrifying.
+
+[27:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1662.4) Now, for the next character, I want him
+
+[27:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1663.8) to look like a flower since he's going
+
+[27:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1665.6) to be small and down in the grass. So,
+
+[27:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1668.8) again, description in Claude.
+
+[27:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1671.04) Take that prompt and generate.
+
+[27:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1675.6) And okay,
+
+[27:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1676.84) these are all kind of terrifying.
+
+[27:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1678.96) The first one looks
+
+[28:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1680.72) way too 2D and stylized.
+
+[28:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1683.56) I need something photorealistic.
+
+[28:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1685.6) The second one
+
+[28:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1687.08) doesn't even look like a flower.
+
+[28:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1690.12) Okay.
+
+[28:11](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1691.48) This one turned out the best, I think.
+
+[28:13](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1693.4) Now, let's create an enemy for him.
+
+[28:15](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1695.72) Again, a character sheet for a troll
+
+[28:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1698.04) monster made of rock and plants.
+
+[28:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1702.36) All right, now let's load all the assets
+
+[28:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1704.28) into Claude, the location, the elf, the
+
+[28:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1706.68) monsters, and ask for a prompt.
+
+[28:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1709.8) I don't like that
+
+[28:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1711.08) this came out as just an army of clones.
+
+[28:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1715.04) Um let's watch a couple more.
+
+[28:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1718.084) >> [groaning]
+
+[28:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1723.979) [groaning]
+
+[28:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1725.48) >> All All same problem here. All the elves
+
+[28:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1727.6) are identical. Let's make a character
+
+[28:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1729.56) sheet with a few different elves.
+
+[28:52](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1732.52) And
+
+[28:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1734.88) yeah, and load that image instead of a
+
+[28:56](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1736.76) single one.
+
+[28:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1738.16) Nice. Okay, now the army looks way more
+
+[29:00](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1740.96) diverse. And at this quality, it looks
+
+[29:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1743.96) stunning. I hope you're watching this on
+
+[29:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1746.16) a TV so you can catch all the details.
+
+[29:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1748.76) Now, the only issue here is that the
+
+[29:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1750.2) orcs are fighting amongst themselves.
+
+[29:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1752.6) Let's regenerate it. Let's change the
+
+[29:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1754.48) prompt. So, I'm asking Claude for the
+
+[29:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1756.92) change that I want,
+
+[29:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1758.52) uh a bit of the camera movement changes,
+
+[29:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1760.64) and also the actions.
+
+[29:23](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1763.16) Copying it and
+
+[29:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1765.92) run it in Seed and see what we get.
+
+[29:30](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1770.485) >> [groaning]
+
+[29:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1777.035) [groaning]
+
+[29:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1779.4) >> Okay, take a look at this. You can see
+
+[29:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1781.44) how much smoother the camera got. The
+
+[29:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1783.52) movement is super controlled now, and it
+
+[29:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1786.16) looks almost like a real
+
+[29:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1787.52) professional-level camera work. But, the
+
+[29:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1790.24) real mind-blower starts when the camera
+
+[29:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1793.04) drops down to the ground. Look at that
+
+[29:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1795.76) super realistic grass texture. In the
+
+[29:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1797.64) background, the massive battle keeps
+
+[29:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1799.76) raging, but the elves and orcs don't
+
+[30:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1802.24) turn into blurry mess, and the image
+
+[30:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1804.2) doesn't dissolve into slop. The model
+
+[30:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1806.24) completely locks into geometry of the
+
+[30:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1807.96) massive crowd even with a shifting
+
+[30:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1810.48) perspective. Standard 1080p could never
+
+[30:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1812.76) hold onto details like this. Let's check
+
+[30:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1814.96) out one more variation.
+
+[30:22](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1822.23) >> [groaning]
+
+[30:28](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1828.126) [groaning]
+
+[30:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1831.84) >> Okay, yeah. Now it came out absolutely
+
+[30:34](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1834.04) perfectly. The best part is that there's
+
+[30:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1836.68) no blurry again, and there's no slop or
+
+[30:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1839.28) weird morphing anywhere in the frame. It
+
+[30:41](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1841.28) looks exactly like a scene out of a
+
+[30:43](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1843.0) hundred million dollar blockbuster. The
+
+[30:44](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1844.84) clip's ready now. Let's lock it. With
+
+[30:46](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1846.8) just a few text tweaks, we pulled off a
+
+[30:48](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1848.72) scale transition without a single
+
+[30:50](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1850.48) editing cut. Scene eight is done. Just a
+
+[30:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1853.08) final one left. Then we'll stitch all of
+
+[30:55](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1855.16) it together and see how it turned out.
+
+[30:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1857.28) So, for the ninth scene, the idea is
+
+[30:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1859.44) that my mom walks into the room, sees
+
+[31:02](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1862.04) the TV, and freezes amazed by the
+
+[31:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1864.44) quality of the 4K videos made by
+
+[31:06](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1866.12) C-DANCE. Let's describe it into Cloud
+
+[31:08](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1868.2) and get the prompt.
+
+[31:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1874.2) >> What are you watching over there?
+
+[31:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1876.44) Come eat. Now.
+
+[31:20](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1880.24) Wait. Is that 4K?
+
+[31:24](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1884.12) >> Oh, yeah. Honestly, on the very first
+
+[31:26](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1886.48) try, a flawless shot. Look at the
+
+[31:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1889.48) logical continuity in this cut. The
+
+[31:31](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1891.4) camera cuts instantly from the wide shot
+
+[31:33](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1893.6) of the room to a tight close-up of my
+
+[31:35](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1895.56) mom's face.
+
+[31:37](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1897.0) Now, let's stitch all the clips together
+
+[31:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1899.08) and see the final result.
+
+[31:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1905.32) >> Food's almost ready, sweetie.
+
+[31:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1907.28) >> Okay, Mom. Coming soon.
+
+[31:53](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1913.277) >> [screaming]
+
+[31:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1917.44) >> High above the world, where the air
+
+[31:59](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1919.44) grows thin and the wind never sleeps.
+
+[32:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1921.76) >> Honey, dinner's ready. Come eat.
+
+[32:04](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1924.68) >> Yeah, one sec, Mom.
+
+[32:19](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1939.92) C-DANCE 4K [music] is unreal.
+
+[32:25](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1945.92) Wow.
+
+[32:29](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1949.957) >> [groaning]
+
+[32:36](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1956.44) >> What are you watching over there?
+
+[32:38](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1958.84) Come eat.
+
+[32:39](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1959.782) >> [clears throat]
+
+[32:40](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1960.04) >> Now.
+
+[32:42](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1962.6) Wait, is that 4K?
+
+[32:45](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1965.48) >> So, we made a 1-minute video in 4K, and
+
+[32:47](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1967.96) you can see the result for yourself.
+
+[32:49](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1969.72) Every style I threw at it, fantasy,
+
+[32:51](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1971.72) wildlife, a post-apocalyptic chase, a
+
+[32:54](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1974.64) full epic battle. After making this, I
+
+[32:57](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1977.28) really don't think I can go back to
+
+[32:58](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1978.48) 1080p. Now, it's your turn. I left every
+
+[33:01](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1981.44) prompt and the whole workflow in the
+
+[33:03](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1983.0) description, so you can try it yourself
+
+[33:05](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1985.0) and recreate any even if you're starting
+
+[33:07](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1987.2) from zero. And tell me in the comments
+
+[33:09](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1989.0) what I should generate next with Seed
+
+[33:10](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1990.72) 4K. Whatever you want to see a breakdown
+
+[33:12](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1992.88) on, drop it down below. And as always,
+
+[33:14](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1994.88) if you found this video helpful, hit the
+
+[33:16](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1996.52) like button, subscribe, and I'll see
+
+[33:18](https://www.youtube.com/watch?v=HSON-SoFz7s&t=1998.427) [music] you guys in the next one.[music] you guys in the next one.
+
+

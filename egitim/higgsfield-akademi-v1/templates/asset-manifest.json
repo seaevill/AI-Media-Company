@@ -1,0 +1,14 @@
+{
+  "assets": [
+    {
+      "id": "CHAR-001",
+      "type": "character",
+      "version": 1,
+      "path_or_element_id": "",
+      "rights": "unverified",
+      "scene_ids": [],
+      "approved": false,
+      "observations": ""
+    }
+  ]
+}

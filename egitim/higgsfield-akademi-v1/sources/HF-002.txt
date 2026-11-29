@@ -1,0 +1,834 @@
+[00:00](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=0.2) Living with people… is good. And…
+
+[00:13](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=13.325) …comfortable.
+
+[00:14](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=14.837) Hey… uh, camera guy? Is this
+thing… supposed to be right here?
+
+[00:23](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=23.22) What is wrong with you?
+How are we supposed to get through now?!
+
+[00:26](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=26.38) You just don't belong here with us.
+
+[00:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=29.42) Does anyone… have a banana?
+It calms me down.
+
+[00:31](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=31.98) The most important thing?
+You've gotta fit in with people!
+
+[00:36](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=36.06) Hey… could you sink down a little?
+
+[00:38](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=38.02) We can't see anything.
+
+[00:41](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=41.12) At least I got to watch it… lying down.
+
+[00:43](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=43.92) Useless. Worthless creatures.
+There's no place for you here.
+
+[00:47](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=47.02) You don't belong here.
+What is wrong with you?
+
+[00:48](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=48.78) Animals. Unbelievable.
+Get out! No place for you. Get out!
+
+[00:52](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=52.12) Go back where you came from.
+
+[00:53](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=53.58) Why did you choose to live with people?
+
+[01:01](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=61.06) Did we have a choice?
+
+[01:18](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=78.9) Yeah, that ending got a little emotional.
+
+[01:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=81.48) Hi, I'm Adil and I made this
+whole short film in Higgsfield.
+
+[01:24](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=84.88) It got half a million views across Instagram
+and X and other AI creators started
+
+[01:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=89.02) making their own versions of it.
+
+[01:30](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=90.32) A lot of people think a film like
+this needs a ton of credits,
+
+[01:33](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=93.3) but it was actually one of the cheapest
+films I've ever made. And today,
+
+[01:36](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=96.82) I'm giving you the full workflow and acting
+skill I used to create an emotional
+
+[01:40](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=100.32) piece like this and sharing the best pro tips
+that will save you a lot of time and
+
+[01:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=104.38) money.
+
+[01:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=104.8) Here's how I made it,
+one animal at a time.
+
+[01:46](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=106.94) Everything is inside
+my Higgsfield project,
+
+[01:48](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=108.92) and by the way, if you want to skip to video
+generation, tap the timestamp below.
+
+[01:52](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=112.88) Oh, and I built a special extension
+so you can follow along while you watch.
+
+[01:56](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=116.04) It puts the prompts and reference files
+for each step right next to the video.
+
+[01:59](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=119.86) Install it from the link
+below and open this video.
+
+[02:01](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=121.92) In the panel on the right,
+you can copy the prompts,
+
+[02:04](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=124.38) get the skill files, hit Recreate,
+
+[02:06](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=126.12) or open the full project.
+
+[02:07](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=127.64) Let's make this film. I'm gonna open Cinema
+Studio and create a new project and call
+
+[02:11](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=131.06) it Animals. I'm going to keep everything
+here with folders for characters,
+
+[02:15](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=135.36) props, locations, and scenes.
+
+[02:17](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=137.26) The outfits go in props. Everything stays
+where I can find it when I build a shot.
+
+[02:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=141.44) First, I need each character to look
+the same in every single shot.
+
+[02:24](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=144.4) A character sheet tells the video
+model which animal to use.
+
+[02:27](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=147.36) I show the face on the left
+and the body on the right,
+
+[02:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=149.64) against a plain grey background.
+
+[02:31](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=151.6) I'm going to focus mostly on the bear,
+then the other two.
+
+[02:34](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=154.34) He needs to look real,
+but have a face you can actually care about.
+
+[02:37](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=157.5) Now instead of jumping straight into writing
+the prompt, I'm going to open Claude,
+
+[02:40](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=160.7) describe my idea in simple words
+and have it write me a detailed prompt.
+
+[02:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=164.48) I'm asking for a brown bear that
+looks like he's from a movie,
+
+[02:47](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=167.58) real fur, friendly face,
+and he has to talk and act.
+
+[02:51](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=171.74) I'm using Seedream 5.0 Pro for
+the final character sheets.
+
+[02:54](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=174.68) I want the fur, claws,
+and face to look good up close.
+
+[02:58](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=178.38) They're all pretty good. Now the first
+two are warmer than I want and the third has
+
+[03:03](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=183.14) long fingers instead of paws.
+
+[03:05](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=185.3) So I'm going to go with the fourth one.
+
+[03:06](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=186.84) I like the face and his heavy
+body and those proper bear paws.
+
+[03:10](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=190.98) Now I'm gonna save him as an element.
+
+[03:13](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=193.18) I'm gonna call it @bear.
+Now, whenever I type @bear,
+
+[03:17](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=197.42) this sheet comes with it. For the chimp,
+
+[03:19](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=199.42) I want a kind face and tired eyes.
+
+[03:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=201.66) Same grey sheet as the bear:
+face on the left,
+
+[03:24](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=204.38) body on the right.
+Let's look at four versions.
+
+[03:27](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=207.08) Okay, the first two look
+a bit too serious to me.
+
+[03:30](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=210.16) The third looks younger. So again,
+
+[03:32](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=212.36) I'm gonna go with the fourth one.
+Those tired eyes and that little smile.
+
+[03:35](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=215.62) He looks like he's had a long day.
+
+[03:37](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=217.5) For the deer, I want to see all his antlers
+and his whole body standing on two legs.
+
+[03:42](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=222.28) Here are four versions of the deer.
+
+[03:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=224.14) Okay, these look a bit too stern for me and this
+one has the front legs hanging too
+
+[03:48](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=228.82) low. So let's go with this one.
+
+[03:50](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=230.4) He's got the calmer face I want and his antlers
+and hooves are all in the frame.
+
+[03:54](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=234.82) So that's our cast.
+Now let's get them dressed.
+
+[03:57](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=237.6) The bear works in a diner, so I ask for a simple
+waiter's uniform in white and red.
+
+[04:01](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=241.82) I want it to stand out.
+I'll make the clothes on their own,
+
+[04:04](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=244.14) then use them with the bear.
+
+[04:05](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=245.62) Let's see what we get. Wait,
+why is the lunch in the clothing sheet?
+
+[04:09](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=249.58) Okay, the uniform's right,
+but I don't need the tray or the food,
+
+[04:12](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=252.5) so I'm gonna ask Claude
+for an edit that takes them out.
+
+[04:15](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=255.46) Okay, let's generate it
+
+[04:17](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=257.24) There we go, just the uniform.
+Now I keep his character sheet and the outfit
+
+[04:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=261.28) separate That way I can change what
+he wears without rebuilding the character.
+
+[04:25](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=265.08) Here's a quick test of it on him
+
+[04:26](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=266.87) Living with people… is good. And…
+
+[04:30](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=270.7) For the park,
+I asked for something casual,
+
+[04:32](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=272.62) muted red and dark blue,
+so he stands out against the green trees.
+
+[04:36](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=276.5) Let's hit generate. Okay,
+
+[04:38](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=278.52) they all look pretty similar,
+so I'm just gonna pick the one I like.
+
+[04:41](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=281.5) This one. Yeah,
+that works against the trees.
+
+[04:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=284.38) The chimp gets a hard hat,
+dirty work clothes,
+
+[04:46](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=286.94) and a bright safety vest.
+Clothes are trickier on the deer.
+
+[04:49](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=289.42) His body's so different from ours.
+
+[04:51](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=291.26) You should know he's a courier
+as soon as you see him,
+
+[04:53](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=293.68) so I just ask for a red courier outfit.
+
+[04:55](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=295.78) Now let's run it and see what
+we get. I like this
+
+[04:58](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=298.76) one. The jacket and the bag work,
+
+[05:00](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=300.82) but the pants are cropped.
+I need the full outfit,
+
+[05:03](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=303.22) so I'm gonna edit this image.
+And let's generate it.
+
+[05:06](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=306.38) Alright, now the whole
+outfit's in the frame.
+
+[05:08](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=308.86) It's important to give the model the full
+outfit so it has less to make up.
+
+[05:12](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=312.66) Now they need somewhere to work.
+
+[05:14](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=314.64) Along the way, I'll show
+you three quick edits.
+
+[05:16](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=316.5) Fixing a sign, swapping old monitors,
+
+[05:18](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=318.86) and copying colors from another image.
+
+[05:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=321.06) Now I'm going to give Claude these color
+codes so all the locations have the same
+
+[05:24](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=324.52) look.
+
+[05:24](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=324.92) I'll go through them
+in the same order. Bear,
+
+[05:27](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=327.24) chimp, then the deer. For the interviews,
+
+[05:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=329.4) I'll use one rule.
+Keep the frame symmetrical.
+
+[05:31](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=331.92) A chair in the middle,
+light on the character,
+
+[05:34](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=334.42) and a darker background.
+I'll start with the bear's kitchen.
+
+[05:37](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=337.32) Alright, let's take this prompt
+to Soul Cinema and hit generate.
+
+[05:41](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=341.2) Okay, this one's got way too much stuff
+around the chair Once it starts moving in
+
+[05:45](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=345.1) the video all of that could melt together.
+
+[05:47](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=347.14) So I'm gonna go with this one.
+I like the worn counters,
+
+[05:49](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=349.72) and those tables give
+us something in the foreground.
+
+[05:52](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=352.24) He also needs a park.
+The toilet needs to face us,
+
+[05:55](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=355.16) with enough room to see him try to get inside.
+All right,
+
+[05:58](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=358.3) let's see what we get.
+The toilet looks tiny next to him,
+
+[06:01](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=361.6) which is exactly the joke. Okay,
+
+[06:03](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=363.44) I'm gonna go with this one.
+The door faces us,
+
+[06:05](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=365.86) so we'll see him try to squeeze in and there's
+space in the front for someone to
+
+[06:09](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=369.72) walk by, but you can't read the sign
+so I'm gonna fix it before I use it in the
+
+[06:13](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=373.5) scenes.
+
+[06:14](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=374.04) I'm gonna attach that image
+and ask for a clear WC sign.
+
+[06:17](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=377.66) Everything else stays the same.
+And let's hit generate.
+
+[06:19](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=379.94) And now you can actually read the sign.
+
+[06:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=381.4) If you only want one thing changed,
+tell Claude what needs to stay.
+
+[06:24](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=384.72) It's easier than making
+the whole park again.
+
+[06:26](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=386.86) For the chimp,
+I start with a half-built brick wall.
+
+[06:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=389.56) Now I'm gonna ask Claude to turn
+the same room into his interview set,
+
+[06:33](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=393.26) just like the kitchen. For the deer,
+
+[06:35](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=395.08) I need a delivery office
+with parcels everywhere,
+
+[06:37](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=397.74) one chair in the middle,
+red bags on the walls.
+
+[06:40](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=400.615) Okay, I'm gonna go with this one.
+The boxes make it feel like a delivery office,
+
+[06:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=404.84) except the big old monitors in the office
+here make it feel old-fashioned.
+
+[06:49](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=409.06) So I'm gonna swap just the screens
+to make it feel like today.
+
+[06:52](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=412.68) I need one more location for the deer,
+a street where he has to run through a crowd.
+
+[06:56](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=416.68) I want people close to the camera
+and room for him to run between them.
+
+[07:00](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=420.32) I'll try four views in Soul Cinema.
+
+[07:01](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=421.84) Okay, I like the first image,
+but it's too green.
+
+[07:05](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=425.2) The fourth one, however,
+has the colors I want.
+
+[07:07](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=427.42) So I'm going to show Claude the fourth
+one and ask it to extract the colors and
+
+[07:10](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=430.96) apply them to the first image.
+
+[07:12](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=432.5) Then Seedream recolors the image
+without touching the framing.
+
+[07:15](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=435.92) Okay, let's generate it. And there it is.
+
+[07:17](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=437.98) That's much closer to the color I wanted.
+
+[07:19](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=439.96) Our locations are ready. You'll find
+the other prompts and references in the blog
+
+[07:22](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=442.86) post linked below.
+Now, let's bring the animals in.
+
+[07:25](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=445.52) For video, I used Seedance 2.5.
+
+[07:27](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=447.4) I also have an acting skill in Claude.
+
+[07:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=449.48) I use draft mode in 480p to try different
+actions and camera angles.
+
+[07:33](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=453.44) And once I like the acting and the shot,
+
+[07:35](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=455.48) I keep that version
+and finish it in 1080p.
+
+[07:37](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=457.9) Before another try, decide
+what you want to change,
+
+[07:40](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=460.42) because every extra
+generation costs credits.
+
+[07:43](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=463.325) The interview is the A-roll and the scenes
+from his day are the B-roll.
+
+[07:46](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=466.9) Let's start with the bear.
+I want the interview to seem positive.
+
+[07:50](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=470.0) He's saying life with people is good,
+
+[07:51](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=471.78) but I want us to feel how hard
+he's trying to sell that.
+
+[07:54](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=474.58) I tell Claude: a short interview,
+
+[07:56](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=476.58) he's on a tiny chair, and says life
+with people is good and comfortable.
+
+[08:00](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=480.02) Then he hears the next question and asks,
+
+[08:03](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=483.34) “Did we have a choice?”
+I'm also attaching the kitchen,
+
+[08:06](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=486.02) the bear, and the bear uniform.
+
+[08:07](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=487.38) Let's take it to Seedance and generate.
+Now here's my first try without the acting
+
+[08:11](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=491.04) skill.
+
+[08:11](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=491.86) Living with people… is good.
+And… comfortable.
+
+[08:16](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=496.69) It helps me explain what the character
+wants and how he tries to get it.
+
+[08:20](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=500.87) Here,
+he's trying to convince the interviewer,
+
+[08:22](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=502.87) but he doesn't quite believe it himself.
+
+[08:25](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=505.11) He says everything's fine but keeps
+checking the interviewer.
+
+[08:28](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=508.29) He really wants this guy to believe him.
+
+[08:30](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=510.35) Here he's trying to convince someone.
+
+[08:32](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=512.13) He watches the interviewer
+to see if it's working.
+
+[08:36](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=516.76) Living with people… is good.
+And… comfortable.
+
+[08:40](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=520.87) I like this take.
+That pause before his last words feels real.
+
+[08:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=524.95) Let's finish it in 1080p,
+then I'll choose his voice.
+
+[08:48](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=528.37) I want a more worn-out voice for him.
+
+[08:50](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=530.49) In Seed Audio's Voice Change, I'm going
+to open the preset voices and play the same
+
+[08:54](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=534.09) line through a few of them.
+
+[08:55](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=535.37) Voice Change is cheap,
+so trying a few voices costs almost nothing.
+
+[08:59](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=539.43) Let's hear the early take, then Gideon.
+
+[09:02](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=542.14) Living with people
+is good… and comfortable.
+
+[09:06](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=546.64) Living with people… is good.
+And… comfortable.
+
+[09:12](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=552.15) I think that voice fits
+him. He sounds tired,
+
+[09:14](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=554.71) but he's still trying to be cheerful.
+
+[09:17](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=557.09) My number one tip: direct the performance first,
+then pick the voice.
+
+[09:20](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=560.49) He's trying to convince you,
+and his voice gives away how tired he is.
+
+[09:24](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=564.91) It's that simple. Same line, a few voices,
+
+[09:27](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=567.69) and I keep the one that fits how he acts.
+
+[09:30](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=570.55) That's his interview.
+Now, let's see his day.
+
+[09:33](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=573.13) The bear needs the park toilet,
+but he can't fit.
+
+[09:35](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=575.75) I want him to try face first, sideways,
+
+[09:38](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=578.43) then backwards, and still get stuck.
+
+[09:40](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=580.73) In my first version, the guy who spots
+him was a wolf in an orange vest,
+
+[09:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=584.75) sweeping the path. Then
+
+[09:55](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=595.47) I changed my mind and went with a person,
+
+[09:57](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=597.47) so the bear is the only
+animal in the shot.
+
+[09:59](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=599.77) For that, I need a street sweeper.
+
+[10:02](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=602.11) I want a regular man in an orange
+vest who looks tired but calm.
+
+[10:05](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=605.95) Like he's just getting on with his shift.
+Let's see who we get.
+
+[10:09](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=609.39) Yeah, that's the man I want. Now I'm gonna
+use object swap to put him in place of
+
+[10:13](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=613.55) the wolf in the take I already have.
+
+[10:15](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=615.51) It's a cheap way to test him before
+I generate the park and diner scene.
+
+[10:18](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=618.57) Let's hit generate.
+
+[10:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=621.6) Oh yeah, I'm keeping the person. His reaction
+makes the bear feel even more out of
+
+[10:25](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=625.96) place.
+
+[10:26](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=626.52) Now I write the park
+and the diner together:
+
+[10:28](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=628.62) 20 seconds of his day. This
+is the diner where he works.
+
+[10:31](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=631.84) He gets stuck in the toilet,
+the sweeper walks in,
+
+[10:34](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=634.7) and at work his claws tear
+the food bag while his
+
+[10:38](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=638.24) boss yells at him. The prompt
+and all six references are in.
+
+[10:41](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=641.18) Here we go. I
+
+[10:51](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=651.86) love that squeeze at the door.
+Definitely keeping it.
+
+[10:54](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=654.48) Here it is in the film. Look
+
+[11:10](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=670.1) at that T-shirt riding up over his belly.
+
+[11:12](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=672.22) I'm keeping that detail.
+It makes him look even more uncomfortable.
+
+[11:16](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=676.06) Now, in the edit,
+I cut his day right into the interview.
+
+[11:19](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=679.04) He says, “Living with people… is good,”
+and then we see him stuck in the toilet.
+
+[11:23](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=683.58) Then he finishes: “comfortable.”
+
+[11:26](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=686.06) That's why we make the interview first.
+
+[11:27](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=687.74) I know exactly where his day goes.
+
+[11:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=689.92) So that's the bear's day. Next, the chimp.
+
+[11:32](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=692.42) His problem:
+everything at work is built for people.
+
+[11:35](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=695.42) For the chimp's interview,
+the microphone is right over his hard hat.
+
+[11:38](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=698.46) He wants it moved,
+but he's trying to be polite.
+
+[11:41](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=701.64) Hey… uh, camera guy? Is this
+thing… supposed to be right here?
+
+[11:46](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=706.29) That's the awkward,
+polite reaction I wanted.
+
+[11:48](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=708.85) For his voice, I use Dylan.
+Here's the finished interview.
+
+[11:52](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=712.69) Hey… uh, camera guy? Is this
+thing… supposed to be right here?
+
+[11:56](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=716.86) Now, his day at work.
+The chimp has blocked a doorway with his wall.
+
+[12:00](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=720.3) I need the foreman to find
+it and try to get through.
+
+[12:02](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=722.86) He yells at him, then quietly
+tells him he doesn't belong here.
+
+[12:06](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=726.42) Let's try it.
+
+[12:10](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=730.97) What is wrong with you?
+How are we supposed to get through now?!
+
+[12:14](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=734.21) You just don't belong here with us.
+
+[12:16](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=736.92) The foreman can still get through,
+
+[12:18](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=738.62) so we lose the joke here. I'm going
+to put a plank across the opening at his chest
+
+[12:22](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=742.52) height. The chimp can fit underneath,
+
+[12:24](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=744.5) but the foreman can't.
+
+[12:25](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=745.84) So this prompt has two parts: the doorway,
+
+[12:28](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=748.22) then the chimp swinging through the pipes.
+
+[12:30](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=750.17) One quick tip: I don't have
+a location for the pipes,
+
+[12:32](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=752.62) so I just describe it in words.
+
+[12:34](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=754.0) A tall, empty hall full of pipes,
+
+[12:35](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=755.94) like a forest he can swing through.
+
+[12:37](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=757.66) You'll see me do this again later.
+
+[12:39](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=759.2) Let's try that again. Hmm. Now the plank
+stops the foreman right at his chest.
+
+[12:44](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=764.16) I'm keeping this one.
+
+[12:45](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=765.58) Same idea for the chimp.
+He asks about the mic,
+
+[12:48](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=768.24) then we cut to the wall and the foreman,
+
+[12:50](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=770.1) and back to him asking for a banana. Now,
+
+[12:52](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=772.3) Hey… uh, camera guy? Is this
+thing… supposed to be right here?
+
+[13:00](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=780.66) What is wrong with you?
+How are we supposed to get through now?!
+
+[13:03](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=783.74) You just don't belong here with us.
+
+[13:07](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=787.14) Does anyone… have a banana?
+
+[13:09](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=789.12) the deer.
+The deer is trying to stay positive.
+
+[13:11](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=791.14) I put him in the delivery office with
+a red cap torn around his antlers.
+
+[13:15](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=795.06) He says the main thing
+is to fit in with people. I
+
+[13:17](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=797.72) The most important thing?
+You've gotta fit in with people!
+
+[13:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=801.47) like that he's still trying
+to look cheerful. For him,
+
+[13:23](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=803.79) I use Bram, and here it is in the film.
+
+[13:26](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=806.49) The most important thing?
+You've gotta fit in with people!
+
+[13:30](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=810.36) Now his day. The cinema
+is the trickiest shot.
+
+[13:33](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=813.38) I need to see his face
+and the annoyed people behind him.
+
+[13:36](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=816.16) The camera position has to show both.
+
+[13:38](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=818.28) Now I could put the camera at the back
+of the room but then we'd only see the backs
+
+[13:41](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=821.82) of their heads. So I'm gonna put the camera
+near the screen facing the audience.
+
+[13:45](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=825.82) I want to catch their faces
+when he blocks the view.
+
+[13:48](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=828.42) I attach the deer, his outfit,
+plus the street for the second scene.
+
+[13:52](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=832.38) The camera is facing the audience
+and the references are in.
+
+[13:56](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=836.14) Let's run it and see.
+
+[13:59](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=839.32) Hey… could you sink down a little?
+
+[14:01](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=841.24) We can't see anything.
+
+[14:04](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=844.22) In a few takes, he's still wearing
+the courier jacket in the cinema.
+
+[14:07](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=847.56) I only want it on the street so I run it a
+few more times and keep the one that gets
+
+[14:12](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=852.16) it right.
+
+[14:14](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=854.49) Hey… could you sink down a little?
+
+[14:16](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=856.41) We can't see anything.
+
+[14:19](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=859.38) Now we can see his face
+and the people behind him.
+
+[14:22](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=862.04) He slides down and they can watch again.
+Here's the finished scene.
+
+[14:27](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=867.92) Could you sink down a little?
+
+[14:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=869.32) We can't see anything.
+
+[14:39](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=879.18) He gives up his own view
+so the people behind him can watch.
+
+[14:42](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=882.1) I want to keep that. In the edit,
+“You've gotta fit in with people!” cuts straight
+
+[14:45](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=885.56) to the cinema, then back to “At least
+I got to watch it… lying down.”
+
+[14:49](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=889.42) Now, there's just one shot left.
+
+[14:51](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=891.38) For the last shot, I need a place
+where the forest has been cut down.
+
+[14:55](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=895.24) Just tree stumps and one fallen
+tree for them to sit on.
+
+[14:58](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=898.4) I bring back all three animals
+without their work clothes.
+
+[15:01](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=901.06) One shot from behind, slowly pulling away.
+
+[15:04](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=904.12) No dialogue or music.
+
+[15:05](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=905.42) Just a distant chainsaw near the end.
+
+[15:07](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=907.68) Last one. Let's go.
+Listen for the chainsaw. That
+
+[15:19](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=919.49) slow pullback is exactly what I wanted.
+
+[15:21](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=921.53) It makes the whole scene
+feel more dramatic.
+
+[15:23](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=923.99) So, where do the savings come from?
+
+[15:25](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=925.95) Testing every shot in 480p first,
+
+[15:28](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=928.27) fixing details instead of regenerating,
+
+[15:30](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=930.67) and testing a new character with a quick
+swap before paying for a whole new scene.
+
+[15:34](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=934.51) And the acting skill gets you a good take
+sooner so you pay for fewer retries.
+
+[15:38](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=938.55) The blog post has the prompts, assets,
+
+[15:40](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=940.71) and skills, plus the extension.
+
+[15:42](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=942.45) You'll find it all in the description,
+along with our Discord.
+
+[15:45](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=945.85) And that was the last piece.
+Here's the whole film.
+
+[15:49](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=949.089) Living with people… is good. And…
+
+[16:01](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=961.985) …comfortable.
+
+[16:03](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=963.503) Hey… uh, camera guy? Is this
+thing… supposed to be right here?
+
+[16:11](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=971.92) What is wrong with you?
+How are we supposed to get through now?!
+
+[16:15](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=975.3) You just don't belong here with us.
+
+[16:18](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=978.12) Does anyone… have a banana?
+It calms me down.
+
+[16:20](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=980.7) The most important thing?
+You've gotta fit in with people!
+
+[16:25](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=985.02) Hey… could you sink down a little?
+
+[16:26](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=986.72) We can't see anything.
+
+[16:29](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=989.82) At least I got to watch it… lying down.
+
+[16:33](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=993.14) Useless. Worthless creatures.
+There's no place for you here.
+
+[16:35](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=995.78) You don't belong here.
+What is wrong with you?
+
+[16:37](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=997.52) Animals. Unbelievable.
+Get out! No place for you. Get out!
+
+[16:41](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=1001.2) Go back where you came from.
+
+[16:43](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=1003.0) Why did you choose to live with people?
+
+[16:49](https://www.youtube.com/watch?v=sCukTWZEt7Q&t=1009.72) Did we have a choice?Did we have a choice?
+
+

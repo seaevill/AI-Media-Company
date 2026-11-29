@@ -1,0 +1,11 @@
+# Deney kaydı
+- ID / tarih / kaynak HF:
+- Hipotez / başlangıç yöntemi / değiştirilen tek ana unsur:
+- Aynı brief / kontrol koşulu:
+- Model, ayar, ref ve prompt sürümleri:
+- Tüm denemeler (başarısızlar dahil):
+- Kredi, süre, kabul edilen saniye ve QA ölçümleri:
+- Kör değerlendirme varsa nasıl:
+- Sonuç ve sınırlamalar:
+- Durum: SOURCE / CLAIM / HYPOTHESIS / TESTED / REJECTED
+- Önerilen skill değişikliği ve review kararı:
