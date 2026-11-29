@@ -1,0 +1,4 @@
+{"olcum_utc":"2026-11-29","kaynak":"mcp__Higgsfield_AI__balance + show_generations (salt okunur)","bakiye":1655.3,"plan":"ultra",
+ "bizim_kayit":{"baslangic_2026-11-27":1935.39,"G-0012":58.0,"G-0026":32.5,"beklenen":1844.89},
+ "fark":-189.59,
+ "aciklama":"Fark bu oturumun kaydına uymayan üretimlerden: 2026-11-27 16:09–17:51 UTC arası seedream_5_5 görselleri, 10+ magi_2 video, elevenlabs_music_v2; 2026-11-29 09:21–09:28 UTC gpt_image_2_6, nano_banana_2, seedream_5_5. Bunlar bu oturumun kredi kaydında yok ve 2026-11-28'den beri bu oturumda Higgsfield üretim araçları engelli (.claude/settings.json deny). Kim yaptığı bilinmiyor (Bora'nın kendi kullanımı / başka oturum / ChatGPT olabilir — TAHMİN). Akademi eğitimi sırasında bu oturum 0 kredi harcadı: 2026-11-28'den beri üretim çağrısı yok, araç engelli."}
