@@ -19,7 +19,7 @@ Her görevin başında bu tablodan satır seç; dersi + kendi deneyimimizi birli
 |---|---|---|---|
 | Kısa video üretimi, model seçimi, kredi | HF-002, HF-006, HF-007 | hf-generation, uretim-hata-onleme | `produksiyon/basarisiz-uretimler/README.md`, `produksiyon/pilot-001/`, FAILURES "Kendi gözlemlerimiz" |
 | Kamera, blocking, çok karakter | HF-001, HF-006 | hf-camera | G-0026 Kapı (iç içe geçme), FAILURES O-01/O-02 |
-| Karakter / referans / sheet | HF-002, HF-005, HF-006 | hf-assets | G-0012 kimlik kayması, pilot-001 sheet bütçe dersi |
+| Karakter / referans / sheet | HF-002, HF-005, HF-006 | hf-assets | G-0012 vombat kimlik kayması (diğer kimlikler sabit), pilot-001 sheet bütçe dersi |
 | Senaryo, komedi, oyunculuk | HF-002, HF-004 | hf-story, komedi-yazimi | K-016/K-026 Bora tepkileri, `denetim/komedi-beceri/` |
 | Araştırma, niş, trend, rakip | HF-003, HF-004, HF-008 | hf-research, pazar-istihbarati-olcum | `istihbarat/olcumler/`, G-0048 pazar ölçümü |
 | Viral video tersine mühendislik | HF-003 | viral-video-analizi | `denetim/viu/` Gemini yeterlilik (~%59 yakalama, ses hatası) |
@@ -29,4 +29,4 @@ Her görevin başında bu tablodan satır seç; dersi + kendi deneyimimizi birli
 | Dijital sunucu, faceless | HF-003, HF-007 | hf-postproduction, hf-story | (henüz deneme yok) |
 | Ticari hizmet, reklam, gelir | HF-008, HF-005 | hf-commercial | RPM/gelir rakamları doğrulanmamış iddia (K-039) |
 
-Kanıt dosyalarının tamamı: ham transkript + YouTube bağlantısı (`sources/`, her satır zaman kodlu link), ders analizi (`HF-00X.md`), karar şeması ve tablo (`OPERATING-STANDARD.md` — ChatGPT sohbet çizimlerinin tablo hâli), hata kütüphanesi (`FAILURES.md`), rol eşlemesi (`AGENT-MAP.md`), şablonlar (`../templates/`). Orijinal zip ile birebir karşılaştırıldı (2026-11-29): eksik dosya yok.
+Kanıt dosyalarının tamamı: ham transkript + YouTube bağlantısı (`sources/`, her satır zaman kodlu link), ders analizi (`HF-00X.md`), karar şeması ve tablo (`OPERATING-STANDARD.md` — ChatGPT sohbet çizimlerinin tablo hâli), hata kütüphanesi (`FAILURES.md`), rol eşlemesi (`AGENT-MAP.md`), şablonlar (`../templates/`). Orijinal zip ile sha256 karşılaştırması (2026-11-29, ÖLÇTÜM): 40/40 dosya mevcut, orijinal metinler korunmuş, yalnız sona ekleme var — kanıt `denetim/akademi-sinav/zip_karsilastirma.txt`.

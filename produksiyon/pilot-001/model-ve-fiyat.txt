@@ -55,3 +55,5 @@ Karar: BLOCKED.
 7) ONERILEN BRIEF KISITLARI (basari olasiligi, hipotez) - hf-camera/hf-generation
  - Tek karakter, tek eylem, temassiz, kamera sabit; baslangic karesi onayli referans; ses kapali veya sade; 12 kare/sn kontrol (CLAUDE.md kural 4). Yayin yok.
  - Kayit: finans/kredi-kayitlari.csv + benchmark.csv (basarisizlar dahil) uretimden sonra; sablon egitim/higgsfield-akademi-v1/templates/production-log.csv.
+
+NOT (2026-11-29, Bekçi G-0066): bölüm 4A'daki "mentese/kapi fizigi" zaafı kapiB için yanlış; 12 kare/sn doğrulamada menteşe tutarlı (basarisiz-uretimler README 2026-11-28 düzeltmesi). Kapı riski genel model zaafı olarak kalır, kapiB kanıtı değildir.

@@ -1,0 +1,23 @@
+Akademi zip ↔ repo karşılaştırması, 2026-11-29T18:23:11Z. Yöntem: sha256 (zip .claude/skills/X → repo orijinal-skills/X; diğerleri aynı yol).
+FARKLI knowledge/FAILURES.md
+FARKLI knowledge/HF-001.md
+FARKLI knowledge/HF-002.md
+FARKLI knowledge/HF-003.md
+FARKLI knowledge/HF-004.md
+FARKLI knowledge/HF-005.md
+FARKLI knowledge/HF-006.md
+FARKLI knowledge/HF-007.md
+FARKLI knowledge/HF-008.md
+FARKLI knowledge/INDEX.md
+toplam 40 dosya, eksik/farklı 10
+FAILURES.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+INDEX.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+HF-001.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+HF-002.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+HF-003.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+HF-004.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+HF-005.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+HF-006.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+HF-007.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+HF-008.md: orijinal metin repo dosyasının başında aynen VAR (yalnız sona ekleme: K-038 v1.1 / K-041)
+Sonuç: 40/40 dosya repoda; 30 birebir aynı, 10 knowledge dosyası yalnız sona eklenmiş satırlar içeriyor (orijinal korunmuş).
