@@ -69,4 +69,6 @@ Bu repo bir şirkettir. Hangi iş olursa olsun önce oku:
 | Finansal güvenlik (güncelleme 2026-11-28) | `.claude/settings.json` deny: bulut oturumu, zamanlanmış görev, Higgsfield/Kling üretim, Workflow — ana oturum ve alt ajan için test edildi (`denetim/finansal-guvenlik-testi.json`). Kaldırmak Bora'nın işi | K-033 |
 | Gemini API (güncelleme 2026-11-28) | Anahtar ortamda kayıtlı ama 403 (başlık `x-goog-api-key` olmalı) | Bora ayarlardan düzeltir |
 
+| Higgsfield üretim (güncelleme 2026-11-29) | Deny listesinden çıkarıldı (Bora, K-043); üretim ve `estimate_*` araçları açık. Harcama yalnız görev bazlı yazılı bütçeyle | K-043 |
+
 Bu tablo değişirse tarihli yeni satır yaz; eski satırı silme.

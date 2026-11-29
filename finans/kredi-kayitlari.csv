@@ -15,3 +15,9 @@ tarih,gorev_id,deney_id,arac,model,islem,tahmini_kredi,gercek_kredi,basarili,ure
 2026-11-27,G-0026,,higgsfield,nano_banana_2(nano_banana_flash),kapi_v2_cekimB_baslangic_karesi,1.5,1.5,evet (karakterler ayrık),fefd2f19-7d2d-4ac0-ba05-28921903d909,K-023,iç içe geçme düzeltmesi
 2026-11-27,G-0026,,higgsfield,seedance_2_0_mini,kapi_v2_cekimA_4sn,4,4,evet (ilk 2,7 sn kullanıldı),d4acc47c-e6cc-4d24-acae-da26d9cd6032,K-023,tek karakter
 2026-11-27,G-0026,,higgsfield,seedance_2_0_mini,kapi_v2_cekimB_5sn,5,5,kısmen (kapı menteşe yönü tutarsız),597cbe29-9549-4708-82a8-922f866f8a0e,K-023,G-0026 toplam 32.5/35
+2026-11-29,G-0068,,higgsfield,gpt_image_2_6 (high,1k,9:16),baslangic_karesi_A_adam,1.25,1.25,evet,d8b4dfb7-0e47-415b-9f94-58a79c339191,K-042,
+2026-11-29,G-0068,,higgsfield,gpt_image_2_6 (high,1k,9:16,ref A),baslangic_karesi_B_kadin,1.25,1.25,evet,dbe12afd-3712-43d2-9b97-375212a3fdcb,K-042,
+2026-11-29,G-0068,,higgsfield,gpt_image_2_6 (high,1k,9:16,ref A),baslangic_karesi_C_tepki,1.25,1.25,evet,1696e272-19da-4451-a4e4-fcf5c08315c1,K-042,
+2026-11-29,G-0068,,higgsfield,seedance_2_0_mini (4sn,720p,ses,9:16),video_S1_adam,4,4,beklemede,f7ea41ba-550c-401d-8d4e-e59dc69386b5,K-042,
+2026-11-29,G-0068,,higgsfield,seedance_2_0_mini (4sn,720p,ses,9:16),video_S2_kadin,4,4,beklemede,2d8de46e-b28d-4af7-866a-bf5274e4bcc3,K-042,
+2026-11-29,G-0068,,higgsfield,seedance_2_0_mini (4sn,720p,ses,9:16),video_S3_tepki,4,4,beklemede,64c42277-c002-4e3b-b53d-dffdac6356ee,K-042,
