@@ -14,3 +14,5 @@ Kaynak dersler: HF-001–HF-008. Ayrıntılı ders notları `egitim/higgsfield-a
 5. Ses metin karşılaştırması ve teknik media analizi otomatik olabilir; göz/dudak/oyunculuk/estetik değerlendirmesinin tam güvenilirliği henüz kanıtlanmadı. Gerekirse insan review iste.
 6. Sonuç PASS/REVISE/BLOCKED/UNVERIFIED; düzeltme limiti ve bütçe aşılırsa dur. Başarısız sonuçtan doğrulanmış ders çıkar, loga kaydet. Hipotezi kurala yükseltmeden kontrollü test.
 Çıktı: QA raporu (timecode + kanıt + düzeltme + retest + onay durumu).
+
+Detaylı teknik (2026-11-29): `knowledge/HF-006.md` "Detaylı analiz v2": T02 referans reddi ölçütleri, T06 işaretli referans (ok finale geçmemeli), T09 ekran içeriği/anchor, T11 ardışık sahne bütünlüğü. Creator yöntemi; bizde test edilmedi.

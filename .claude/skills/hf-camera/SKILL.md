@@ -15,3 +15,5 @@ Kaynak dersler: HF-001, HF-002, HF-006. Ayrıntılı ders notları `egitim/higgs
 Çıktı: shot-list.json + gerekiyorsa .blend + playblast + onaylı blocking kontrolü. Araç yoksa metinsel planı ve eksikliği raporla; render varmış gibi davranma.
 
 Detaylı teknik (2026-11-29): `knowledge/HF-001.md` "Detaylı analiz v2" T01–T06 — yapı/estetik ayrımı, zaman kodlu playblast + shot manifest alanları (t_start, t_end, camera, subject, action, reference_id, cut, must_preserve), sabit koltuk/bakış/eksen tablosu, kamera konumu ile bakış hedefini ayırma, ürün reklamında primitive omurga, master şablon + stil profili. Tetikleyiciler: çok aktör, temas, orbit, takip, koreografi, hızlı kesme. Hepsi creator yöntemi; bizde test edilmedi.
+
+Detaylı teknik (2026-11-29): `knowledge/HF-006.md` "Detaylı analiz v2": T04 olumlu+olumsuz kamera/hareket kilidi, T06 işaretli temas noktası, T07 kütle/ölçek/temas. Creator yöntemi; bizde test edilmedi.

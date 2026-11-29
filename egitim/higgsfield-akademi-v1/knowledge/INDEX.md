@@ -18,13 +18,14 @@ Her görevin başında bu tablodan satır seç; dersi + kendi deneyimimizi birli
 | Görev türü | Akademi dersi | Skill | Kendi deneyimimiz (önce bunu oku) |
 |---|---|---|---|
 | Kısa video üretimi, model seçimi, kredi | HF-002, HF-006, HF-007 | hf-generation, uretim-hata-onleme | `produksiyon/basarisiz-uretimler/README.md`, `produksiyon/pilot-001/`, FAILURES "Kendi gözlemlerimiz" |
-| Kamera, blocking, çok karakter, orbit/takip, ürün hareketi | HF-001-T01…T06 (detaylı), HF-006 | hf-camera | G-0026 Kapı (iç içe geçme), FAILURES O-01/O-02 |
-| Karakter / referans / sheet | HF-002, HF-005, HF-006 | hf-assets | G-0012 vombat kimlik kayması (diğer kimlikler sabit), pilot-001 sheet bütçe dersi |
+| Kamera, blocking, çok karakter, orbit/takip, ürün hareketi, kesin temas | HF-001-T01…T06, HF-006-T04, T06, T07 (detaylı) | hf-camera | G-0026 Kapı (iç içe geçme), FAILURES O-01/O-02 |
+| Karakter / referans / sheet / prop / mekân / kalabalık | HF-006-T01…T03, T10 (detaylı), HF-002, HF-005 | hf-assets | G-0012 vombat kimlik kayması (diğer kimlikler sabit), pilot-001 sheet bütçe dersi |
 | Senaryo, komedi, oyunculuk | HF-002, HF-004 | hf-story, komedi-yazimi | K-016/K-026 Bora tepkileri, `denetim/komedi-beceri/` |
 | Araştırma, niş, trend, rakip | HF-003, HF-004, HF-008 | hf-research, pazar-istihbarati-olcum | `istihbarat/olcumler/`, G-0048 pazar ölçümü |
 | Viral video tersine mühendislik | HF-003 | viral-video-analizi | `denetim/viu/` Gemini yeterlilik (~%59 yakalama, ses hatası) |
-| Kalite kontrol / teslim | HF-006, HF-007 | hf-quality, animasyon-kalite-kontrol | 12 kare/sn kuralı (G-0026), video_qc.py siyah/sessiz uyarısı (G-0063) |
+| Kalite kontrol / teslim / süreklilik | HF-006-T09, T11 (detaylı), HF-007 | hf-quality, animasyon-kalite-kontrol | 12 kare/sn kuralı (G-0026), video_qc.py siyah/sessiz uyarısı (G-0063) |
 | Montaj, ses, altyazı, export | HF-007 | hf-postproduction | HF-007 Düzeltme v1.1 |
+| Ekran içinde video, TV/UI içeriği, sahne geçişi | HF-006-T08, T09 (detaylı), HF-007 | hf-postproduction, hf-generation | (henüz deneme yok) |
 | Başlık, kapak, yayın paketi | HF-003, HF-004 | hf-packaging | (henüz yayın yok) |
 | Dijital sunucu, faceless | HF-003, HF-007 | hf-postproduction, hf-story | (henüz deneme yok) |
 | Ticari hizmet, reklam, gelir | HF-008, HF-005 | hf-commercial | RPM/gelir rakamları doğrulanmamış iddia (K-039) |
